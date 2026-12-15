@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Report IT fase 1 – Progetto SEO ZINCOPLATING S.r.l.</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 18mm 15mm;
+    @bottom-right { content: "Pagina " counter(page) " di " counter(pages); font: 8pt "Segoe UI", Arial, sans-serif; color: #666; }
+    @bottom-left { content: "JEToP Area IT · Report fase 1 · ZINCOPLATING S.r.l."; font: 8pt "Segoe UI", Arial, sans-serif; color: #666; } }
+  body { font: 9.8pt/1.45 "Segoe UI", Arial, sans-serif; color: #1d2329; margin: 0; }
+  h1 { font-size: 20pt; margin: 0 0 2pt; color: #0f3d5e; }
+  .sub { font-size: 12pt; color: #0f3d5e; margin: 0 0 6pt; }
+  .meta { color: #444; font-size: 9pt; border-bottom: 2px solid #0f3d5e; padding-bottom: 7pt; margin-bottom: 10pt; }
+  .meta td { border: 0; padding: 1pt 10pt 1pt 0; font-size: 9pt; }
+  h2 { font-size: 13.5pt; color: #0f3d5e; margin: 18pt 0 5pt; padding-bottom: 2pt; border-bottom: 1px solid #c9d1d8; break-after: avoid; }
+  h3 { font-size: 10.8pt; color: #13324a; margin: 11pt 0 3pt; break-after: avoid; }
+  h4 { font-size: 10pt; margin: 8pt 0 2pt; break-after: avoid; }
+  p { margin: 0 0 6pt; }
+  ul, ol { margin: 0 0 6pt; padding-left: 16pt; }
+  li { margin-bottom: 2.5pt; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 8pt; font-size: 8.5pt; }
+  th, td { border: 1px solid #c9d1d8; padding: 3pt 5pt; text-align: left; vertical-align: top; }
+  th { background: #e8eef3; }
+  tr { break-inside: avoid; }
+  code { font: 8.2pt Consolas, monospace; background: #f1f3f5; padding: 0 2pt; }
+  .tag { display: inline-block; padding: 1pt 5pt; border-radius: 3pt; font-weight: 600; white-space: nowrap; }
+  .ok { background: #dff3e4; color: #1b5e2c; }
+  .mid { background: #fff1cc; color: #7a5300; }
+  .stop { background: #fbe0e0; color: #8a1c1c; }
+  .box { border-left: 3px solid #0f3d5e; background: #f4f7fa; padding: 6pt 9pt; margin: 6pt 0 8pt; break-inside: avoid; }
+  .small { font-size: 8.5pt; color: #555; }
+  .toc { columns: 2; column-gap: 18pt; font-size: 9pt; margin: 0 0 6pt; padding-left: 14pt; }
+  .newpage { break-before: page; }
+</style>
+</head>
+<body>
+
+<h1>Progetto SEO ZINCOPLATING S.r.l.</h1>
+<p class="sub">Report IT · Fase 1: technical SEO audit su WordPress</p>
+<div class="meta"><table>
+  <tr><td><b>Destinatari</b></td><td>Responsabili Area IT JEToP</td></tr>
+  <tr><td><b>Redatto da</b></td><td>Area IT JEToP, referente IT del progetto</td></tr>
+  <tr><td><b>Sito</b></td><td>https://www.zincoplating.eu/</td></tr>
+  <tr><td><b>Periodo di lavoro</b></td><td>12–14 dicembre 2026 (dati aggiornati al 14/12/2026)</td></tr>
+</table></div>
+
+<h3 style="margin-top:4pt">Indice</h3>
+<ol class="toc">
+  <li>Sintesi</li>
+  <li>Contesto e perimetro del lavoro IT</li>
+  <li>Metodo di lavoro e sicurezza</li>
+  <li>Stato delle attività di fase 1</li>
+  <li>Cosa abbiamo fatto, nel dettaglio</li>
+  <li>Problemi riscontrati, per priorità</li>
+  <li>Permessi e informazioni necessari</li>
+  <li>Come agiremo quando avremo i permessi</li>
+  <li>Decisioni richieste ai responsabili</li>
+  <li>Indicazioni per Marketing &amp; Communication</li>
+  <li>Rischi e questioni aperte</li>
+  <li>Appendice A: glossario</li>
+  <li>Appendice B: documenti e file del progetto</li>
+</ol>
+
+<h2>1. Sintesi</h2>
+<ul>
+  <li><b>La fase 1 è avviata ma non è completa.</b> Le credenziali WordPress sono arrivate il 12/12. Abbiamo completato l'analisi tecnica dell'intero sito e tutte le correzioni consentite dai permessi ricevuti. Il resto attende accessi o approvazioni che dipendono dal cliente e da JEToP.</li>
+  <li><b>Correzioni già applicate e verificate:</b> 72 link interni in 6 pagine (home italiana e inglese, pagine dei trattamenti). Gli indirizzi interni rotti sono scesi da 8 a 4 e i link che passavano da redirect inutili da 4 indirizzi a 1.</li>
+  <li><b>Il limite principale è il ruolo WordPress ricevuto: "Editore", non "Amministratore".</b> Basta per modificare il contenuto delle pagine, ma non footer, tema, plugin e impostazioni SEO, dove si trova la maggior parte dei problemi rimasti.</li>
+  <li><b>Il sito oggi non misura nulla.</b> Google Analytics non è installato e non abbiamo accesso a Search Console. Il contratto prevede che li configuriamo noi: chiediamo conferma sull'account Google da usare (sezione 9).</li>
+  <li><b>Problemi più gravi trovati:</b> due pagine demo del tema pubblicate e indicizzate (uffici a Londra, New York e Singapore, testo "Lorem ipsum"); il dominio dell'agenzia web che ha creato il sito non esiste più ma è linkato da ogni pagina; doppie meta description, con il testo demo del tema in home; 2–3 titoli H1 per pagina; categorie demo vuote.</li>
+  <li><b>Core Web Vitals misurati il 14/12</b> su 5 pagine (30 test). Su computer sono tutti buoni. Su smartphone stabilità e reattività sono buone, ma il contenuto principale compare in 3,6–4,9 secondi contro i 2,5 raccomandati da Google. La causa principale è il CSS e il JavaScript del tema, che ritardano la visualizzazione del testo. Le correzioni richiedono l'Amministratore.</li>
+  <li><b>Con i permessi richiesti</b> stimiamo circa 3–4 giornate di lavoro per chiudere la fase 1 (piano nella sezione 8).</li>
+</ul>
+
+<h2>2. Contesto e perimetro del lavoro IT</h2>
+<h3>2.1 Obiettivo e ruoli</h3>
+<p>Il progetto migliora la visibilità su Google del sito di ZINCOPLATING S.r.l., azienda di trattamenti galvanici e rivestimenti per l'industria, con un approccio "misurabile": ogni intervento deve avere un "prima" e un "dopo" verificabili.</p>
+<table>
+  <tr><th style="width:22%">Chi</th><th>Ruolo nel progetto</th></tr>
+  <tr><td>Area IT JEToP</td><td>Analisi tecnica, correzioni su WordPress, configurazione degli strumenti di misura, inserimento dei testi, dati strutturati, report.</td></tr>
+  <tr><td>Area MC JEToP</td><td>Analisi di mercato, competitor e keyword (entro il 15/12); stesura dei nuovi testi, che avviano la fase 2.</td></tr>
+  <tr><td>Cliente</td><td>Fornisce accessi e documenti (es. certificati ISO), approva le modifiche prima della pubblicazione.</td></tr>
+</table>
+<h3>2.2 Cosa prevede il contratto per IT</h3>
+<p>Offerta del 29/10/2026: circa due settimane di lavoro IT, divise in due fasi.</p>
+<table>
+  <tr><th style="width:38%">Voce del contratto</th><th>Cosa significa in pratica</th><th style="width:9%">Fase</th></tr>
+  <tr><td>Technical SEO audit su WordPress (link rotti, pagine lente, categorie errate)</td><td>Scansionare il sito, trovare i link che portano a errori, misurare la velocità, controllare categorie e tag, correggere i problemi più importanti.</td><td>1</td></tr>
+  <tr><td>Setup di Google Search Console e degli strumenti di tracking per il monitoraggio delle keyword</td><td>Verificare o configurare Search Console e Google Analytics, impostare il monitoraggio delle keyword su Ubersuggest, registrare i valori di partenza.</td><td>1</td></tr>
+  <tr><td>Ottimizzazione tecnica on-page: nuovi testi, titoli H1–H3, immagini e link interni</td><td>Inserire i testi di MC con la gerarchia di titoli corretta, ottimizzare le immagini, collegare le pagine tra loro.</td><td>2</td></tr>
+  <tr><td>Dati strutturati B2B (servizi e certificazioni ISO) e reportistica</td><td>Descrivere per Google servizi e certificazioni verificate; report finale prima/dopo.</td><td>2</td></tr>
+</table>
+<p class="small"><b>Esclusioni (nota 3):</b> hosting, dominio, servizi terzi, plugin, software, sviluppo aggiuntivo e integrazioni. Le attività richiedono gli accessi tecnici e, se serve, il supporto di chi gestisce il sito. <b>Nota 4:</b> Ubersuggest è a carico del cliente, attivato e gestito da JEToP.</p>
+
+<h2>3. Metodo di lavoro e sicurezza</h2>
+<ul>
+  <li><b>Strumenti.</b> Lo script di scansione del progetto visita il sito come farebbe Google, con lo stesso risultato di Screaming Frog: per ogni link registra pagina di partenza, destinazione, codice di risposta e catena di redirect. Per l'inventario e le correzioni abbiamo usato l'interfaccia ufficiale di WordPress (REST API) con l'utente ricevuto. Per le prestazioni abbiamo usato misure dirette e Lighthouse, il motore di PageSpeed Insights di Google, eseguito sul nostro computer.</li>
+  <li><b>Regole di sicurezza</b> (dal manuale di progetto): una modifica alla volta; copia del contenuto prima di ogni intervento; nuova scansione per verificare; annotazione nel registro modifiche. Nessun intervento su tema, plugin, aggiornamenti, indirizzi delle pagine, robots.txt o DNS senza accordo.</li>
+  <li><b>Ripristino.</b> WordPress conserva una revisione di ogni pagina modificata, ripristinabile con un clic, e il progetto conserva una copia del contenuto originale.</li>
+  <li><b>Nessuna copia locale del sito.</b> I contenuti stanno nel database del server Aruba. Copiarlo in locale richiederebbe accessi all'hosting e lavoro fuori contratto; il metodo descritto sopra offre la stessa sicurezza.</li>
+  <li><b>Credenziali.</b> Nessuna password è salvata nei file del progetto o nei report. La sessione WordPress viene chiusa a fine lavoro.</li>
+  <li><b>Documentazione.</b> Registro modifiche, elenco problemi, scansioni prima/dopo e script sono raccolti in un repository di progetto, oggi locale (appendice B). Proposta: pubblicarlo come repository privato e trasferirlo all'organizzazione GitHub di JEToP appena disponibile.</li>
+</ul>
+
+<h2 class="newpage">4. Stato delle attività di fase 1</h2>
+<p>Delle cinque attività previste, una è completata, due sono completate in parte e due attendono accessi o approvazioni.</p>
+<table>
+  <tr><th style="width:15%">Attività</th><th style="width:11%">Stato</th><th style="width:28%">Cosa è stato fatto</th><th style="width:31%">Cosa manca e perché</th><th style="width:15%">Chi la sblocca</th></tr>
+  <tr><td><b>Verifica accessi</b></td><td><span class="tag ok">Completata</span></td>
+    <td>Verificati WordPress (ruolo Editore, controllato operazione per operazione), Search Console (nessun accesso), Google Analytics (non installato), hosting e DNS (nessun accesso). Richieste al cliente già scritte.</td>
+    <td>Solo l'accesso a Ubersuggest, gestito da JEToP.</td><td>JEToP</td></tr>
+  <tr><td><b>Search Console e monitoraggio keyword</b></td><td><span class="tag stop">Ferma</span></td>
+    <td>Verificato che il sito non ha Google Analytics, nemmeno tramite il banner cookie, né un codice di verifica di Search Console. Il 15/12 abbiamo controllato anche il DNS del dominio: nessun record di verifica Google.</td>
+    <td>Creare e verificare Search Console, installare GA4, registrare i valori di partenza, impostare Ubersuggest. Servono: la scelta dell'account Google, un Amministratore WordPress o un record DNS su Aruba, le keyword di MC (attese per il 15/12).</td>
+    <td>Responsabili JEToP, cliente, MC</td></tr>
+  <tr><td><b>Link e redirect</b></td><td><span class="tag mid">Quasi completata</span></td>
+    <td>Scansione di 66 pagine e 5.767 link. Corretti e verificati 72 link interni in 6 pagine.</td>
+    <td>Restano 4 indirizzi rotti: 1 nel footer (serve l'Amministratore) e 3 dentro pagine da togliere (serve l'ok del cliente). Nel footer c'è anche il link al dominio scaduto dell'agenzia. I redirect 301 si gestiscono dal plugin Redirection, riservato all'Amministratore.</td>
+    <td>Cliente (Amministratore e ok)</td></tr>
+  <tr><td><b>Prestazioni e Core Web Vitals</b></td><td><span class="tag mid">Misura completata</span></td>
+    <td>Su 5 pagine campione: tempo di risposta del server, peso di pagine e immagini, compressione e cache. Core Web Vitals con 30 test Lighthouse, da mobile e da desktop, e individuazione delle cause (sezione 5.6).</td>
+    <td>Applicare i primi fix e ripetere i test. Quasi tutti i fix stanno nelle opzioni del tema e nel footer, riservati all'Amministratore. I dati degli utenti reali arriveranno da Search Console.</td>
+    <td>Cliente (Amministratore)</td></tr>
+  <tr><td><b>Categorie e tassonomie</b></td><td><span class="tag mid">Analisi completata</span></td>
+    <td>Trovate 8 categorie e 5 tag demo vuoti, 7 articoli in "Senza categoria" e una categoria "trattamenti" che si confonde con le pagine servizio. Il 15/12 eliminate 7 categorie e 5 tag demo (verificato); il riordino delle 2 categorie reali aspetta l'Amministratore per i redirect.</td>
+    <td>Applicare il riordino. Cambia gli indirizzi degli articoli, quindi va approvato prima (manuale, cap. 7.5). Con i permessi attuali possiamo farlo noi.</td>
+    <td>Responsabili JEToP o cliente</td></tr>
+  <tr><td><b>Consegna di fase</b></td><td><span class="tag ok">Pronta</span></td>
+    <td>Elenco prioritario dei problemi (sezione 6) e indicazioni per MC (sezione 10).</td>
+    <td>Invio delle indicazioni a MC.</td><td>IT</td></tr>
+</table>
+
+<h2>5. Cosa abbiamo fatto, nel dettaglio</h2>
+
+<h3>5.1 Verifica degli accessi</h3>
+<p>Per ogni strumento abbiamo controllato cosa possiamo fare davvero. Per WordPress l'abbiamo verificato operazione per operazione, non solo leggendo il nome del ruolo.</p>
+<table>
+  <tr><th style="width:17%">Strumento</th><th style="width:15%">Accesso</th><th style="width:34%">Cosa possiamo fare</th><th>Cosa non possiamo fare / blocco</th></tr>
+  <tr><td>WordPress</td><td>Utente fornito dal cliente, ruolo <b>Editore</b></td><td>Modificare pagine, articoli e immagini; gestire categorie e tag; compilare i campi SEO (Yoast) delle singole pagine. Le revisioni sono attive.</td><td>Plugin, impostazioni di WordPress, opzioni del tema Avada, menu, header e footer (visibili ma non modificabili), impostazioni generali di Yoast, plugin Redirection, backup (Duplicator), pagina Privacy Policy.</td></tr>
+  <tr><td>Google Search Console</td><td>Nessuno</td><td>—</td><td>Il sito non contiene codici di verifica: una proprietà potrebbe esistere (verificata via DNS) o mancare. Va chiesto al cliente.</td></tr>
+  <tr><td>Google Analytics 4</td><td>Nessuno</td><td>—</td><td>Non installato: nessun codice Google nelle pagine, nemmeno bloccato dal banner cookie.</td></tr>
+  <tr><td>Ubersuggest</td><td>Account JEToP</td><td>Da verificare</td><td>Accesso da chiedere a chi gestisce l'abbonamento JEToP.</td></tr>
+  <tr><td>Hosting Aruba, FTP, DNS</td><td>Nessuno</td><td>—</td><td>Servono solo singole operazioni (es. record DNS per Search Console), da chiedere al cliente.</td></tr>
+  <tr><td>Agenzia web del sito</td><td>—</td><td>—</td><td>Il footer indica "Sviluppato da comunic-action.it", ma il dominio non esiste più. Non sappiamo chi gestisca oggi il sito.</td></tr>
+</table>
+
+<h3>5.2 Inventario tecnico del sito</h3>
+<table>
+  <tr><th style="width:24%">Voce</th><th>Valore</th></tr>
+  <tr><td>Piattaforma</td><td>WordPress 7.2 su hosting Aruba, HTTPS attivo</td></tr>
+  <tr><td>Tema</td><td>Avada 7.15.5 con page builder integrato; <b>nessun child theme</b>, quindi i file del tema non vanno mai modificati</td></tr>
+  <tr><td>Plugin rilevati</td><td>Yoast SEO 28.7, Redirection, Duplicator (backup), Complianz GDPR 7.5.6 (cookie), WPForms, WP Mail SMTP</td></tr>
+  <tr><td>Contenuti</td><td>47 pagine pubblicate e 5 in bozza; 12 articoli pubblicati e 4 in bozza; 10 categorie; 5 tag; 169 file multimediali</td></tr>
+  <tr><td>Lingue</td><td>Italiano e inglese come pagine separate (<code>/en/...</code>), senza plugin multilingua</td></tr>
+  <tr><td>Indirizzi degli articoli</td><td>Contengono la categoria, es. <code>/senza-categoria/modello-organizzativo-231/</code></td></tr>
+</table>
+
+<h3>5.3 Indicizzazione e configurazione di base</h3>
+<p>Le fondamenta tecniche sono in buono stato. I problemi stanno nei contenuti demo, nella sitemap e nella mancanza di strumenti di misura.</p>
+<table>
+  <tr><th style="width:20%">Controllo</th><th>Esito</th><th style="width:17%">Valutazione</th></tr>
+  <tr><td>Varianti dell'indirizzo</td><td><code>http://</code>, senza <code>www</code> e <code>/index.php</code> arrivano a <code>https://www.zincoplating.eu/</code> con un solo redirect 301</td><td><span class="tag ok">Corretto</span></td></tr>
+  <tr><td>robots.txt</td><td>Non blocca nulla; manca la riga che indica la sitemap</td><td><span class="tag ok">Corretto</span> (rifinitura E1)</td></tr>
+  <tr><td>Sitemap</td><td>Sitemap di Yoast con 71 indirizzi; 8 sono indirizzi tecnici del tema che reindirizzano alla home; incluse le sitemap delle slide e degli autori</td><td><span class="tag mid">Da correggere</span> (B5)</td></tr>
+  <tr><td>Canonical</td><td>Presenti e corretti su tutte le 66 pagine</td><td><span class="tag ok">Corretto</span></td></tr>
+  <tr><td>Pagine escluse da Google</td><td>Solo un archivio autore; nessuna pagina importante bloccata</td><td><span class="tag ok">Corretto</span></td></tr>
+  <tr><td>Pagine non collegate ma in sitemap</td><td><code>/contatti/dove-siamo/</code>, <code>/en/contact-us/where-we-are/</code>, <code>/cookie-policy/</code>: contenuti demo o obsoleti</td><td><span class="tag stop">Da correggere</span> (A3, B6)</td></tr>
+  <tr><td>Strumenti di misura</td><td>Nessun codice Google Analytics o Tag Manager, nessuna verifica Search Console</td><td><span class="tag stop">Bloccante</span> (A1, A2)</td></tr>
+  <tr><td>Meta description</td><td>53 pagine ne hanno due (Yoast + tema), 7 una, 6 nessuna</td><td><span class="tag mid">Da correggere</span> (B3)</td></tr>
+  <tr><td>Titoli H1</td><td>39 pagine hanno 3 H1, 24 ne hanno 2, solo 3 ne hanno uno</td><td><span class="tag mid">Da correggere</span> (B4)</td></tr>
+  <tr><td>Lingua delle pagine inglesi</td><td>Dichiarate come italiano, nessun collegamento hreflang tra versioni</td><td><span class="tag mid">Da valutare</span> (C2)</td></tr>
+  <tr><td>Dati strutturati</td><td>Grafo di Yoast (pagina, sito, organizzazione "ZINCOPLATING", breadcrumb, immagini) più un nodo "NewsArticle" separato</td><td>Base per la fase 2</td></tr>
+  <tr><td>Consenso cookie</td><td>Complianz attivo, con consenso preventivo e categoria "statistiche" già prevista</td><td><span class="tag ok">Pronto</span> per GA4</td></tr>
+</table>
+
+<h3>5.4 Scansione di link e redirect</h3>
+<p>La scansione iniziale del 13/12 ha visitato 86 indirizzi, di cui 66 pagine valide, e ha controllato 5.767 link. Ha trovato:</p>
+<ul>
+  <li><b>link interni rotti:</b> 71 occorrenze verso 8 indirizzi inesistenti;</li>
+  <li><b>link interni che passano da un redirect inutile:</b> 78 occorrenze verso 4 indirizzi;</li>
+  <li><b>link esterni non funzionanti:</b> 77 occorrenze verso 8 indirizzi, di cui 8 link a profili LinkedIn che sono falsi allarmi (LinkedIn blocca i programmi automatici ma i link funzionano).</li>
+</ul>
+<p>Molte card dei trattamenti portavano alla pagina sbagliata (es. la card "Sigillatura" apriva Zincatura elettrolitica) e le pagine inglesi rimandavano a quelle italiane anche dove esiste la versione inglese.</p>
+<h4>Cosa resta dopo le correzioni</h4>
+<table>
+  <tr><th style="width:24%">Destinazione</th><th style="width:7%">Link</th><th style="width:26%">Dove si trova</th><th>Intervento previsto</th><th style="width:13%">Chi</th></tr>
+  <tr><td><code>/azienda/</code> (pagina inesistente)</td><td>43</td><td>Footer, pulsante "Azienda – Approfondisci"</td><td>Puntare a <code>/zincoplating-chi-siamo/</code> e aggiungere un redirect 301</td><td>Amministratore</td></tr>
+  <tr><td><code>/about/</code> (inesistente)</td><td>1</td><td>Vecchia <code>/cookie-policy/</code></td><td>Togliere la pagina dalla pubblicazione</td><td>Ok del cliente</td></tr>
+  <tr><td><code>/get-quote/</code>, <code>/work/</code> (inesistenti)</td><td>2</td><td>Pagina demo <code>/en/contact-us/where-we-are/</code></td><td>Togliere la pagina dalla pubblicazione</td><td>Ok del cliente</td></tr>
+  <tr><td><code>comunic-action.it</code> (dominio inesistente)</td><td>66</td><td>Footer "Sviluppato da" su ogni pagina e Privacy Policy</td><td>Rimuovere o aggiornare il link; nella Privacy Policy puntare alla cookie policy attuale</td><td>Amministratore + cliente</td></tr>
+  <tr><td><code>http://Array</code> (immagine non valida)</td><td>2</td><td>Layout di <code>/trattamenti/</code> e <code>/en/treatments/</code></td><td>Correggere l'elemento del layout</td><td>Amministratore</td></tr>
+  <tr><td>Link di affiliazione del tema</td><td>1</td><td>Vecchia <code>/cookie-policy/</code></td><td>Si risolve togliendo la pagina</td><td>Ok del cliente</td></tr>
+  <tr><td><code>zincoplating.eu</code> senza www</td><td>65</td><td>Link del copyright nel footer (passa da un redirect)</td><td>Puntare a <code>https://www.zincoplating.eu/</code></td><td>Amministratore</td></tr>
+</table>
+
+<h3>5.5 Correzioni applicate sul sito</h3>
+<p>Il 13/12 alle 15:49 abbiamo corretto 72 link in 6 pagine. La regola: ogni link porta alla pagina indicata dal titolo della sua card. Lo script ha verificato automaticamente che nessun testo visibile cambiasse.</p>
+<table>
+  <tr><th style="width:26%">Pagina</th><th style="width:7%">Link</th><th>Cosa è cambiato</th></tr>
+  <tr><td>Home italiana <code>/</code></td><td>8</td><td>Card Trattamenti superficiali, Top-coat e Sigillatura verso le pagine giuste; pulsante "Approfondisci" della storia aziendale da <code>/azienda/</code> (inesistente) a <code>/zincoplating-chi-siamo/</code></td></tr>
+  <tr><td><code>/trattamenti/</code></td><td>8</td><td>Card Trattamenti superficiali, Top coat (prima passava dalla pagina inglese), Protezione zama, alluminio e acciaio inox; link "Chi siamo" corretto</td></tr>
+  <tr><td><code>/servizi-aggiuntivi/</code></td><td>1</td><td>Link "Chi siamo" da pagina inesistente a quella corretta</td></tr>
+  <tr><td><code>/trattamenti/zinco-lamellare/</code></td><td>1</td><td>Link al Top coat scritto in modo errato (passava da un redirect)</td></tr>
+  <tr><td>Home inglese <code>/en/</code></td><td>18</td><td>Tutte le card verso le pagine inglesi; pulsanti Treatments, Quality, Environment verso le versioni inglesi; pulsante "Learn more" della sezione "Discover our history", che conteneva un link rotto</td></tr>
+  <tr><td><code>/en/treatments/</code></td><td>36</td><td>12 card con 3 link ciascuna (titolo, immagine, "Learn more") verso le pagine inglesi corrispondenti</td></tr>
+</table>
+<table>
+  <tr><th style="width:40%">Verifica con nuova scansione</th><th style="width:30%">Prima</th><th>Dopo</th></tr>
+  <tr><td>Link interni rotti</td><td>71 occorrenze, 8 indirizzi</td><td>46 occorrenze, 4 indirizzi</td></tr>
+  <tr><td>Link interni via redirect inutile</td><td>78 occorrenze, 4 indirizzi</td><td>65 occorrenze, 1 indirizzo</td></tr>
+  <tr><td>Pagine modificate</td><td>—</td><td>Rispondono correttamente, struttura della pagina invariata</td></tr>
+</table>
+<p class="small"><b>Per verificare:</b> sul sito basta cliccare le card e i pulsanti elencati (per esempio "Approfondisci" della home ora apre "Chi siamo"). In WordPress, Pagine → pagina → Revisioni → Sfoglia mostra il confronto riga per riga: in rosso il link precedente, in verde quello corretto. Il 14/12 abbiamo ricontrollato i casi principali sul sito pubblico.</p>
+<p class="small">Per annullare: WordPress → Pagine → pagina → Revisioni → ripristinare la revisione precedente (numeri annotati nel registro modifiche), oppure ripubblicare la copia salvata nel progetto.</p>
+
+<h3>5.6 Prestazioni e Core Web Vitals</h3>
+<h4>Misure di base (13/12)</h4>
+<p>Misure su 5 pagine rappresentative, una per tipo di modello di pagina. Il server è veloce; il peso dipende soprattutto da CSS e JavaScript del tema, uguali su ogni pagina.</p>
+<table>
+  <tr><th style="width:27%">Pagina</th><th>Risposta server</th><th>HTML</th><th>CSS (3 file)</th><th>JavaScript (3 file)</th><th>Immagini</th></tr>
+  <tr><td>Home</td><td>76 ms</td><td>239 KB</td><td>819 KB</td><td>867 KB</td><td>11 file, 518 KB</td></tr>
+  <tr><td>Servizio: Zincatura elettrolitica</td><td>78 ms</td><td>165 KB</td><td>819 KB</td><td>767 KB</td><td>5 file, 333 KB</td></tr>
+  <tr><td>Qualità</td><td>74 ms</td><td>167 KB</td><td>819 KB</td><td>767 KB</td><td>7 file, 185 KB</td></tr>
+  <tr><td>Contatti</td><td>71 ms</td><td>211 KB</td><td>819 KB</td><td>790 KB</td><td>3 file, 61 KB</td></tr>
+  <tr><td>Articolo: Certificazioni ambiente</td><td>75 ms</td><td>148 KB</td><td>818 KB</td><td>749 KB</td><td>3 file, 86 KB</td></tr>
+</table>
+<p class="small">Pesi non compressi; il trasferimento effettivo è minore, perché HTML, CSS e JavaScript viaggiano compressi (il CSS del tema pesa circa 115 KB compresso).</p>
+<ul>
+  <li><b>Punti positivi:</b> risposta del server sotto gli 80 ms; compressione attiva; file statici del sito con cache di un anno; immagini dei contenuti in WebP e quasi tutte caricate solo quando servono; immagine più pesante 163 KB.</li>
+  <li><b>Punti da verificare:</b> 3 risorse che bloccano la visualizzazione nell'intestazione; CSS e JavaScript del tema pesanti. Le cause effettive sono state misurate il 14/12 (sotto).</li>
+</ul>
+
+<h4>Core Web Vitals (14/12)</h4>
+<p><b>Come abbiamo misurato.</b> Abbiamo usato Lighthouse 12.8.2, lo stesso motore di PageSpeed Insights, eseguito sul nostro computer con Chrome, perché l'accesso automatico a PageSpeed Insights era ancora senza quota. Le misure coprono 5 pagine, da mobile e da desktop, con 3 test per combinazione: in tabella c'è il valore mediano. Sono <b>test di laboratorio</b>: "mobile" simula un telefono di fascia media su rete 4G lenta, "desktop" un computer su rete veloce. INP richiede i clic di utenti reali e non si misura in laboratorio: al suo posto si usa il TBT (Total Blocking Time).</p>
+<table>
+  <tr><th rowspan="2" style="width:22%">Pagina</th><th colspan="4">Mobile</th><th colspan="4">Desktop</th></tr>
+  <tr><th>Punteggio</th><th>LCP</th><th>CLS</th><th>TBT</th><th>Punteggio</th><th>LCP</th><th>CLS</th><th>TBT</th></tr>
+  <tr><td>Home</td><td>77</td><td><span class="tag stop">4,9 s</span></td><td>0,005</td><td>108 ms</td><td>91</td><td><span class="tag ok">1,4 s</span></td><td>0</td><td>9 ms</td></tr>
+  <tr><td>Servizio: Zincatura elettrolitica</td><td>76</td><td><span class="tag stop">4,5 s</span></td><td>0</td><td>166 ms</td><td>97</td><td><span class="tag ok">1,2 s</span></td><td>0</td><td>4 ms</td></tr>
+  <tr><td>Qualità</td><td>80</td><td><span class="tag stop">4,4 s</span></td><td>0</td><td>176 ms</td><td>97</td><td><span class="tag ok">1,2 s</span></td><td>0</td><td>3 ms</td></tr>
+  <tr><td>Contatti</td><td>76</td><td><span class="tag stop">4,9 s</span></td><td>0</td><td>122 ms</td><td>97</td><td><span class="tag ok">1,2 s</span></td><td>0</td><td>0 ms</td></tr>
+  <tr><td>Articolo: Certificazioni ambiente</td><td>88</td><td><span class="tag mid">3,6 s</span></td><td>0</td><td>84 ms</td><td>97</td><td><span class="tag ok">1,1 s</span></td><td>0</td><td>6 ms</td></tr>
+</table>
+<p class="small">Soglie di Google: LCP buono fino a 2,5 s, da migliorare fino a 4 s, scarso oltre; CLS buono fino a 0,1. Per il TBT Lighthouse considera buono un valore sotto i 200 ms. Punteggio da 0 a 100: tra un test e l'altro varia di qualche punto (home mobile: 67, 77, 77).</p>
+<div class="box"><b>Esito.</b> Da desktop tutte le misure sono buone. Da mobile stabilità (CLS) e reattività (TBT) sono buone, ma il contenuto principale (LCP) compare troppo tardi: "da migliorare" sull'articolo, "scarso" sulle altre 4 pagine. È il problema di prestazioni principale del sito, e conta perché Google valuta i siti sulla versione mobile.</div>
+<p><b>Cause individuate dalla diagnostica di Lighthouse:</b></p>
+<ol>
+  <li><b>Il contenuto principale è testo, non un'immagine:</b> il titolo della home, il primo titolo o paragrafo nelle altre pagine e, nella pagina Contatti, il testo del banner cookie. Lo slider della home non è la causa.</li>
+  <li><b>L'85–88% del tempo di LCP è "ritardo di rendering":</b> il testo è già arrivato, ma il browser lo mostra solo dopo aver scaricato e applicato il CSS del tema (115 KB compresso, che blocca la visualizzazione) e gli script. Lighthouse stima 0,7–1,3 s di risparmio intervenendo sulle risorse bloccanti. Inoltre 110–140 KB di JavaScript e 75–100 KB di CSS scaricati non vengono usati dalla pagina. Si interviene con le opzioni prestazioni di Avada (Amministratore).</li>
+  <li><b>Moduli newsletter esterni:</b> due moduli di iscrizione di un servizio esterno (<code>spg-fidelizer.it</code>), nella parte finale di ogni pagina, caricano circa <b>1,1 MB su 1,8 MB</b> totali: jQuery, Bootstrap, un calendario e Google reCAPTCHA. Funzionano in un riquadro separato (iframe), quindi non bloccano il testo, ma da mobile occupano la rete durante il caricamento. Si possono caricare solo quando il visitatore arriva al modulo, oppure tenerne uno solo: serve l'Amministratore e l'accordo del cliente, che usa il servizio.</li>
+  <li><b>Immagini del tema:</b> il logo è in JPG/PNG a 800 px anche dove appare più piccolo, e una versione PNG non è caricata in differita. La "striscia blu" (1920×350 px, JPG) non è in WebP. Il risparmio stimato è di 50–100 KB per pagina.</li>
+</ol>
+<p><b>Dati degli utenti reali.</b> Il 14/12 l'accesso automatico a PageSpeed Insights era ancora senza quota, quindi non sappiamo se Google dispone di dati reali per questo sito. Per un sito B2B con poche visite potrebbero mancare. Li leggeremo nel report "Core Web Vitals" di Search Console appena avremo l'accesso. Il confronto prima/dopo userà i test di laboratorio, come previsto dal manuale (cap. 4.4), sullo stesso computer e con la stessa versione di Lighthouse. Risultati completi in <code>scans/2026-12-14_lighthouse/</code>.</p>
+
+<h3>5.7 Titoli, descrizioni e immagini (base per la fase 2)</h3>
+<ul>
+  <li><b>Title:</b> 12 superano i 60 caratteri e rischiano di essere tagliati nei risultati di Google. Home e <code>/news-e-video/</code> (e le loro versioni inglesi) hanno title e description identici.</li>
+  <li><b>Meta description:</b> su 53 pagine il tema aggiunge una seconda description a quella di Yoast. In home è il testo demo "Build the perfect construction website with Avada…", ripetuto anche nell'anteprima per i social.</li>
+  <li><b>Titoli H1:</b> il titolo della pagina compare due volte e il box del footer "Scopri tutti i nostri trattamenti…" è un H1 su ogni pagina. Una pagina dovrebbe averne uno solo.</li>
+  <li><b>Immagini:</b> su 547 immagini, 185 non hanno testo alternativo e 117 lo hanno vuoto. Quest'ultimo va bene per le immagini decorative, ma va verificato.</li>
+</ul>
+
+<h3>5.8 Categorie e tassonomie</h3>
+<p>Le categorie del sito sono in gran parte quelle demo del tema, e i veri articoli aziendali non hanno una categoria significativa.</p>
+<ul>
+  <li><b>8 categorie demo vuote</b> (Architecture, Buildings, Construction, Engineering, Marketing, News, Uncategorized, treatment) e <b>5 tag demo vuoti</b> (Construction, Honored, House Building, How to Build, Marketing Plan).</li>
+  <li><b>7 articoli aziendali in "Senza categoria"</b>, quindi con indirizzi del tipo <code>/senza-categoria/...</code>: codice etico, PPAP, fotovoltaico, rivestimento inox, certificazioni ambiente, modello 231, supporto tecnico.</li>
+  <li><b>Categoria "trattamenti" (5 articoli)</b> con indirizzi <code>/trattamenti/...</code> che si confondono con le pagine servizio, che hanno lo stesso prefisso.</li>
+</ul>
+<p><b>Test eseguito:</b> se un articolo cambia categoria, WordPress reindirizza da solo il vecchio indirizzo al nuovo con un 301. Il riordino quindi non rompe i link esistenti.</p>
+<p><b>Proposta di riordino</b> (da approvare):</p>
+<ol>
+  <li><b>Fatto il 15/12:</b> eliminate 7 categorie (Architecture, Buildings, Construction, Engineering, Marketing, News, Uncategorized) e 5 tag demo; prima controllati 16 articoli (anche bozze) e 52 pagine, backup in <code>scans/2026-12-15_tassonomie/</code>. Verifica: gli archivi demo rispondono 404, le categorie reali e la sitemap 200.</li>
+  <li>Rinominare "Senza categoria" in "News" (<code>/news/...</code>) per i 7 articoli aziendali.</li>
+  <li>Rinominare la categoria "trattamenti" in "Approfondimenti" (<code>/approfondimenti/...</code>), così gli articoli tecnici non si confondono con le pagine servizio.</li>
+  <li>Categoria "treatment" <b>tenuta</b>: è usata da 4 articoli inglesi in bozza e dai blocchi articoli di <code>/en/</code> e <code>/en/news-and-video/</code>.</li>
+  <li>Dopo l'intervento: aggiornare i link interni agli articoli, rifare la scansione, aggiungere redirect 301 per gli archivi delle vecchie categorie (Amministratore).</li>
+</ol>
+
+<h2 class="newpage">6. Problemi riscontrati, per priorità</h2>
+<p>Priorità secondo il manuale (cap. 7.6). <b>P1</b>: impedisce la misura o l'indicizzazione, o danneggia l'immagine dell'azienda. <b>P2</b>: spreca il lavoro di Google o confonde l'utente. <b>P3</b>: peggiora prestazioni o comprensione. <b>P4</b>: rifiniture.</p>
+<table>
+  <tr><th style="width:5%">ID</th><th style="width:5%">P</th><th style="width:27%">Problema</th><th style="width:26%">Evidenza</th><th>Intervento</th><th style="width:11%">Chi</th></tr>
+  <tr><td>A1</td><td>P1</td><td>Google Analytics 4 assente</td><td>Nessun codice Google nelle pagine</td><td>Creare la proprietà GA4 e inserirla tramite Complianz (consenso GDPR); verifica in tempo reale</td><td>Cliente + Admin</td></tr>
+  <tr><td>A2</td><td>P1</td><td>Search Console non accessibile</td><td>Nessun codice di verifica nel sito né nel DNS</td><td>Accesso alla proprietà esistente, oppure creazione e verifica; invio sitemap; valori di partenza</td><td>Cliente</td></tr>
+  <tr><td>A3</td><td>P1</td><td>Pagine demo del tema pubblicate e indicizzate</td><td><code>/contatti/dove-siamo/</code>, <code>/en/contact-us/where-we-are/</code>: uffici a Londra, New York e Singapore, <code>info@your-domain.com</code>, Lorem ipsum</td><td>Togliere dalla pubblicazione e reindirizzare a <code>/contatti/</code> e <code>/en/contact-us/</code></td><td>Ok cliente, poi IT + Admin</td></tr>
+  <tr><td>A4</td><td>P1</td><td>Dominio dell'agenzia web scaduto, linkato su ogni pagina</td><td><code>comunic-action.it</code> non esiste; footer su 64 pagine e Privacy Policy</td><td>Rimuovere o aggiornare il link; Privacy Policy verso <code>/cookie-policy-ue/</code></td><td>Admin + cliente</td></tr>
+  <tr><td>B1</td><td>P2</td><td>Link sbagliati nelle card dei trattamenti</td><td>72 link in 6 pagine</td><td><b>Risolto e verificato</b> (sezione 5.5)</td><td>Fatto</td></tr>
+  <tr><td>B2</td><td>P2</td><td>Link "Azienda" del footer verso pagina inesistente</td><td><code>/azienda/</code>: 43 link</td><td>Link verso <code>/zincoplating-chi-siamo/</code> e redirect 301</td><td>Admin</td></tr>
+  <tr><td>B3</td><td>P2</td><td>Due meta description per pagina</td><td>53 pagine su 66; in home testo demo del tema</td><td>Disattivare le meta del tema e lasciare solo Yoast</td><td>Admin</td></tr>
+  <tr><td>B4</td><td>P2</td><td>H1 multipli</td><td>63 pagine su 66 con 2–3 H1</td><td>Footer: H1 in H2; nel corpo un solo H1 con i testi di MC</td><td>Admin + fase 2</td></tr>
+  <tr><td>B5</td><td>P2</td><td>Sitemap con indirizzi tecnici del tema</td><td>8 indirizzi che reindirizzano alla home; sitemap slide e autori</td><td>Escluderli dalle impostazioni di Yoast</td><td>Admin</td></tr>
+  <tr><td>B6</td><td>P2</td><td>Vecchia cookie policy pubblicata</td><td><code>/cookie-policy/</code>: testo standard che cita il dominio di prova dell'agenzia; duplica <code>/cookie-policy-ue/</code></td><td>Togliere dalla pubblicazione e reindirizzare a <code>/cookie-policy-ue/</code></td><td>Ok cliente, poi IT + Admin</td></tr>
+  <tr><td>B7</td><td>P2</td><td>Pagine News uguali alla home per Google</td><td>Stesso title, description e H1 della home (IT ed EN)</td><td>Title, description e H1 propri</td><td>MC, poi IT</td></tr>
+  <tr><td>C1</td><td>P3</td><td>Categorie e tag incoerenti</td><td>Sezione 5.8</td><td>Demo eliminati il 15/12; rinomina con redirect</td><td>Admin</td></tr>
+  <tr><td>C2</td><td>P3</td><td>Pagine inglesi dichiarate in italiano, senza hreflang</td><td>Tutte le pagine <code>/en/</code></td><td>Plugin multilingua gratuito o hreflang manuale: sviluppo fuori contratto</td><td>Decisione JEToP + cliente</td></tr>
+  <tr><td>C3</td><td>P3</td><td>Contenuto principale lento su mobile (LCP), tema pesante</td><td>LCP mobile 3,6–4,9 s su 5 pagine (obiettivo 2,5 s); 85–88% è ritardo di rendering dovuto a CSS e JS del tema</td><td>Opzioni prestazioni di Avada, una alla volta, ripetendo i test</td><td>Admin</td></tr>
+  <tr><td>C4</td><td>P3</td><td>Archivi autore indicizzati, utenti esposti</td><td>L'archivio autore è indicizzato; l'elenco utenti pubblico mostra il nome usato per l'accesso</td><td>Disattivare gli archivi autore in Yoast; limitare l'elenco utenti (richiede un plugin o codice: da concordare)</td><td>Admin</td></tr>
+  <tr><td>C5</td><td>P3</td><td>Immagini senza testo alternativo</td><td>185 senza alt, 117 con alt vuoto, su 547</td><td>Testi alternativi descrittivi</td><td>IT (fase 2)</td></tr>
+  <tr><td>C6</td><td>P3</td><td>Immagine con indirizzo non valido</td><td><code>http://Array</code> su <code>/trattamenti/</code> e <code>/en/treatments/</code></td><td>Correggere l'elemento nel layout</td><td>Admin</td></tr>
+  <tr><td>C7</td><td>P3</td><td>Moduli newsletter esterni pesanti</td><td>~1,1 MB su ~1,8 MB per pagina, su ogni pagina; caricano Google reCAPTCHA prima del consenso cookie</td><td>Caricarli solo quando servono o tenerne uno; segnalare al cliente il tema del consenso</td><td>Cliente + Admin</td></tr>
+  <tr><td>D1</td><td>—</td><td>Core Web Vitals</td><td>30 test Lighthouse del 14/12</td><td><b>Misura completata</b> (sezione 5.6); dati degli utenti reali da Search Console</td><td>Fatto</td></tr>
+  <tr><td>E1</td><td>P4</td><td>robots.txt senza riga Sitemap</td><td>File con solo "allow"</td><td>Aggiungere la riga della sitemap</td><td>Admin o hosting</td></tr>
+  <tr><td>E2</td><td>P4</td><td>Copyright verso dominio senza www</td><td>65 link via redirect</td><td>Link diretto alla versione con www</td><td>Admin</td></tr>
+  <tr><td>E3</td><td>P4</td><td>Title lunghi o duplicati</td><td>12 oltre 60 caratteri</td><td>Riscrittura con le keyword</td><td>MC, poi IT</td></tr>
+  <tr><td>E4</td><td>P4</td><td>Contenuti residui non pubblici</td><td>5 pagine e 4 articoli in bozza, layout demo "Construction Footer"</td><td>Pulizia dopo conferma del cliente</td><td>Cliente, poi IT/Admin</td></tr>
+  <tr><td>E5</td><td>P4</td><td>Logo e striscia blu non ottimizzati</td><td>Logo JPG/PNG a 800 px; striscia 1920×350 in JPG; 50–100 KB risparmiabili per pagina</td><td>Versioni WebP alle dimensioni mostrate</td><td>Admin</td></tr>
+</table>
+<p><b>Cosa funziona già:</b> HTTPS con un solo redirect, robots.txt corretto, sitemap Yoast, canonical corretti, nessuna pagina importante bloccata, server veloce (~75 ms), compressione e cache attive, immagini già in WebP, un solo plugin SEO.</p>
+
+<h2 class="newpage">7. Permessi e informazioni necessari</h2>
+<p>Ogni riga indica cosa serve, chi può darlo e quali attività sblocca. Il primo punto da solo sblocca circa metà dei problemi rimasti.</p>
+<table>
+  <tr><th style="width:4%">#</th><th style="width:20%">Cosa serve</th><th style="width:17%">Livello</th><th style="width:11%">Chi lo fornisce</th><th style="width:26%">A cosa serve</th><th>Problemi sbloccati</th></tr>
+  <tr><td>1</td><td><b>Utente WordPress Amministratore</b> dedicato a JEToP (es. <code>jetop-seo</code>), oppure il contatto di chi gestisce il sito</td><td>Amministratore, per la durata del progetto</td><td>Cliente</td><td>Footer, opzioni del tema, impostazioni Yoast, redirect, Complianz, backup, Privacy Policy</td><td>A1 (installazione), A4, B2, B3, B4 (footer), B5, C3, C4, C6, E1, E2</td></tr>
+  <tr><td>2</td><td><b>Google Search Console</b></td><td>"Utente con accesso completo" sulla proprietà esistente, oppure ok a crearla</td><td>Cliente</td><td>Query reali, impressioni, clic, pagine indicizzate, invio sitemap, dati di campo sulle prestazioni</td><td>A2, D1 (dati di campo)</td></tr>
+  <tr><td>3</td><td><b>Record DNS TXT</b> su Aruba (singola operazione)</td><td>Operazione eseguita dal cliente o dall'hosting</td><td>Cliente</td><td>Verificare la proprietà Search Console di tipo "Dominio", che copre tutte le varianti del sito. Alternativa: verifica tramite Yoast con il punto 1</td><td>A2</td></tr>
+  <tr><td>4</td><td><b>Google Analytics 4</b></td><td>Ruolo "Editor" sulla proprietà, creata su un account Google dell'azienda</td><td>Cliente (o JEToP, secondo la decisione 1 della sezione 9)</td><td>Misurare visite e traffico da Google; confronto prima/dopo</td><td>A1</td></tr>
+  <tr><td>5</td><td><b>Ubersuggest</b></td><td>Accesso all'account del progetto</td><td>JEToP</td><td>Monitorare le posizioni delle keyword</td><td>Monitoraggio keyword</td></tr>
+  <tr><td>6</td><td><b>Keyword e mercato</b></td><td>Elenco di 10–30 keyword; Italia/italiano ed eventuale estero</td><td>MC</td><td>Progetto Ubersuggest; testi della fase 2</td><td>Monitoraggio keyword, E3</td></tr>
+  <tr><td>7</td><td><b>Approvazioni sui contenuti</b></td><td>Ok scritto</td><td>Cliente o responsabili</td><td>Togliere pagine demo e vecchia cookie policy; riordino categorie; pulizia bozze</td><td>A3, B6, C1, E4</td></tr>
+  <tr><td>8</td><td><b>Conferma dei backup</b></td><td>Data dell'ultimo backup completo (Duplicator o Aruba)</td><td>Cliente</td><td>Punto di ripristino prima degli interventi su footer e opzioni</td><td>Sicurezza di tutti gli interventi</td></tr>
+  <tr><td>9</td><td><b>Chiave API PageSpeed</b> (facoltativa)</td><td>Chiave gratuita di Google</td><td>JEToP / IT</td><td>Solo per leggere in automatico i dati degli utenti reali. La misura di laboratorio è già fatta con Lighthouse in locale; i dati reali sono anche in Search Console (punto 2)</td><td>D1 (dati reali)</td></tr>
+  <tr><td>10</td><td><b>Certificati ISO</b> in vigore</td><td>Copia dei documenti</td><td>Cliente</td><td>Dati strutturati della fase 2: si dichiarano solo certificazioni verificate</td><td>Fase 2</td></tr>
+</table>
+
+<h2>8. Come agiremo quando avremo i permessi</h2>
+<p>Per ogni permesso: le operazioni in ordine e il modo in cui verifichiamo il risultato. Le stime sono indicative e valgono dal momento in cui l'accesso è disponibile.</p>
+
+<h3>8.1 Con l'utente Amministratore (stima: 1 giornata)</h3>
+<ol>
+  <li><b>Backup prima di tutto:</b> verifica dell'ultimo backup o nuovo backup completo con Duplicator; annotazione delle impostazioni attuali di tema e Yoast, per poterle ripristinare.</li>
+  <li><b>Footer italiano e inglese</b> (sezioni di layout del tema): link "Azienda" verso <code>/zincoplating-chi-siamo/</code>; titolo "Scopri tutti i nostri trattamenti…" da H1 a H2; link del copyright alla versione con www; credito "Sviluppato da comunic-action.it" rimosso o aggiornato, secondo le indicazioni del cliente.</li>
+  <li><b>Privacy Policy:</b> il link alla cookie policy punta a <code>/cookie-policy-ue/</code> invece che al dominio scaduto.</li>
+  <li><b>Redirect 301</b> con il plugin Redirection: <code>/azienda/</code> verso la pagina Chi siamo; dopo l'ok del cliente, le pagine demo verso i Contatti e la vecchia cookie policy verso quella attuale.</li>
+  <li><b>Meta description doppie:</b> disattivare nelle opzioni di Avada l'output SEO e Open Graph del tema; lasciare solo Yoast.</li>
+  <li><b>Impostazioni Yoast:</b> escludere dalla sitemap e da Google le tassonomie tecniche del tema e gli archivi autore; se serve, codice di verifica di Search Console.</li>
+  <li><b>robots.txt:</b> aggiungere la riga <code>Sitemap: https://www.zincoplating.eu/sitemap_index.xml</code> (editor file di Yoast o hosting).</li>
+  <li><b>Layout dei trattamenti:</b> correggere l'immagine con indirizzo non valido.</li>
+  <li><b>Verifica:</b> nuova scansione completa e confronto con la scansione iniziale; controllo nel codice di ogni pagina modello: una sola meta description, un solo H1 nel footer, sitemap pulita.</li>
+</ol>
+<p class="small">La limitazione dell'elenco utenti pubblico (C4) richiede un plugin o del codice: la proponiamo al cliente senza applicarla, perché esula dal contratto.</p>
+
+<h3>8.2 Con Search Console (stima: 2–3 ore, più l'attesa del DNS)</h3>
+<ol>
+  <li><b>Se la proprietà esiste:</b> ci facciamo aggiungere e manteniamo lo storico (fino a 16 mesi).</li>
+  <li><b>Se non esiste:</b> la creiamo sull'account deciso (sezione 9), preferibilmente di tipo "Dominio" con record DNS, in alternativa "Prefisso URL" verificata con Yoast o GA4.</li>
+  <li>Invio della sitemap <code>sitemap_index.xml</code> e controllo del report di indicizzazione: pagine indicizzate, non indicizzate e motivi.</li>
+  <li><b>Valori di partenza:</b> esportiamo clic, impressioni, CTR e posizione media degli ultimi 3 mesi e degli ultimi 28 giorni, con le prime 20 query e le prime 20 pagine. Annotiamo data e periodo; se lo storico manca, indichiamo da quando i dati saranno osservabili.</li>
+  <li>Invio delle query reali a MC per la scelta delle keyword; collegamento con GA4.</li>
+</ol>
+
+<h3>8.3 Con Google Analytics 4 (stima: 2–3 ore)</h3>
+<ol>
+  <li>Creazione della proprietà e dello stream web per <code>https://www.zincoplating.eu/</code> sull'account deciso, con JEToP come Editor.</li>
+  <li>Inserimento tramite Complianz, il sistema cookie già presente, nella categoria "statistiche": il codice parte solo dopo il consenso del visitatore. Controllo che il codice non sia inserito due volte.</li>
+  <li><b>Verifica:</b> report "Tempo reale" di GA4 con una visita di prova; prova con consenso rifiutato (nessun dato inviato) e accettato (dati inviati).</li>
+  <li>Collegamento con Search Console e annotazione "dati disponibili dal giorno X": GA4 non recupera i dati passati.</li>
+</ol>
+
+<h3>8.4 Con Ubersuggest e le keyword di MC (stima: 1–2 ore)</h3>
+<ol>
+  <li>Progetto per il dominio con il mercato concordato (es. Italia/italiano, ed eventualmente estero per le pagine inglesi).</li>
+  <li>Inserimento delle 10–30 keyword di MC e attivazione del monitoraggio delle posizioni.</li>
+  <li>Registrazione della posizione iniziale di ogni keyword, con data, e confronto con le query reali di Search Console.</li>
+</ol>
+
+<h3>8.5 Con le approvazioni (stima: 2–4 ore)</h3>
+<ol>
+  <li><b>Pagine demo e vecchia cookie policy:</b> le portiamo in bozza (possibile già oggi con l'Editore), aggiungiamo i redirect 301 (Amministratore), controlliamo che escano dalla sitemap e rifacciamo la scansione.</li>
+  <li><b>Riordino categorie</b> secondo la proposta della sezione 5.8, con test dei redirect automatici e aggiornamento dei link interni.</li>
+  <li><b>Pulizia</b> di bozze e layout demo non utilizzati.</li>
+</ol>
+
+<h3>8.6 Primi interventi sulle prestazioni (stima: 1 giornata; la misura iniziale è già fatta)</h3>
+<ol>
+  <li><b>Base di confronto:</b> i 30 test del 14/12 (sezione 5.6), con data, strumento e versione annotati.</li>
+  <li><b>Interventi uno alla volta</b> (Amministratore), nell'ordine del beneficio atteso:
+    <ul>
+      <li>opzioni prestazioni di Avada per il CSS critico e il caricamento differito di CSS e JavaScript, per ridurre il ritardo di rendering del testo;</li>
+      <li>moduli newsletter caricati solo quando servono, o uno solo, d'accordo con il cliente;</li>
+      <li>logo e striscia blu in WebP alle dimensioni mostrate.</li>
+    </ul></li>
+  <li><b>Dopo ogni intervento:</b> stessi 30 test, sullo stesso computer e con la stessa versione di Lighthouse (lo script del progetto la fissa), più un controllo visivo delle pagine da mobile e da desktop, banner cookie compreso. Se un'opzione rompe il layout, la annulliamo.</li>
+  <li><b>Obiettivo:</b> LCP da mobile sotto 2,5 s, o il più vicino possibile, mantenendo buoni CLS e TBT. Con l'accesso a Search Console aggiungiamo i dati degli utenti reali, che si aggiornano in circa 28 giorni.</li>
+</ol>
+
+<h3>8.7 Chiusura della fase 1</h3>
+<p>Scansione finale, aggiornamento dell'elenco problemi con gli esiti, consegna a MC delle pagine e delle indicazioni per i testi. La fase 2 parte all'arrivo dei testi di MC.</p>
+<p><b>Stima complessiva</b> dal momento in cui arrivano gli accessi: circa 3–4 giornate di lavoro, compatibili con la settimana prevista per la fase 1. Molte attività possono procedere in parallelo, appena arriva il singolo accesso.</p>
+
+<h2>9. Decisioni richieste ai responsabili</h2>
+<ol>
+  <li><b>Search Console e GA4.</b> Il contratto le prevede a carico nostro e il manuale (cap. 7.2) dice di crearle se mancano. Confermate che procediamo noi? Su quale account Google? <b>Proposta:</b> account aziendale del cliente, con JEToP come utente. L'account su cui nascono ne resta proprietario, e così i dati restano al cliente a fine progetto.</li>
+  <li><b>Contatto con il cliente.</b> Inviate voi le richieste della sezione 7 o le inviamo noi direttamente? Con chi parliamo per le operazioni tecniche, visto che l'agenzia indicata sul sito non risulta più attiva?</li>
+  <li><b>Ubersuggest:</b> chi ci dà l'accesso all'account JEToP?</li>
+  <li><b>Categorie:</b> il riordino della sezione 5.8 lo approvate voi o va chiesto al cliente?</li>
+  <li><b>Pagine inglesi:</b> servirebbe un plugin multilingua, che è sviluppo fuori contratto (nota 3). Lo proponiamo al cliente come attività aggiuntiva o lo lasciamo come segnalazione?</li>
+  <li><b>Repository di progetto:</b> ok a pubblicarlo come repository privato e trasferirlo all'organizzazione GitHub JEToP? Serve l'accesso all'organizzazione.</li>
+</ol>
+
+<h2>10. Indicazioni per Marketing &amp; Communication</h2>
+<p>Queste indicazioni permettono a MC di scrivere testi che si integrano in fase 2 senza correzioni.</p>
+<ul>
+  <li><b>Pagine che riceveranno i testi:</b> home; <code>/trattamenti/</code> e le 11 pagine trattamento (trattamenti superficiali, zincatura elettrolitica, zinco-nichel, zinco lamellare, top coat, sigillatura, protezione zama, protezione alluminio, protezione acciaio inox, antifriction coatings, sabbiatura e deidrogenazione); servizi aggiuntivi; qualità; chi siamo; ambiente e sostenibilità. Ognuna ha una versione inglese: va deciso se i testi la includono.</li>
+  <li><b>Titoli:</b> un solo H1 per pagina (il tema mostra già il titolo come H1), poi H2 per le sezioni e H3 per le sottosezioni.</li>
+  <li><b>Title e description:</b> title entro 60 caratteri; home e News devono avere title e description diversi.</li>
+  <li><b>Keyword:</b> le query reali di Search Console arriveranno con l'accesso. Mercato e 10–30 keyword da monitorare su Ubersuggest vanno concordati.</li>
+</ul>
+
+<h2>11. Rischi e questioni aperte</h2>
+<table>
+  <tr><th style="width:28%">Rischio</th><th>Perché conta</th><th style="width:30%">Cosa proponiamo</th></tr>
+  <tr><td>Password WordPress condivisa in chiaro</td><td>Chi la conosce può accedere al sito con l'utente del cliente.</td><td>Cambiarla e usare un utente dedicato a JEToP, da disattivare a fine progetto.</td></tr>
+  <tr><td>Dominio dell'agenzia scaduto, linkato da ogni pagina</td><td>Chiunque può ricomprarlo e far puntare quei link (anche dalla Privacy Policy) a contenuti non controllati.</td><td>Rimuovere o aggiornare i link appena c'è un Amministratore (priorità P1).</td></tr>
+  <tr><td>Nessuno strumento di misura attivo</td><td>Senza dati di partenza non si potrà dimostrare l'effetto del progetto. GA4 non recupera i dati passati.</td><td>Decidere subito l'account e installare GA4 e Search Console per primi.</td></tr>
+  <tr><td>Consenso cookie (GDPR)</td><td>GA4 in Italia richiede il consenso del visitatore.</td><td>Inserirlo tramite Complianz, già presente e configurato per il consenso preventivo.</td></tr>
+  <tr><td>Nessun ambiente di prova</td><td>Le modifiche vanno direttamente sul sito pubblico.</td><td>Backup prima, una modifica alla volta, verifica subito dopo, revisioni WordPress.</td></tr>
+  <tr><td>Tema senza child theme</td><td>Eventuali modifiche ai file del tema andrebbero perse al primo aggiornamento.</td><td>Lavorare solo da opzioni e contenuti, mai sui file del tema.</td></tr>
+  <tr><td>Pagine inglesi senza gestione multilingua</td><td>Google può confondere o non mostrare correttamente le versioni inglesi.</td><td>Decisione su un'eventuale attività aggiuntiva (sezione 9).</td></tr>
+  <tr><td>Core Web Vitals senza dati di campo</td><td>Se il sito ha poche visite, Google non fornisce dati reali degli utenti. I test di laboratorio cambiano con il computer e la versione dello strumento.</td><td>Confronto prima/dopo sullo stesso computer, con Lighthouse 12.8.2 e la mediana di 3 test.</td></tr>
+  <tr><td>Google reCAPTCHA caricato prima del consenso</td><td>I moduli newsletter esterni caricano servizi Google all'apertura di ogni pagina, prima di qualsiasi scelta sul banner cookie. È un tema di privacy, non di SEO.</td><td>Segnalarlo al cliente e a chi gestisce la privacy del sito; non è un intervento previsto dal contratto.</td></tr>
+</table>
+
+<h2>Appendice A: glossario</h2>
+<table>
+  <tr><th style="width:24%">Termine</th><th>Significato</th></tr>
+  <tr><td>Codice 404</td><td>La pagina richiesta non esiste: per l'utente e per Google è un vicolo cieco.</td></tr>
+  <tr><td>Redirect 301</td><td>Indicazione permanente "questa pagina si è spostata lì". Utile quando una pagina cambia indirizzo; un link che passa da un redirect funziona ma rallenta e disperde valore.</td></tr>
+  <tr><td>Sitemap</td><td>Elenco delle pagine che vogliamo far conoscere a Google.</td></tr>
+  <tr><td>robots.txt</td><td>File che dice ai motori di ricerca quali parti del sito possono visitare.</td></tr>
+  <tr><td>Canonical</td><td>Indicazione dell'indirizzo "ufficiale" di una pagina, per evitare duplicati.</td></tr>
+  <tr><td>Title e meta description</td><td>Titolo e descrizione che Google mostra nei risultati di ricerca.</td></tr>
+  <tr><td>H1, H2, H3</td><td>Livelli dei titoli in una pagina: H1 è il titolo principale (uno solo), H2 le sezioni, H3 le sottosezioni.</td></tr>
+  <tr><td>Testo alternativo (alt)</td><td>Descrizione testuale di un'immagine, letta da Google e dai lettori di schermo.</td></tr>
+  <tr><td>hreflang</td><td>Collegamento che dice a Google quale pagina è la traduzione di quale.</td></tr>
+  <tr><td>Core Web Vitals</td><td>Tre misure di Google sull'esperienza di caricamento. LCP: quanto tempo serve per vedere il contenuto principale (buono sotto 2,5 s). INP: quanto la pagina risponde ai clic (buono sotto 200 ms). CLS: quanto gli elementi "saltano" durante il caricamento (buono sotto 0,1).</td></tr>
+  <tr><td>Lighthouse</td><td>Strumento di Google che simula il caricamento di una pagina e assegna un punteggio di prestazioni da 0 a 100. È il motore di PageSpeed Insights.</td></tr>
+  <tr><td>TBT (Total Blocking Time)</td><td>Tempo durante il caricamento in cui la pagina non può rispondere ai clic. Nei test di laboratorio sostituisce INP; buono sotto 200 ms.</td></tr>
+  <tr><td>Dati di campo / di laboratorio</td><td>Dati di campo: raccolti dagli utenti reali di Chrome negli ultimi 28 giorni. Dati di laboratorio: test simulato, ripetibile in condizioni identiche.</td></tr>
+  <tr><td>Google Search Console</td><td>Strumento gratuito di Google: come il sito appare nelle ricerche (query, clic, posizione) e quali pagine sono indicizzate.</td></tr>
+  <tr><td>Google Analytics 4 (GA4)</td><td>Strumento gratuito di Google che misura le visite al sito e da dove arrivano.</td></tr>
+  <tr><td>Ubersuggest</td><td>Strumento a pagamento per monitorare la posizione delle keyword su Google.</td></tr>
+  <tr><td>Editore / Amministratore</td><td>Ruoli WordPress. L'Editore gestisce i contenuti; l'Amministratore anche tema, plugin e impostazioni.</td></tr>
+  <tr><td>Tassonomie</td><td>Categorie e tag con cui WordPress raggruppa gli articoli.</td></tr>
+  <tr><td>REST API</td><td>Interfaccia ufficiale con cui un programma può leggere e modificare i contenuti di WordPress, con gli stessi permessi dell'utente.</td></tr>
+  <tr><td>Dati strutturati</td><td>Informazioni in un formato leggibile da Google (es. servizi offerti, certificazioni) che aiutano a capire chi è l'azienda e cosa fa.</td></tr>
+</table>
+
+<h2>Appendice B: documenti e file del progetto</h2>
+<table>
+  <tr><th style="width:38%">Percorso</th><th>Contenuto</th></tr>
+  <tr><td><code>docs/accessi.md</code></td><td>Permessi verificati, inventario tecnico, richieste al cliente</td></tr>
+  <tr><td><code>docs/problemi-fase1.md</code></td><td>Elenco prioritario dei problemi con evidenze e proposta di riordino</td></tr>
+  <tr><td><code>docs/registro-modifiche.md</code></td><td>Ogni modifica fatta sul sito, con verifica e istruzioni per annullarla</td></tr>
+  <tr><td><code>scans/2026-12-13_baseline/</code></td><td>Scansione iniziale (pagine, link, redirect, sitemap), misure di prestazione, copie dei contenuti originali</td></tr>
+  <tr><td><code>scans/2026-12-13_dopo-fix/</code></td><td>Scansione dopo le correzioni, per il confronto</td></tr>
+  <tr><td><code>scans/2026-12-14_lighthouse/</code></td><td>30 test Lighthouse (file JSON), riepilogo dei valori mediani (<code>pagespeed.csv</code>) e diagnostica per pagina</td></tr>
+  <tr><td><code>tools/</code></td><td>Script riutilizzabili: scansione del sito, correzione dei link, peso delle pagine, PageSpeed, accesso a WordPress</td></tr>
+  <tr><td><code>report/</code></td><td>Questo report (HTML e PDF)</td></tr>
+</table>
+
+</body>
+</html>

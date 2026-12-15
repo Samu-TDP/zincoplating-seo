@@ -1,0 +1,11 @@
+﻿url;dispositivo;test;data;strumento;lab_score;lab_LCP_ms;lab_CLS;lab_TBT_ms;lab_FCP_ms;lab_SI_ms;lab_TTFB_ms;lab_peso_KB;score_singoli
+https://www.zincoplating.eu/;mobile;3;2026-12-14 15:51;Lighthouse 12.8.2 locale (laboratorio);77;4936;0.005;108;2449;3376;31;1912;67/77/77
+https://www.zincoplating.eu/;desktop;3;2026-12-14 15:52;Lighthouse 12.8.2 locale (laboratorio);91;1436;0;9;572;2159;31;2110;88/92/91
+https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/;mobile;3;2026-12-14 15:54;Lighthouse 12.8.2 locale (laboratorio);76;4542;0;166;3225;3247;19;2092;76/76/75
+https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/;desktop;3;2026-12-14 15:55;Lighthouse 12.8.2 locale (laboratorio);97;1187;0;4;562;1122;19;1894;97/97/96
+https://www.zincoplating.eu/qualita/;mobile;3;2026-12-14 15:56;Lighthouse 12.8.2 locale (laboratorio);80;4427;0;176;2148;3027;20;1859;81/72/80
+https://www.zincoplating.eu/qualita/;desktop;3;2026-12-14 15:57;Lighthouse 12.8.2 locale (laboratorio);97;1160;0;3;561;1116;31;1734;97/97/97
+https://www.zincoplating.eu/contatti/;mobile;3;2026-12-14 15:58;Lighthouse 12.8.2 locale (laboratorio);76;4912;0;122;2956;2991;31;1777;74/80/76
+https://www.zincoplating.eu/contatti/;desktop;3;2026-12-14 15:59;Lighthouse 12.8.2 locale (laboratorio);97;1200;0;0;496;1118;20;1786;97/97/97
+https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/;mobile;3;2026-12-14 16:00;Lighthouse 12.8.2 locale (laboratorio);88;3570;0;84;1703;2843;32;1758;88/88/90
+https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/;desktop;3;2026-12-14 16:01;Lighthouse 12.8.2 locale (laboratorio);97;1144;0;6;641;1132;32;1761;97/97/97

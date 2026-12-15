@@ -1,0 +1,9 @@
+# credenziali e sessioni: mai nel repository
+.env
+*.env
+*cookies*.txt
+# contratto firmato (firme e importi): resta fuori dal repo, si conserva nel Drive JEToP
+J.E.To.P. - OFFERTA ECONOMICA*.pdf
+# file temporanei
+__pycache__/
+*.pyc
