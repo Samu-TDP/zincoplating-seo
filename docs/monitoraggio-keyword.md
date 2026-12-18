@@ -1,0 +1,38 @@
+# Monitoraggio keyword – valori di partenza
+
+Fonte: esportazioni Ubersuggest del 18/12/2026 (`scans/2026-12-18_ubersuggest/`), account JEToP `seo@jetop.com`.
+Progetto `zincoplating.eu` creato da MC; monitoraggio attivo almeno dal 18/11/2026. Impostazioni: **Italia · italiano · desktop**.
+
+## Keyword monitorate (10)
+
+| Keyword | Posizione 18/12 | Volume/mese | Difficoltà | Pagina che si posiziona |
+|---|---|---|---|---|
+| zincoplating | 1 | 260 | 14 | `/` |
+| zinco lamellare | 2 | 30 | 23 | `/trattamenti/zinco-lamellare/` |
+| zinco nichel | 24 (era 28) | 90 | 8 | `/trattamenti/zinco-nichel/` |
+| trattamenti galvanici | oltre 30 | 480 | 8 | – |
+| zincatura elettrolitica | oltre 30 | 480 | 11 | – |
+| trattamenti superficiali metalli | oltre 30 | 110 | 11 | – |
+| test nebbia salina | oltre 30 | 90 | 9 | – |
+| finiture superficiali dei metalli | oltre 30 | 10 | 5 | – |
+| galvanica industriale | oltre 30 | 10 | 30 | – |
+| zincatura bulloneria | oltre 30 | 10 | 39 | – |
+
+Volumi e difficoltà letti dal PDF esportato: le ultime 7 righe vanno ricontrollate in Ubersuggest se servono valori esatti.
+
+## Dati generali del dominio (stime Ubersuggest)
+
+| Metrica | 18/12 |
+|---|---|
+| Traffico organico mensile stimato | 196 (+3,2%) |
+| Keyword organiche | 107 (+27,4%) |
+| Backlink | 2.752 |
+| Punteggio SEO on-page | 74 |
+| Errori SEO (audit, 77 pagine) | 118 |
+
+Concorrenti impostati: zincaturaveneta.it, zincaturabresciana.it, galvanotecnicabonomi.it, galvanicanobili.it, cromonichel.it.
+
+## Da fare
+- Concordare con MC eventuali keyword aggiuntive (pagine EN? dispositivo mobile oltre a desktop).
+- Collegare Search Console e Google Analytics a Ubersuggest quando saranno configurati.
+- Riconfronto finale con gli stessi parametri (Italia, italiano, desktop).
