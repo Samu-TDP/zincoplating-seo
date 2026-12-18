@@ -32,6 +32,12 @@ Volumi e difficoltà letti dal PDF esportato: le ultime 7 righe vanno ricontroll
 
 Concorrenti impostati: zincaturaveneta.it, zincaturabresciana.it, galvanotecnicabonomi.it, galvanicanobili.it, cromonichel.it.
 
+## Abbonamento (dati raccolti il 18/12)
+Piano Individual mensile (29 €/mese), 1 progetto, 1 utente, 10/125 keyword. **Abbonamento annullato, scade il 19/12/2026**:
+senza rinnovo il monitoraggio si ferma e non ci sarà il confronto finale. Aggiornamento ranking settimanale (ultimo 16/12, prossimo ~23/12).
+Da metà dicembre Ubersuggest vede solo le prime 30 posizioni di Google: oltre la 30ª serve Search Console.
+Dettaglio completo: `scans/2026-12-18_ubersuggest/ubersuggest-zincoplating-2026-12-18.md`.
+
 ## Da fare
 - Concordare con MC eventuali keyword aggiuntive (pagine EN? dispositivo mobile oltre a desktop).
 - Collegare Search Console e Google Analytics a Ubersuggest quando saranno configurati.
