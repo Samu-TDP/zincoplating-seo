@@ -50,6 +50,27 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 **Come annullare:** Articoli → Categorie/Tag → ricreare nome e slug dal file di backup (l'ID sarà nuovo; i termini erano vuoti).
 
+## M-03 – 18/12/2026 13:38 – Testo demo tolto dalla meta description di home IT ed EN (Editore)
+
+**Problema:** nelle opzioni pagina di Avada (SEO → Meta Description) di Home (ID 1470) e English Home (ID 1556) c'era ancora il testo del tema demo
+"Build the perfect construction website with Avada…", pubblicato come seconda `description` e come `og:description` (anteprima nelle condivisioni). Segnalato anche da Ubersuggest (2 meta description duplicate).
+
+| Pagina | Prima | Dopo (= descrizione Yoast già presente, nessun testo nuovo) |
+|---|---|---|
+| `/` (1470) | Build the perfect construction website with Avada… | Esperti in trattamenti superficiali dei metalli. Qualità certificata, resistenza alla corrosione e soluzioni su misura. |
+| `/en/` (1556) | Build the perfect construction website with Avada… | Experts in metal surface treatments. Certified quality and custom solutions. |
+
+**Come:** salvataggio dall'editor della pagina con il contenuto inviato identico all'originale (il pulsante "Aggiorna" dell'editor classico avrebbe tolto i tag `<p>`/`<br>`).
+
+**Verifica:**
+- contenuto delle pagine identico prima/dopo (confronto carattere per carattere);
+- su 69 opzioni Avada per pagina è cambiata solo `meta_description` (`scans/2026-12-18_meta-demo/opzioni_avada_prima.json` / `_dopo.json`);
+- sito pubblico: `/` e `/en/` rispondono 200, nessuna traccia del testo demo, `description` e `og:description` ora uguali alla descrizione Yoast.
+
+**Resta (Admin):** le altre ~50 pagine hanno ancora due meta description (Yoast + quella generata da Avada dal contenuto); si risolve disattivando le meta di Avada nelle opzioni del tema.
+
+**Come annullare:** Pagine → Home / English Home → Avada Page Options → SEO → Meta Description → reinserire il testo precedente → Aggiorna.
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
