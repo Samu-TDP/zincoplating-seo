@@ -1,6 +1,6 @@
 # Documento SEO di MC – cosa è già fatto, cosa ho fatto il 21/12, cosa resta
 
-Fonte: `SEO Zincoplating.docx` (MC, dicembre 2026), convertito in `mc_seo_strutturato.json`: 59 pagine con URL.
+Fonte: `docs/fase2/SEO Zincoplating (MC).docx` (MC, dicembre 2026), convertito in `mc_seo_strutturato.json`: 59 pagine con URL.
 Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-07).
 
 ## Cosa contiene il documento di MC
