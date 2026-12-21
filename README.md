@@ -13,6 +13,8 @@ il lavoro di progetto: analisi, registro delle modifiche, script di controllo e 
 | `docs/registro-modifiche.md` | Ogni modifica fatta sul sito: prima, dopo, verifica, come annullarla |
 | `docs/monitoraggio-keyword.md` | Keyword monitorate su Ubersuggest: valori di partenza (18/12) |
 | `docs/recap-AAAA-MM-GG.md` | Riepiloghi giornalieri del lavoro IT |
+| `docs/fase2/confronto-mc-it.md` | Documento SEO di MC: cosa era già fatto, cosa è stato fatto il 21/12, cosa resta |
+| `docs/fase2/alt-abbinamento.md` | Testi alternativi di MC da abbinare alle immagini (da confermare con MC) |
 | `report/` | Report di fase 1 per i responsabili (HTML + PDF) |
 | `scans/<data>/` | Esportazioni delle scansioni (CSV), backup dei contenuti modificati |
 | `tools/` | Script Python (solo libreria standard) usati per scansioni e correzioni |

@@ -71,10 +71,55 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 **Come annullare:** Pagine → Home / English Home → Avada Page Options → SEO → Meta Description → reinserire il testo precedente → Aggiorna.
 
+## M-04 – 21/12/2026 – Tag title, meta description e parola chiave principale di MC su 57 pagine (Editore)
+
+**Fonte:** documento di MC `SEO Zincoplating.docx` (convertito in `docs/fase2/mc_seo_strutturato.json`).
+
+**Cosa:** per ogni pagina del documento, nel box Yoast: "Titolo SEO" = tag title proposto (36 pagine), "Meta description" = proposta o "da mantenere" (52 pagine), "Frase chiave" dove MC la indica esplicitamente (9 pagine EN). Nel campo Avada "Meta Description" ho messo lo stesso testo di Yoast: la seconda meta description generata da Avada (segnalata da MC su 52 pagine) ora è **identica** a quella di Yoast invece di essere un estratto casuale del testo.
+
+**Come:** `tools/apply_seo_fields.py` – salvataggio dal form dell'editor con il contenuto identico all'originale (vedi M-03), backup di tutti i campi in `scans/2026-12-21_fase2-mc/prima_<id>.json`, rilettura e confronto campo per campo dopo ogni salvataggio (si ferma al primo esito anomalo).
+
+**Verifica:** 57/57 esito ok (contenuto identico, nessun campo cambiato oltre a quelli previsti; unica eccezione la Cookie Policy UE, dove WordPress ha aggiunto il campo vuoto `fusion_builder_status` = builder non attivo, come prima). Sul sito pubblico title e meta description di tutte le pagine coincidono con il documento di MC (controllo del 21/12, tutte 200).
+
+**Non fatto:** `/privacy-policy/` (la pagina privacy è modificabile solo dall'Amministratore); "Tag title facoltativo" di News e Video e Zamak Protection (MC li indica come facoltativi).
+
+**Come annullare:** i valori precedenti sono nei file `prima_<id>.json` (campi `yoast_wpseo_title`, `yoast_wpseo_metadesc`, `_fusion[meta_description]`).
+
+## M-05 – 21/12/2026 – Correzioni di testo di MC su 36 pagine (Editore)
+
+**Cosa:** 75 sostituzioni esatte prese dalle sezioni "Modifiche al testo" del documento di MC (refusi, punteggiatura, traduzioni rimaste in italiano nelle pagine EN, nomi corretti: ZINC-NICKEL, CATAPHORESIS, MacDermid, TRIUMPH, Nicola Dicosta, "LEARN MORE", BREMBO duplicato nei capitolati…), più il titolo dell'articolo PPAP ("QUALITA’" → "QUALITÀ"). Elenco completo voce per voce in `tools/apply_text_fixes.py`.
+
+**Come:** sostituzione del testo esatto nel contenuto via REST; se anche una sola voce non veniva trovata la pagina non veniva salvata. Le voci compaiono spesso 2 volte perché Avada ha una copia desktop e una mobile delle stesse sezioni: sono corrette entrambe.
+
+**Verifica:** per ogni pagina il contenuto salvato è uguale all'originale + le sole sostituzioni previste (36/36).
+
+**Non fatto (di proposito):** "99%" → "99,9%" in zincatura elettrolitica IT/EN e i valori tecnici di Top Coats EN (MC chiede di confermarli prima col cliente); testi nell'header/footer (MENÙ, copyright EN, doppio spazio nel banner: Amministratore); privacy policy (Amministratore); cookie policy UE (testo generato da Complianz: si corregge nelle impostazioni del plugin, Amministratore); modulo contatti EN (PROVINCE, SUBJECT…: è un modulo Avada separato, non nel contenuto della pagina); date delle anteprime articoli e diciture "By/Published On" (generate dal tema).
+
+**Incidente:** durante l'esecuzione il disco del PC si è riempito (0 MB liberi): il backup della pagina 3804 non è stato scritto, ma la pagina è stata salvata correttamente (verificata); l'originale è comunque in `prima_3804.json` (M-04). Nessun dato perso.
+
+**Come annullare:** il contenuto originale di ogni pagina è in `scans/2026-12-21_fase2-mc/prima_<id>.json` (campo `content_raw`).
+
+## M-06 – 21/12/2026 – Un H1 per pagina, col testo di MC (Editore)
+
+**Problema:** nelle pagine Avada il titolo principale conteneva un secondo `<h1>` annidato e c'erano 2 copie della testata (una solo desktop, una solo mobile): i crawler contavano 4–5 H1 per pagina. In home, Chi siamo e Company su mobile l'H1 visibile non era il titolo principale.
+
+**Cosa (39 pagine):** tolti i `<h1>` annidati dentro gli elementi Titolo (resta il testo); la testata desktop e la sua copia mobile restano H1 (una sola visibile per dispositivo) e prendono il testo H1 di MC dove indicato (21 pagine); gli altri Titoli di livello 1 diventano livello 2. Gli articoli usano già il titolo dell'articolo come H1 (uguale a quello di MC).
+
+**Come:** `tools/apply_h1.py`; backup in `scans/2026-12-21_fase2-mc/h1_prima_<id>.json`. Pilota su `/qualita/` e home con screenshot desktop/mobile prima e dopo: stile invariato, cambia solo il testo (il titolo più lungo di MC va su due righe).
+
+**Verifica (sito pubblico, 59 pagine del documento):** 0 H1 annidati; H1 di MC presente in tutte. Restano 3 H1 nel codice: copia desktop + copia mobile + "SCOPRI TUTTI I NOSTRI TRATTAMENTI…" del footer (Layout Avada, Amministratore).
+
+**Come annullare:** reinserire `content_raw` dal file `h1_prima_<id>.json`.
+
+## M-07 – 21/12/2026 – Pulsanti demo di Where We Are verso la pagina contatti (Editore)
+
+**Cosa:** in `/en/contact-us/where-we-are/` (1577) i due pulsanti del tema demo puntavano a `/get-quote/` e `/work/` (404); ora puntano a `/en/contact-us/`, come chiede MC. Backup: `scans/2026-12-21_fase2-mc/link_prima_1577.json`. Verifica: contenuto salvato = previsto, 0 link residui. La pagina resta comunque una pagina demo da rifare o togliere (A3, decisione del cliente).
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
 |---|---|
+| Testi alternativi delle immagini proposti da MC | In 42 pagine su 53 il numero di proposte non corrisponde alle immagini; le immagini sono condivise tra IT ed EN (un solo alt nella libreria media). Abbinamento da confermare con MC: `docs/fase2/alt-abbinamento.md` |
 | Togliere dalla pubblicazione `/contatti/dove-siamo/`, `/en/contact-us/where-we-are/`, `/cookie-policy/` | Contenuti del cliente: serve il suo consenso (l'Editore potrebbe farlo tecnicamente) |
 | Footer IT/EN, opzioni Avada, impostazioni Yoast, redirect 301 | Servono permessi da Amministratore |
 | Rinomina "Senza categoria" e "trattamenti" | Servono i redirect 301 degli archivi (plugin Redirection, Amministratore) |

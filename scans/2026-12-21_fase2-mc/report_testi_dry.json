@@ -1,0 +1,633 @@
+[
+ {
+  "id": 1470,
+  "link": "https://www.zincoplating.eu/",
+  "voci": [
+   {
+    "da": "Trattamenti superficiali sui metalli,<br />",
+    "a": "Trattamenti superficiali sui metalli:<br />",
+    "occorrenze": 1
+   },
+   {
+    "da": "Garantisce prestazioni superiori e tempi di lavorazione contenuti.",
+    "a": "Garantiamo trattamenti galvanici ad alte prestazioni e tempi di lavorazione contenuti per l'industria metalmeccanica.",
+    "occorrenze": 1
+   },
+   {
+    "da": "garantisce una più che soddisfacente protezione delle superfici. Le ottime performance sono garantite dall",
+    "a": "garantisce una protezione ottimale delle superfici metalliche. Le elevate performance sono assicurate dall",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1556,
+  "link": "https://www.zincoplating.eu/en/",
+  "voci": [
+   {
+    "da": "<p>ZINC-NICHEL</p>",
+    "a": "<p>ZINC-NICKEL</p>",
+    "occorrenze": 1
+   },
+   {
+    "da": "It guarantees superior performance and short processing times.",
+    "a": "We guarantee high-performance galvanising treatments and short processing times for the metalworking industry.",
+    "occorrenze": 1
+   },
+   {
+    "da": "Surface treatments on metals,<br />",
+    "a": "Surface treatments on metals:<br />",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 7,
+  "link": "https://www.zincoplating.eu/zincoplating-chi-siamo/",
+  "voci": [
+   {
+    "da": "maturata dal 1964, dal suo fondatore Nicola Dicosta, è un grande",
+    "a": "maturata dal 1964 dal suo fondatore Nicola Dicosta è un grande",
+    "occorrenze": 2
+   },
+   {
+    "da": "tutt'ora ne proseguono",
+    "a": "tuttora ne proseguono",
+    "occorrenze": 2
+   },
+   {
+    "da": "ISO 9001 e e soprattutto le omologazioni di aziende primarie del settore Auto, evidenziano la particolare attenzione da parte di Zincoplating srl, nella costante",
+    "a": "ISO 9001 e soprattutto le omologazioni di aziende primarie del settore Auto evidenziano la particolare attenzione da parte di Zincoplating S.r.l. nella costante",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1562,
+  "link": "https://www.zincoplating.eu/en/company/",
+  "voci": [
+   {
+    "da": "Galvanic treatments and specific coatings for metals",
+    "a": "Galvanising treatments and specific coatings for metals",
+    "occorrenze": 2
+   },
+   {
+    "da": "Nicola Di Costa",
+    "a": "Nicola Dicosta",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1495,
+  "link": "https://www.zincoplating.eu/qualita/",
+  "voci": [
+   {
+    "da": "n°1 assorbimento atomico per controllo processi galvanici</li>",
+    "a": "n°1 assorbimento atomico per controllo processi galvanici.</li>",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 2554,
+  "link": "https://www.zincoplating.eu/ambiente-e-sostenibilita/",
+  "voci": [
+   {
+    "da": "Il suo approccio è integrato a sostenibilità e riduzione al minimo di emissione e sprechi.",
+    "a": "Il suo approccio mira a ridurre al minimo le emissioni e gli sprechi.",
+    "occorrenze": 1
+   },
+   {
+    "da": "Il suo approccio è integrato a sostenibilità e riduzione al minimo di emissione e sprechi",
+    "a": "Il suo approccio mira a ridurre al minimo le emissioni e gli sprechi.",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1497,
+  "link": "https://www.zincoplating.eu/servizi-aggiuntivi/",
+  "voci": [
+   {
+    "da": "di particolare torniti",
+    "a": "di particolari torniti",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1571,
+  "link": "https://www.zincoplating.eu/en/services/",
+  "voci": [
+   {
+    "da": "CATAFORESIS",
+    "a": "CATAPHORESIS",
+    "occorrenze": 2
+   },
+   {
+    "da": "cataforesis treatments",
+    "a": "cataphoresis treatments",
+    "occorrenze": 2
+   },
+   {
+    "da": "Other custom checks as required</li>",
+    "a": "Other custom checks as required.</li>",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3800,
+  "link": "https://www.zincoplating.eu/politica-aziendale/",
+  "voci": [
+   {
+    "da": "favorire la relazione con le parti interessate.</li>",
+    "a": "favorire la relazione con le parti interessate;</li>",
+    "occorrenze": 1
+   },
+   {
+    "da": "modelli organizzativi ex D.Lgs. 231/2001.</li>",
+    "a": "modelli organizzativi ex D.Lgs. 231/2001;</li>",
+    "occorrenze": 1
+   },
+   {
+    "da": "gestione (<strong>)?risorse idriche",
+    "a": "gestione \\1delle risorse idriche",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3804,
+  "link": "https://www.zincoplating.eu/en/company-policy/",
+  "voci": [
+   {
+    "da": "Sistema di gestione Qualità e Ambiente",
+    "a": "Quality and Environmental Management System",
+    "occorrenze": 1
+   },
+   {
+    "da": ">La direzione\r\n",
+    "a": ">Management\r\n",
+    "occorrenze": 1
+   },
+   {
+    "da": "and promoting continuous improvement",
+    "a": "and promote continuous improvement",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1525,
+  "link": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/",
+  "voci": [
+   {
+    "da": "Trattamenti superficali",
+    "a": "Trattamenti superficiali",
+    "occorrenze": 1
+   },
+   {
+    "da": "<li>molykote;</li>",
+    "a": "<li>Molykote;</li>",
+    "occorrenze": 1
+   },
+   {
+    "da": "<li>berucoat;</li>",
+    "a": "<li>Berucoat;</li>",
+    "occorrenze": 1
+   },
+   {
+    "da": "<li>fischerscope x-ray;</li>",
+    "a": "<li>Fischerscope X-Ray;</li>",
+    "occorrenze": 2
+   },
+   {
+    "da": "<li>fischer dualscope magne gage;</li>",
+    "a": "<li>Fischer Dualscope Magne-Gage;</li>",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1591,
+  "link": "https://www.zincoplating.eu/en/treatments/galvanising-treatments/",
+  "voci": [
+   {
+    "da": "<li>Ductile zinc-nickel platingZinc flake coating</li>",
+    "a": "<li>Ductile zinc-nickel plating</li>\r\n \t<li>Zinc flake coating</li>",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1512,
+  "link": "https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/",
+  "voci": [
+   {
+    "da": "uniforme e con aderenza massima e con un basso spessore",
+    "a": "uniforme, con massima aderenza e un basso spessore",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1514,
+  "link": "https://www.zincoplating.eu/trattamenti/zinco-nichel/",
+  "voci": [
+   {
+    "da": "Questa tipologia di rivestimento viene applicato",
+    "a": "Questa tipologia di rivestimento viene applicata",
+    "occorrenze": 2
+   },
+   {
+    "da": "Zinco.Nichel nero",
+    "a": "Zinco-Nichel nero",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1583,
+  "link": "https://www.zincoplating.eu/en/treatments/zinc-nickel/",
+  "voci": [
+   {
+    "da": "and in a frame for larger",
+    "a": "and on a rack for larger",
+    "occorrenze": 2
+   },
+   {
+    "da": "increasingly demanding market demands",
+    "a": "increasingly demanding market requirements",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1519,
+  "link": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/",
+  "voci": [
+   {
+    "da": "Prodotti /Sistemi in uso",
+    "a": "Prodotti / Sistemi in uso",
+    "occorrenze": 2
+   },
+   {
+    "da": "(MAGNI SYSTEM \\d+) :",
+    "a": "\\1:",
+    "occorrenze": 12
+   },
+   {
+    "da": "(ZINCATURA+TOP COAT POLIURETANICO)",
+    "a": "(ZINCATURA + TOP COAT POLIURETANICO)",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1587,
+  "link": "https://www.zincoplating.eu/en/treatments/zinc-flake/",
+  "voci": [
+   {
+    "da": "(MAGNI SYSTEM \\d+) :",
+    "a": "\\1:",
+    "occorrenze": 12
+   },
+   {
+    "da": "ZINC OR ZINC-NICHEL + TOP COAT",
+    "a": "ZINC OR ZINC-NICKEL + TOP COAT",
+    "occorrenze": 2
+   },
+   {
+    "da": "DUPLEX (ZINCPLATING +TOP COAT POLYURETHANE</li>",
+    "a": "DUPLEX (ZINC PLATING + TOP COAT POLYURETHANE)</li>",
+    "occorrenze": 2
+   },
+   {
+    "da": "DUPLEX (ZINCO-NICHEL + TOP COAT POLYURETHANE)",
+    "a": "DUPLEX (ZINC-NICKEL + TOP COAT POLYURETHANE)",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1529,
+  "link": "https://www.zincoplating.eu/trattamenti/antifriction-coatings/",
+  "voci": [
+   {
+    "da": "<li>Riduzione dell'attrito e dell'usura;",
+    "a": "<li>riduzione dell'attrito e dell'usura;",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1597,
+  "link": "https://www.zincoplating.eu/en/treatments/anti-friction-coatings/",
+  "voci": [
+   {
+    "da": "<li>**Option to create coatings resistant to mineral oils and chemical</li>",
+    "a": "<li>Option to create coatings resistant to mineral oils and chemicals</li>",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 2111,
+  "link": "https://www.zincoplating.eu/trattamenti/sabbiatura-e-innovazione-come-la-pulizia-dei-metalli-sta-cambiando-il-gioco/",
+  "voci": [
+   {
+    "da": "in molto casi",
+    "a": "in molti casi",
+    "occorrenze": 1
+   },
+   {
+    "da": "automazione di precisione..</p>",
+    "a": "automazione di precisione.</p>",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1564,
+  "link": "https://www.zincoplating.eu/en/treatments/",
+  "voci": [
+   {
+    "da": "]ZINC-NICHEL[",
+    "a": "]ZINC-NICKEL[",
+    "occorrenze": 1
+   },
+   {
+    "da": "LRARN MORE",
+    "a": "LEARN MORE",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1499,
+  "link": "https://www.zincoplating.eu/news-e-video/",
+  "voci": [
+   {
+    "da": "matalmeccanica",
+    "a": "metalmeccanica",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1493,
+  "link": "https://www.zincoplating.eu/capitolati/",
+  "voci": [
+   {
+    "da": "BREMBO BDS 11.22\r\nBREMBO BDS 11.22\r\n",
+    "a": "BREMBO BDS 11.22\r\n",
+    "occorrenze": 2
+   },
+   {
+    "da": "TRIUNPH S 5041",
+    "a": "TRIUMPH S 5041",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1566,
+  "link": "https://www.zincoplating.eu/en/specifications/",
+  "voci": [
+   {
+    "da": "BREMBO BDS 11.22\r\nBREMBO BDS 11.22\r\n",
+    "a": "BREMBO BDS 11.22\r\n",
+    "occorrenze": 2
+   },
+   {
+    "da": "TRIUNPH S 5041",
+    "a": "TRIUMPH S 5041",
+    "occorrenze": 2
+   },
+   {
+    "da": "TOP COAT W102E (PER INOX)",
+    "a": "TOP COAT W102E (FOR STAINLESS STEEL)",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 2384,
+  "link": "https://www.zincoplating.eu/trattamenti/protezione-acciaio-inox/",
+  "voci": [
+   {
+    "da": "carichi di serraggi elevati",
+    "a": "carichi di serraggio elevati",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 2382,
+  "link": "https://www.zincoplating.eu/trattamenti/protezione-alluminio/",
+  "voci": [
+   {
+    "da": "sia a spruzzo che in dip spin.",
+    "a": "sia a spruzzo che in dip-spin.",
+    "occorrenze": 1
+   },
+   {
+    "da": "I prodotti TOP COATS utilizzati",
+    "a": "I prodotti TOP COAT utilizzati",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1533,
+  "link": "https://www.zincoplating.eu/trattamenti/sabbiatura-deidrogenazione/",
+  "voci": [
+   {
+    "da": "laddove necessita avere una determinata",
+    "a": "laddove è necessario ottenere una determinata",
+    "occorrenze": 2
+   },
+   {
+    "da": "laddove il rivestimento viene eseguito",
+    "a": "laddove il rivestimento viene applicato",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1527,
+  "link": "https://www.zincoplating.eu/trattamenti/sigillatura/",
+  "voci": [
+   {
+    "da": "laddove necessita un apporto",
+    "a": "laddove è necessario un apporto",
+    "occorrenze": 2
+   },
+   {
+    "da": "Zinc Protector strato Max Black FC 8.14:</li>",
+    "a": "Zinc Protector strato Max Black FC 8.14;</li>",
+    "occorrenze": 1
+   },
+   {
+    "da": "Coventya/Mac Dermid",
+    "a": "Coventya/MacDermid",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1593,
+  "link": "https://www.zincoplating.eu/en/treatments/sealing/",
+  "voci": [
+   {
+    "da": "Zinc Protector strato Max Black FC 8.14",
+    "a": "Zinc Protector Max Black FC 8.14",
+    "occorrenze": 2
+   },
+   {
+    "da": "Coventya/Mac Dermid",
+    "a": "Coventya/MacDermid",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 1530,
+  "link": "https://www.zincoplating.eu/trattamenti/top-coat/",
+  "voci": [
+   {
+    "da": "trattamenti anti corrosione",
+    "a": "trattamenti anticorrosione",
+    "occorrenze": 2
+   },
+   {
+    "da": "ampia gamma di colori ;",
+    "a": "ampia gamma di colori;",
+    "occorrenze": 2
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 2112,
+  "link": "https://www.zincoplating.eu/trattamenti/zinco-lamellare-levoluzione-dei-trattamenti-superficiali-nel-settore-automotive/",
+  "voci": [
+   {
+    "da": "più piccole ed ad alta resistenza",
+    "a": "più piccole e ad alta resistenza",
+    "occorrenze": 1
+   },
+   {
+    "da": "all' utilizzo",
+    "a": "all'utilizzo",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3814,
+  "link": "https://www.zincoplating.eu/trattamenti/zincoplating-investe-nel-futuro-la-nuova-linea-galvanica-tra-innovazione-4-0-sostenibilita-e-sicurezza/",
+  "voci": [
+   {
+    "da": "“dialoga”con",
+    "a": "“dialoga” con",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3830,
+  "link": "https://www.zincoplating.eu/senza-categoria/qualita-documentazione-ppap-approccio-alla-metodologia/",
+  "voci": [
+   {
+    "da": "Competenza, controllo, Conformità",
+    "a": "Competenza, controllo, conformità",
+    "occorrenze": 1
+   }
+  ],
+  "titolo": [
+   "QUALITA’ – Documentazione PPAP – Approccio alla metodologia",
+   "QUALITÀ – Documentazione PPAP – Approccio alla metodologia"
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3841,
+  "link": "https://www.zincoplating.eu/senza-categoria/rivestimento-acciaio-inox/",
+  "voci": [
+   {
+    "da": "su elementi di fissaggio filettati</li>",
+    "a": "su elementi di fissaggio filettati;</li>",
+    "occorrenze": 1
+   },
+   {
+    "da": "Automotive fluid testing</li>",
+    "a": "Automotive fluid testing;</li>",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3858,
+  "link": "https://www.zincoplating.eu/senza-categoria/supporto-tecnico-importanza-in-fase-progettuale/",
+  "voci": [
+   {
+    "da": "prime fasi di sviluppo del prodotto, la Zincoplating affianca",
+    "a": "prime fasi dello sviluppo del prodotto, Zincoplating affianca",
+    "occorrenze": 1
+   },
+   {
+    "da": "non solo fornitore: Supportare i clienti",
+    "a": "non solo fornitore: supportare i clienti",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ },
+ {
+  "id": 3849,
+  "link": "https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/",
+  "voci": [
+   {
+    "da": "Zincoplating si caratterizza dalla qualità al rispetto ambientale.",
+    "a": "Zincoplating si distingue per la qualità e il rispetto ambientale.",
+    "occorrenze": 1
+   }
+  ],
+  "esito": "dry-run"
+ }
+]
