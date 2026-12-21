@@ -40,6 +40,10 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 | Cookie Policy UE: email "amnistrazione@", testi in inglese, cookie da completare | **Serve Amministratore**: il testo è generato dal plugin Complianz | Amministratore |
 | Categoria predefinita "Senza categoria" | **Serve Amministratore** (rinomina con redirect degli URL `/senza-categoria/...`) | Amministratore |
 | "By / Published On" → "Di Zincoplating / Pubblicato il", date in italiano nelle anteprime | **Serve Amministratore**: diciture generate dal tema | Amministratore |
-| Modulo contatti EN ("PROVINCE", "SUBJECT") e testi "CONTACT ZINCOPLATING", "Mon-Fri" | **Da verificare**: non sono nel contenuto della pagina (modulo e sezione Avada separati) | IT (verifica) / Amministratore |
+| Testi "CONTACT ZINCOPLATING" e "Mon–Fri" nella pagina Contact Us | **Fatto** (M-08) | IT, 21/12 |
+| Etichette del modulo contatti EN ("PROVINCE", "SUBJECT") | **Serve Amministratore**: modulo Avada separato, accesso negato all'Editore | Amministratore |
+| Verifiche chieste da MC sugli URL | **Fatte il 21/12**: `/trattamenti-superficiali/` non esiste (404) e nessuna pagina la collega; `/en/galvanising-treatments/` e `/azienda/zincoplating-chi-siamo/` vengono già reindirizzati da WordPress alla pagina giusta; `/cookie-policy/` esiste (vecchia, problema B6); `meta author` è doppio sugli articoli (si toglie dalle opzioni del tema, Amministratore) | IT, 21/12 |
+| Meta "da mantenere" di 2 articoli (Zincoplating investe nel futuro, PPAP) | **Da confermare con MC**: il testo indicato come "attuale" non era quello di Yoast ma l'estratto automatico di Avada; ho applicato il testo di MC, la versione precedente è nel backup | MC |
+| Carosello Antifriction con la stessa foto ripetuta | **Da decidere con MC**: il carosello contiene una sola foto (si ripete); MC propone due soluzioni alternative (foto fissa o seconda foto, che va fornita) | MC (+ cliente per una foto nuova) |
 | Tag title "facoltativi" (News e Video, Zamak Protection) | **Non applicati**: MC li indica come facoltativi; si fanno se MC conferma | MC |
 | Proposta di cambiare l'URL `/en/company/` | **Non fatto**: cambiare URL richiede redirect (Amministratore) e non è necessario | MC / Amministratore |

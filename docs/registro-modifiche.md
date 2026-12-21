@@ -115,6 +115,12 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 **Cosa:** in `/en/contact-us/where-we-are/` (1577) i due pulsanti del tema demo puntavano a `/get-quote/` e `/work/` (404); ora puntano a `/en/contact-us/`, come chiede MC. Backup: `scans/2026-12-21_fase2-mc/link_prima_1577.json`. Verifica: contenuto salvato = previsto, 0 link residui. La pagina resta comunque una pagina demo da rifare o togliere (A3, decisione del cliente).
 
+## M-08 – 21/12/2026 – Due correzioni di MC sulla pagina Contact Us (Editore)
+
+**Cosa:** in `/en/contact-us/` (1575) "contact zincplating" → "contact zincoplating" (a video appare in maiuscolo: CONTACT ZINCOPLATING) e "Lun–Ven 9.00–18.00" → "Mon–Fri 9.00–18.00". Erano sfuggite a M-05 perché nel documento di MC sono scritte con maiuscole e trattino diversi da quelli del sito. Backup: `scans/2026-12-21_fase2-mc/contatti_prima_1575.json`. Verifica: contenuto salvato = previsto; sul sito pubblico compaiono i testi nuovi.
+
+**Non fatto:** "PROVINCIA" → "PROVINCE" e "OBJECT" → "SUBJECT" sono etichette del modulo Avada (id 2954): l'Editore riceve "accesso negato" (403) sui moduli, serve l'Amministratore.
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
