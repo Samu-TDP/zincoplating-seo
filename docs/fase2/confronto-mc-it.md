@@ -30,7 +30,7 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 | Modifiche al testo "Da → A" e correzioni a parole (refusi, punteggiatura, traduzioni EN) | **Fatto** su 36 pagine, 75 correzioni (M-05) | IT, 21/12 |
 | H1 proposti | **Fatto** (M-06): un H1 per dispositivo col testo di MC, tolti gli H1 annidati su 39 pagine | IT, 21/12 |
 | Pulsanti `/get-quote/` e `/work/` in Where We Are | **Fatto** (M-07): puntano a `/en/contact-us/` | IT, 21/12 |
-| Testi alternativi delle immagini (≈250) | **Da abbinare con MC**: in 42 pagine su 53 il numero di proposte non corrisponde alle immagini presenti, e 37 immagini sono condivise tra pagine IT ed EN. Tabella pronta: `alt-abbinamento.md` | MC conferma → IT |
+| Testi alternativi delle immagini (≈250) | **Da abbinare con MC**: in 42 pagine su 53 il numero di proposte non corrisponde alle immagini presenti, nell'ordine diverso da quello del sito, e la grande immagine in alto ("Testata") è uno sfondo dello slider Avada, che non ha alt. Solo 11 immagini (soprattutto loghi dei partner) sono usate sia in pagine IT sia EN. Tabella pronta: `alt-abbinamento.md` | MC conferma → IT |
 | "99%" → "99,9%" (zincatura elettrolitica IT/EN); valori tecnici e codice "P06G" di Top Coats EN | **In attesa**: MC stesso chiede conferma del dato tecnico | Cliente → IT |
 | Pagine Dove siamo / Where We Are da rifare | **In attesa**: decisione del cliente (pagine demo, problema A3) | Cliente |
 | Banner "AZIENDA" → `/zincoplating-chi-siamo/` (34 pagine), doppio spazio "TRATTAMENTI  E", H1 del banner | **Serve Amministratore**: il banner è nel Layout Avada "IT Footer" | Amministratore |

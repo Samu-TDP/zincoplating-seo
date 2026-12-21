@@ -125,7 +125,7 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 | Proposta | Perché non è stata fatta |
 |---|---|
-| Testi alternativi delle immagini proposti da MC | In 42 pagine su 53 il numero di proposte non corrisponde alle immagini; le immagini sono condivise tra IT ed EN (un solo alt nella libreria media). Abbinamento da confermare con MC: `docs/fase2/alt-abbinamento.md` |
+| Testi alternativi delle immagini proposti da MC | In 42 pagine su 53 il numero di proposte non corrisponde alle immagini; spesso in ordine diverso dal sito; 11 immagini sono usate sia in pagine IT sia EN (un solo alt nella libreria media). Abbinamento da confermare con MC: `docs/fase2/alt-abbinamento.md` |
 | Togliere dalla pubblicazione `/contatti/dove-siamo/`, `/en/contact-us/where-we-are/`, `/cookie-policy/` | Contenuti del cliente: serve il suo consenso (l'Editore potrebbe farlo tecnicamente) |
 | Footer IT/EN, opzioni Avada, impostazioni Yoast, redirect 301 | Servono permessi da Amministratore |
 | Rinomina "Senza categoria" e "trattamenti" | Servono i redirect 301 degli archivi (plugin Redirection, Amministratore) |
