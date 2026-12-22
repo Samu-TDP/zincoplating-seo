@@ -30,31 +30,36 @@ Gli elementi Immagine (schede) e Carosello di Avada **possono avere un alt propr
 | # | Dubbio | Pag. Word / riga .md | Pagina del sito |
 |---|---|---|---|
 | B1 | Stessa foto, descrizioni MC **contraddittorie** (14 foto, tabella sotto). Ora sappiamo che schede e caroselli accettano un alt proprio per pagina. Resta però da capire quale foto descrive davvero ciascun testo. Probabilmente MC ha numerato le foto dei caroselli in un ordine diverso da quello del sito. Su /qualita/ è stato verificato a occhio: l'ordine di MC non coincide con quello del sito. | vedi tabella | vedi tabella |
-| B2 | Meno descrizioni che foto: /qualita/ e /en/quality/ 4 su 5 (manca la foto 2, tecnico allo strumento con finestra arancione); zinc-nickel EN 1 su 5; zinc flake EN 1 su 4; caroselli Chi siamo/Company 3 su 19; capitolati/specifications 4 loghi su 8 immagini. Le foto mancanti le scrive IT o MC? | 6–7, 15, 16, 3–6, 28–29 | rispettive pagine |
-| B3 | Alt "Articolo" in home, News e Archivio: riguardano le **immagini di copertina** degli articoli, che spesso compaiono anche nei caroselli (3331, 3332, 3327, 3360, 3426). La foto 3838 è la copertina sia di Codice etico sia di Modello 231. Quale testo prevale? | 2, 27, 35 / 1787 | /, /news-e-video/, /archivio-articoli/ |
+| B2 | Meno descrizioni che foto. **Ricontrollato a occhio il 22/12.** Capitolati/specifications e Chi siamo/Company sono completi: le "immagini in più" sono gli stessi 4 loghi ripetuti (copia desktop e copia mobile). I loghi oggi hanno alt **vuoto**. Mancano davvero: /qualita/ e /en/quality/ foto 2 (3348/3415, che ha già un alt corretto, «Strumentazione di laboratorio…»: proposta IT, lasciarlo); zinc-nickel EN 4 foto su 5 e zinc flake EN 3 su 4 (proposta IT: tradurre i testi IT di MC delle stesse foto, abbinati per contenuto). | 6–7, 15, 16, 3–6, 28–29 / 299–305, 333–339, 703–711, 747, 791–797, 843 | rispettive pagine |
+| B3 | Alt "Articolo" in home, News e Archivio: riguardano le **immagini di copertina** degli articoli. La copertina usa sempre l'alt della Libreria, uno solo per foto. Oggi 3838 (facciata, copertina di Codice etico **e** Modello 231) e 3862 (riunione, Supporto tecnico) hanno alt vuoto. Proposta IT: Libreria = testo "Articolo" di MC (1077 = 1105, 1991, 1937, 1961); nei caroselli alt proprio per pagina, quindi niente conflitti. | 2, 27, 35 / 63–67, 1379–1383, 1795–1813 | /, /news-e-video/, /archivio-articoli/ |
 | B4 | Meta "da mantenere" di due articoli. Il testo che MC indica come attuale era l'estratto automatico di Avada, non la meta salvata. IT ha applicato il testo di MC; la versione precedente è nel backup. Va bene così o si torna alla precedente? Precedente 1: «Scopri la nuova linea galvanica 4.0 di Zincoplating Srl: innovazione, automazione e sostenibilità nei trattamenti superficiali». Precedente 2: «Scopri come Zincoplating Srl garantisce qualità e affidabilità grazie alla metodologia e documentazione PPAP». | 37 / 1895; 38 / 1919 | articoli "Zincoplating investe nel futuro" e "Qualità – PPAP" |
-| B5 | Categoria degli articoli: MC propone 2–3 alternative per ogni articolo. Inoltre il cambio modifica l'URL e richiede un redirect 301, che si imposta solo con l'accesso Amministratore. Quale categoria scegliamo? | 20–22 / 1025, 1059, 1087 | articoli /senza-categoria/… |
+| B5 | Categoria degli articoli: MC propone 2–3 alternative per 4 articoli (Certificazioni, Codice etico, Modello 231, Fotovoltaico). Il cambio modifica l'URL. **Verificato il 22/12:** WordPress manda già da solo un 301 dal vecchio indirizzo al nuovo (es. /azienda/il-codice-etico-di-zincoplating/ → 301 → /senza-categoria/…), quindi l'accesso Amministratore non serve. Proposta IT: Certificazioni e Fotovoltaico → "Ambiente e sostenibilità"; Codice etico e Modello 231 → "Azienda". | 20–22 / 1053, 1081, 1109, 1137 | articoli /senza-categoria/… |
 | B6 | URL Company: due alternative (/en/zincoplating-company/ o /en/about-zincoplating/). IT consiglia di **non** cambiarlo: il vantaggio è piccolo e servono redirect, quindi l'accesso Amministratore. | 6 / 273 | /en/company/ |
 | B7 | MC scrive che non esiste una pagina "Cookie Policy" separata. Esiste invece /cookie-policy/, una pagina vecchia (B6 in problemi-fase1.md). Va tolta? Toglierla richiede un redirect. | 19 / 963 | /cookie-policy/ |
 
-### Tabella B1: foto con descrizioni contraddittorie
+### Tabella B1: abbinamento per contenuto (controllo a occhio del 22/12)
 
-| File (ID media) | Dove compare e cosa descrive MC |
+Nei caroselli MC ha numerato le foto in un ordine diverso da quello del sito. I testi di MC sono quasi tutti giusti: basta abbinarli guardando la foto, non la posizione. "Foto 1, 2…" è l'ordine in cui compaiono sul sito. Il numero dopo la freccia è la riga del .md da usare.
+
+| Pagina (ID) | Foto sul sito → riga .md |
 |---|---|
-| sigillatura-01 (3321) | Home, scheda 6: "ventola metallica"; /trattamenti/, scheda 6: "staffe appese su telaio" |
-| sealing-01 (3419) | come sopra, versione EN |
-| sigillatura-02 (3341) | /trattamenti-superficiali/, carosello 2: "fascette e minuterie zincate"; /sigillatura/, carosello 1: "staffe appese su telaio" |
-| zincatura-elettrolitica-01 (3343) | home e /trattamenti/: "minuteria, staffe, clip"; /zincatura-elettrolitica/, carosello 3: "ingranaggi, perni, raccordi" |
-| electrolytic-galvanizing-01 (3399) | come sopra, versione EN |
-| zincatura-elettrolitica-03 (3325) | /trattamenti-superficiali/, carosello 3: "cilindri a finitura nera"; /zincatura-elettrolitica/, carosello 1: "minuteria" |
-| electrolytic-galvanizing-03 (3401) | come sopra, versione EN |
-| sealing-02 (3420) | /en/galvanising-treatments/, carosello 1: "fan components on a rack"; /en/sealing/, carosello 3: "pile of cylindrical bushings" |
-| zinco-nichel-01 (3361) | home e /trattamenti/: "componente rettangolare scuro"; /zinco-nichel/, carosello 1: "piastre metalliche… piegatura" |
-| zinco-nichel-04 (3327) | /zinco-nichel/, carosello 4: "viti e bulloni neri"; articolo zinco-nichel: "assortimento di componenti" |
-| zinco-lamellare-01 (3357) | home e /trattamenti/: "viti"; /zinco-lamellare/, carosello 4: "staffa e minuteria" |
-| zinco-lamellare-04 (3360) | /zinco-lamellare/, carosello 1: "componenti appesi su telaio"; /top-coat/, carosello 4: "raccordi, clip e molla blu/neri/argento"; articolo zinco lamellare: "componente cilindrico" |
-| protezione-acciaio-inox-01 (3318) | /trattamenti/, scheda 9: "fila di sette viti"; /protezione-acciaio-inox/, carosello 1: "due viti flangiate Torx" |
-| stainless-steel-protection-01 (3426) | come sopra, versione EN; articolo inox: "viti e perni Magni 504" |
+| /trattamenti/trattamenti-superficiali/ (1525) | 1: 3356 cilindri neri → 571; 2: 3341 telaio con staffe e mozzo ventola → 567; 3: 3325 fascette lucide → 569 |
+| /en/galvanising-treatments/ (1591) | 1: 3420 → 601; 2: 3395 → 605; 3: 3401 → 603 |
+| /trattamenti/sigillatura/ (1527) | 3341 → 1683; 3352 → 1685; 3353 → 1687 (ordine già giusto) |
+| /en/treatments/sealing/ (1593) | 1: 3422 boccole → 1715; 2: 3421 viti scure → 1713; 3: 3420 → 1711 |
+| /trattamenti/zincatura-elettrolitica/ (1512) | 1: 3325 → 641; 2: 3324 ingranaggi → 643; 3: 3343 minuteria → 639 |
+| /en/treatments/zinc-electroplating/ (1581) | 1: 3401 → 671; 2: 3400 → 673; 3: 3399 → 669 |
+| /trattamenti/protezione-acciaio-inox/ (2384) | 1: 3318 fila di sette viti → 1499; 2: 3335 due Torx → 1497; 3: 3334 cinque viti nere → 1501 |
+| /en/treatments/stainless-steel-protection/ (1579) | 1: 3426 → 1523; 2: 3427 → 1525; 3: 3428 → 1521 |
+| /trattamenti/zinco-nichel/ (1514) | 1: 3361 scatola scura lucida → 707; 2: 3326 piastre → 703; 3: 3314 boccole filettate → 711; 4: 3327 flangia e perni → 705; 5: 3328 bulloni neri → 709 |
+| /trattamenti/zinco-lamellare/ (1519) | 1: 3360 ugello spray → 795; 2: 3359 telai → 791; 3: 3358 staffa e minuteria → 797; 4: 3357 viti → 793 |
+| /trattamenti/top-coat/ (1530) | 1: 3322 assortimento blu → 1743; 2: 3323 raccordo blu → 1737; 3: 3354 molla scura → 1739; 4: 3360 ugello → 1741 |
+| Schede home (1470) | 3343 → 53; 3361 → 55; 3357 → 57; 3321 → 61 |
+| Schede /en/ (1556) | 3399 → 127; 3419 → 135 |
+| Schede /trattamenti/ (9) | 3343 → 1195; 3361 → 1197; 3357 → 1199; 3318 → 1209; scheda 6 (3321): **riga 1203 sbagliata** (descrive staffe appese, la foto non le mostra) → usare 61 |
+| Schede /en/treatments/ (1564) | 3399 → 1247; 3426 → 1261; scheda 6 (3419): **riga 1255 sbagliata** → usare 135 |
+
+Alt della Libreria proposto (vale per copertine, elenchi articoli e come riserva): 3321 → 61, 3419 → 135, 3341 → 1683, 3420 → 1711, 3343 → 1195, 3399 → 1247, 3325 → 641, 3401 → 671, 3361 → 1197, 3327 → 1887, 3357 → 1199, 3360 → 795 (la riga 1807 dice «componente cilindrico», ma è un ugello), 3318 → 1499, 3426 → 1961.
 
 ### Tabella A5: foto con due descrizioni corrette (controllo a occhio del 22/12)
 
