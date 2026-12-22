@@ -2,8 +2,8 @@
 
 Questo file raccoglie solo le istruzioni di MC che IT potrebbe applicare con il ruolo **Editore** ma che non ha ancora applicato, perché il testo si presta a più letture. Non comprende le attività che richiedono l'accesso Amministratore o i dati del cliente: sono elencate in [confronto-mc-it.md](confronto-mc-it.md).
 
-- **Pag. Word**: pagina del file `SEO Zincoplating (MC).docx` esportato in PDF (40 pagine).
-- **Riga .md**: riga della versione Markdown `SEO_Zincoplating.md`, preparata dal referente IT.
+- **Pag. Word**: pagina del documento Word originale di MC esportato in PDF (40 pagine). Il file è stato tolto dal repository il 22/12 e resta nella cronologia git (commit 66583f9).
+- **Riga .md**: riga di [SEO_Zincoplating.md](SEO_Zincoplating.md), la versione Markdown dello stesso documento.
 - **Percorso WordPress**: tutti i percorsi partono da <https://www.zincoplating.eu/wp-admin/>.
 
 ## Come funzionano gli alt su questo sito
@@ -20,13 +20,14 @@ Gli elementi Avada (carosello, immagine, scheda) **non hanno un proprio campo al
 | A2 | "Tag title facoltativo" | 27 / 1359 e 32 / 1609 | /news-e-video/ e /en/treatments/zamak-protection/ | Applicarli entrambi. Il title inglese attuale dice "Zama" invece di "Zamak", quello di MC corregge l'errore. |
 | A3 | Carosello Antifriction: «la foto compare due volte». MC propone due soluzioni: foto fissa oppure seconda foto | 17 / 875 | /trattamenti/antifriction-coatings/ e versione EN | Il carosello contiene **una sola** foto (3347 IT, 3402 EN) che si ripete. Sostituirlo con un'immagine fissa. La seconda foto andrebbe chiesta al cliente. |
 | A4 | Alt delle foto del team («Ritratto di Rosa Schiariti, Presidente…») | 4 / 189 e 5 | /zincoplating-chi-siamo/ e /en/company/ | Non applicabile senza cambiare il nome visibile. Il nome è già un alt corretto. Informare MC. |
-| A5 | Stessa foto, descrizioni MC **compatibili** ma scritte diversamente (11 foto, elenco sotto la tabella B1) | vedi tabella | vedi tabella | Usare il testo della pagina del trattamento, cioè la più specifica. Per i loghi condivisi IT/EN usare il nome del marchio. |
+| A5 | Stessa foto, due descrizioni MC **entrambe corrette** (11 foto, controllate a occhio il 22/12) | tabella A5 | tabella A5 | Scegliere la descrizione più fedele alla foto (tabella A5). |
+| A6 | Alluminio: MC descrive le 3 foto del carosello in un ordine diverso da quello del sito, ma ogni descrizione corrisponde chiaramente a una foto (controllo a occhio). Le 3 foto sono **condivise** dalla pagina IT e da quella EN: si può salvare un solo alt. | 30–31 / 1547–1551; 31 / 1571–1575 | /trattamenti/protezione-alluminio/ e /en/treatments/aluminum-protection/ | Abbinare per contenuto (tabella A5). Caricare una copia delle 3 foto per la pagina EN, così ognuna ha l'alt nella sua lingua. Per i loghi condivisi IT/EN usare il nome del marchio. |
 
 ## B. Domande per MC
 
 | # | Dubbio | Pag. Word / riga .md | Pagina del sito |
 |---|---|---|---|
-| B1 | Stessa foto, descrizioni MC **contraddittorie** (15 foto, tabella sotto). Probabilmente MC ha numerato le foto dei caroselli in un ordine diverso da quello del sito. Su /qualita/ è stato verificato a occhio: l'ordine di MC non coincide con quello del sito. | vedi tabella | vedi tabella |
+| B1 | Stessa foto, descrizioni MC **contraddittorie** (14 foto, tabella sotto). Probabilmente MC ha numerato le foto dei caroselli in un ordine diverso da quello del sito. Su /qualita/ è stato verificato a occhio: l'ordine di MC non coincide con quello del sito. | vedi tabella | vedi tabella |
 | B2 | Meno descrizioni che foto: /qualita/ e /en/quality/ 4 su 5 (manca la foto 2, tecnico allo strumento con finestra arancione); zinc-nickel EN 1 su 5; zinc flake EN 1 su 4; caroselli Chi siamo/Company 3 su 19; capitolati/specifications 4 loghi su 8 immagini. Le foto mancanti le scrive IT o MC? | 6–7, 15, 16, 3–6, 28–29 | rispettive pagine |
 | B3 | Alt "Articolo" in home, News e Archivio: riguardano le **immagini di copertina** degli articoli, che spesso compaiono anche nei caroselli (3331, 3332, 3327, 3360, 3426). La foto 3838 è la copertina sia di Codice etico sia di Modello 231. Quale testo prevale? | 2, 27, 35 / 1787 | /, /news-e-video/, /archivio-articoli/ |
 | B4 | Meta "da mantenere" di due articoli. Il testo che MC indica come attuale era l'estratto automatico di Avada, non la meta salvata. IT ha applicato il testo di MC; la versione precedente è nel backup. Va bene così o si torna alla precedente? Precedente 1: «Scopri la nuova linea galvanica 4.0 di Zincoplating Srl: innovazione, automazione e sostenibilità nei trattamenti superficiali». Precedente 2: «Scopri come Zincoplating Srl garantisce qualità e affidabilità grazie alla metodologia e documentazione PPAP». | 37 / 1895; 38 / 1919 | articoli "Zincoplating investe nel futuro" e "Qualità – PPAP" |
@@ -52,9 +53,27 @@ Gli elementi Avada (carosello, immagine, scheda) **non hanno un proprio campo al
 | zinco-lamellare-04 (3360) | /zinco-lamellare/, carosello 1: "componenti appesi su telaio"; /top-coat/, carosello 4: "raccordi, clip e molla blu/neri/argento"; articolo zinco lamellare: "componente cilindrico" |
 | protezione-acciaio-inox-01 (3318) | /trattamenti/, scheda 9: "fila di sette viti"; /protezione-acciaio-inox/, carosello 1: "due viti flangiate Torx" |
 | stainless-steel-protection-01 (3426) | come sopra, versione EN; articolo inox: "viti e perni Magni 504" |
-| aluminum-protection-01 (3392) | /en/treatments/, scheda 8: "assortimento di componenti in alluminio"; carosello 3 di /protezione-alluminio/ (IT ed EN): "lotto di piccoli perni". Il testo della scheda 8 coincide con quello che MC assegna al carosello 1 (foto 3394). |
 
-**Foto con descrizioni compatibili (A5).** Sono 11: 3355, 3429, 3342, 3403, 3410, 3432, 3331, 3332, 3351, 3423 e 3347. Le foto 3393 e 3394 compaiono sia sulla pagina IT sia su quella EN dell'alluminio: si può salvare un solo alt, quindi va scelta una lingua.
+### Tabella A5: foto con due descrizioni corrette (controllo a occhio del 22/12)
+
+"Scelta" indica la riga del .md con il testo proposto. Per le copie inglesi si usa il testo inglese corrispondente.
+
+| File (ID) | Cosa si vede | Dove compare (riga .md) | Alt attuale | Scelta |
+|---|---|---|---|---|
+| trattamenti-superficiali-01 (3355) | pezzi cilindrici zigrinati appesi ai telai | home scheda 1 (51); /trattamenti/ scheda 1 (1193) | "Zincoplating - Trattamenti superficiali e galvanici" | 1193 |
+| surface-treatments-01 (3429) | stessa foto, versione EN | /en/ scheda 1 (125); /en/treatments/ scheda 1 (1245) | "Zincoplating - Surface and galvanic treatments" | 1245 |
+| top-coat-01 (3342) | molla, raccordi e boccole su fondo chiaro | home scheda 5 (59); /trattamenti/ scheda 5 (1201) | "Rivestimento protettivo Top Coat trasparente…" | 1201 |
+| en-top-coat-01 (3403) | stessa foto, versione EN | /en/ scheda 5 (133); /en/treatments/ scheda 5 (1253) | "Transparent top coat layer…" | 1253 |
+| flake-zinc-01 (3410) | quattro viti argentate su fondo scuro | /en/ scheda 4 (131); /en/treatments/ scheda 4 (1251) | "Water-based, Cr-free zinc flake coating…" | 1251 |
+| zinc-nickel-01 (3432) | scatola metallica stampata scura e lucida | /en/ scheda 3 (129); /en/treatments/ scheda 3 (1249) | "Steel fasteners…" (**sbagliato**: nella foto non ci sono viti) | 1249 |
+| ambiente-sostenibilita-02 (3331) | torri di abbattimento fumi | home articolo 3 (67); /ambiente-e-sostenibilita/ carosello 2 (373); articolo certificazioni (1049) | vuoto | 373 |
+| ambiente-sostenibilita-03 (3332) | vista aerea dei pannelli fotovoltaici sul tetto | /ambiente-e-sostenibilita/ carosello 3 (375); articolo fotovoltaico (1133) | "Zincoplating - Impegno per l'ambiente - Pannelli Solari" | 375 |
+| servizi-aggiuntivi-01 (3351) | testa di una macchina utensile sopra una piastra | /servizi-aggiuntivi/ carosello 1 (439); /trattamenti/ scheda 12 (1215) | vuoto | 1215 |
+| services-01 (3423) | stessa foto, versione EN | /en/services/ carosello 1 (479); /en/treatments/ scheda 12 (1267) | vuoto | 1267 |
+| antifriction-coating-01 (3347) | mucchio di viti scure | /trattamenti/antifriction-coatings/ (871); /trattamenti/ scheda 10 (1211) | "Viti trattate con rivestimento antifrizione…" | 871 |
+| aluminum-protection-01 (3392) | assortimento: raccordo filettato nero, pezzo centrale argentato, perni | carosello 3 IT/EN; /trattamenti/ e /en/treatments/ scheda 8 (1207, 1259) | "Treated aluminium surface…" | 1547 / 1571 (= 1207 / 1259) |
+| aluminum-protection-03 (3394) | due flange circolari, una nera e una argentata | carosello 1 IT/EN | "Aluminium component with anti-corrosion…" | 1549 / 1573 |
+| aluminum-protection-02 (3393) | mucchio di piccoli perni su una linea di lavorazione | carosello 2 IT/EN | "Mechanical aluminium parts…" | 1551 / 1575 |
 
 ## C. Già applicato interpretando il testo (MC conferma e basta)
 
