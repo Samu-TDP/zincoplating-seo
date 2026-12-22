@@ -2,7 +2,7 @@
 
 Per ogni pagina: le proposte di MC (nell'ordine del documento) e le immagini presenti nel contenuto della pagina, nell'ordine in cui compaiono (le copie desktop/mobile contano una volta). **Conteggi uguali** = abbinamento probabile in ordine; **diversi** = da confermare con MC prima di modificare. Logo, banner del footer e testate con immagine di sfondo non sono nel contenuto (tema/Layout Avada: servono permessi di Amministratore; per gli sfondi decorativi MC indica alt vuoto).
 
-Riepilogo: 11 pagine con conteggi uguali, 42 con conteggi diversi.
+Riepilogo: 11 pagine con conteggi uguali, 42 con conteggi diversi. Attenzione: il confronto mette insieme le voci "Testata" (sfondi dello slider, non modificabili dall'Editore) e le immagini del contenuto, quindi questi numeri sovrastimano le differenze. L'analisi per tipo di elemento, con le foto in conflitto, è in [dubbi-mc.md](dubbi-mc.md).
 
 ## Home (italiano) — /
 
