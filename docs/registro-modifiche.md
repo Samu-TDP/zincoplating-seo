@@ -121,11 +121,28 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 **Non fatto:** "PROVINCIA" → "PROVINCE" e "OBJECT" → "SUBJECT" sono etichette del modulo Avada (id 2954): l'Editore riceve "accesso negato" (403) sui moduli, serve l'Amministratore.
 
+## M-09 – 22/12/2026 – Dubbi A1–A6 sul documento di MC (Editore)
+
+**Cosa:** le decisioni prese con il referente IT il 22/12 sui dubbi del gruppo A ([fase2/dubbi-mc.md](fase2/dubbi-mc.md)). Script: `tools/apply_dubbi_a.py`. Backup: `scans/2026-12-22_fase2-dubbiA/`. Verifica: `python tools/apply_dubbi_a.py check` sul sito pubblicato, **35 controlli su 35 OK**.
+
+| # | Cosa | Pagine (id) |
+|---|---|---|
+| A1 | Frase chiave Yoast "contatti zincoplating". Prima nel campo c'era "Zincoplating Srl \| Come contattarci", un title finito nel campo sbagliato. | /contatti/ (15) |
+| A2 | Title "News, Video e Approfondimenti Galvanici \| Zincoplating" (prima "News & Video \| Zincoplating Srl"). Title "Protection Treatments for Zamak \| Zincoplating Srl" (prima "…for Zama…"). | /news-e-video/ (1499), /en/treatments/zamak-protection/ (1585) |
+| A3 | Carosello con una sola foto (che mostrava l'inizio della stessa foto accanto) sostituito da un'immagine fissa, nella copia per computer e in quella per cellulare. Stesso bordo, 40 px di margine sotto per lasciare lo spazio di prima. Controllo visivo prima/dopo su computer e cellulare. | /trattamenti/antifriction-coatings/ (1529), /en/treatments/anti-friction-coatings/ (1597) |
+| A4 | Nessuna modifica: l'elemento Persona di Avada usa il nome della persona come alt. | — |
+| A5 | Alt della Libreria Media su 15 foto (comprese le 3 di A6). Alt proprio, col testo di MC di quella pagina, su 10 schede: home IT 2, home EN 4, /trattamenti/ 2, /en/treatments/ 2. Alt nel testo dell'articolo Certificazioni. | 1470, 1556, 9, 1564, 3849 |
+| A6 | Alluminio: alt italiani nella Libreria, alt inglesi propri nel carosello della pagina inglese (3 foto × copia computer/cellulare) e nella scheda 8 di /en/treatments/. Nessuna copia delle foto da caricare. | 1589, 1564 |
+
+**Scoperte utili per il resto della fase 2:**
+- Gli elementi Immagine e Carosello di Avada 7.15.5 accettano un alt proprio, che vale al posto di quello della Libreria. Lo stesso file può quindi avere alt diversi su pagine diverse.
+- Le foto inserite nel testo di un articolo con l'editor classico hanno l'alt copiato al momento dell'inserimento e non seguono la Libreria. È il caso dell'articolo Certificazioni, ed è l'unica foto di questo tipo tra quelle toccate.
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
 |---|---|
-| Testi alternativi delle immagini proposti da MC | In 42 pagine su 53 il numero di proposte non corrisponde alle immagini; spesso in ordine diverso dal sito; 11 immagini sono usate sia in pagine IT sia EN (un solo alt nella libreria media). Abbinamento da confermare con MC: `docs/fase2/alt-abbinamento.md` |
+| Testi alternativi delle immagini proposti da MC (tranne quelli di M-09) | In 42 pagine su 53 il numero di proposte non corrisponde alle immagini; spesso in ordine diverso dal sito; 11 immagini sono usate sia in pagine IT sia EN (un solo alt nella libreria media). Abbinamento da confermare con MC: `docs/fase2/alt-abbinamento.md` |
 | Togliere dalla pubblicazione `/contatti/dove-siamo/`, `/en/contact-us/where-we-are/`, `/cookie-policy/` | Contenuti del cliente: serve il suo consenso (l'Editore potrebbe farlo tecnicamente) |
 | Footer IT/EN, opzioni Avada, impostazioni Yoast, redirect 301 | Servono permessi da Amministratore |
 | Rinomina "Senza categoria" e "trattamenti" | Servono i redirect 301 degli archivi (plugin Redirection, Amministratore) |

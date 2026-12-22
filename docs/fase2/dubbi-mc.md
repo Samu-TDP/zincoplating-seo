@@ -8,11 +8,13 @@ Questo file raccoglie solo le istruzioni di MC che IT potrebbe applicare con il 
 
 ## Come funzionano gli alt su questo sito
 
-Gli elementi Avada (carosello, immagine, scheda) **non hanno un proprio campo alt**. Verifica del 21/12: nessuno dei 292 elementi immagine ha l'attributo. La pagina pubblicata mostra quindi il "Testo alternativo" salvato nella **Libreria Media**, che è uno solo per ogni file. Se una foto compare su più pagine, mostra lo stesso alt dappertutto.
+Gli elementi Immagine (schede) e Carosello di Avada **possono avere un alt proprio**: è stato verificato sul sito il 22/12. Fino a quella data però nessuno dei 292 elementi immagine lo usava, quindi la pagina mostrava il "Testo alternativo" della **Libreria Media**, uno per ogni file. Da M-09 l'alt proprio si usa dove MC ha scritto testi diversi per la stessa foto. Le copertine degli articoli usano sempre la Libreria. Le foto inserite nel testo di un articolo hanno invece l'alt scritto nel testo stesso.
 
 **Eccezione: le foto del team** in Chi siamo e Company. L'elemento "Persona" di Avada usa come alt il **nome della persona**. La pagina mostra "Rosa Schiariti", mentre la libreria contiene "Zincoplating - Rosa Schiariti". Modificare la libreria non cambierebbe quindi nulla.
 
-## A. Decisioni che IT può prendere (proposta, da approvare)
+## A. Decisioni che IT può prendere
+
+**Stato al 22/12: A1–A6 decisi e applicati** (M-09 in [registro-modifiche.md](../registro-modifiche.md), 35 verifiche su 35 OK). Per A4 si è deciso di non modificare nulla. Racconto della giornata: [recap-2026-12-22.md](../recap-2026-12-22.md).
 
 | # | Dubbio | Pag. Word / riga .md | Pagina del sito | Proposta IT |
 |---|---|---|---|---|
@@ -21,13 +23,13 @@ Gli elementi Avada (carosello, immagine, scheda) **non hanno un proprio campo al
 | A3 | Carosello Antifriction: «la foto compare due volte». MC propone due soluzioni: foto fissa oppure seconda foto | 17 / 875 | /trattamenti/antifriction-coatings/ e versione EN | Il carosello contiene **una sola** foto (3347 IT, 3402 EN) che si ripete. Sostituirlo con un'immagine fissa. La seconda foto andrebbe chiesta al cliente. |
 | A4 | Alt delle foto del team («Ritratto di Rosa Schiariti, Presidente…») | 4 / 189 e 5 | /zincoplating-chi-siamo/ e /en/company/ | Non applicabile senza cambiare il nome visibile. Il nome è già un alt corretto. Informare MC. |
 | A5 | Stessa foto, due descrizioni MC **entrambe corrette** (11 foto, controllate a occhio il 22/12) | tabella A5 | tabella A5 | Scegliere la descrizione più fedele alla foto (tabella A5). |
-| A6 | Alluminio: MC descrive le 3 foto del carosello in un ordine diverso da quello del sito, ma ogni descrizione corrisponde chiaramente a una foto (controllo a occhio). Le 3 foto sono **condivise** dalla pagina IT e da quella EN: si può salvare un solo alt. | 30–31 / 1547–1551; 31 / 1571–1575 | /trattamenti/protezione-alluminio/ e /en/treatments/aluminum-protection/ | Abbinare per contenuto (tabella A5). Caricare una copia delle 3 foto per la pagina EN, così ognuna ha l'alt nella sua lingua. Per i loghi condivisi IT/EN usare il nome del marchio. |
+| A6 | Alluminio: MC descrive le 3 foto del carosello in un ordine diverso da quello del sito, ma ogni descrizione corrisponde chiaramente a una foto (controllo a occhio). Le 3 foto sono **condivise** dalla pagina IT e da quella EN: si può salvare un solo alt. | 30–31 / 1547–1551; 31 / 1571–1575 | /trattamenti/protezione-alluminio/ e /en/treatments/aluminum-protection/ | Abbinare per contenuto (tabella A5). Fatto così: alt italiani nella Libreria, alt inglesi propri nel carosello della pagina EN. Non è servito caricare copie delle foto. I loghi condivisi IT/EN rientrano in B2. |
 
 ## B. Domande per MC
 
 | # | Dubbio | Pag. Word / riga .md | Pagina del sito |
 |---|---|---|---|
-| B1 | Stessa foto, descrizioni MC **contraddittorie** (14 foto, tabella sotto). Probabilmente MC ha numerato le foto dei caroselli in un ordine diverso da quello del sito. Su /qualita/ è stato verificato a occhio: l'ordine di MC non coincide con quello del sito. | vedi tabella | vedi tabella |
+| B1 | Stessa foto, descrizioni MC **contraddittorie** (14 foto, tabella sotto). Ora sappiamo che schede e caroselli accettano un alt proprio per pagina. Resta però da capire quale foto descrive davvero ciascun testo. Probabilmente MC ha numerato le foto dei caroselli in un ordine diverso da quello del sito. Su /qualita/ è stato verificato a occhio: l'ordine di MC non coincide con quello del sito. | vedi tabella | vedi tabella |
 | B2 | Meno descrizioni che foto: /qualita/ e /en/quality/ 4 su 5 (manca la foto 2, tecnico allo strumento con finestra arancione); zinc-nickel EN 1 su 5; zinc flake EN 1 su 4; caroselli Chi siamo/Company 3 su 19; capitolati/specifications 4 loghi su 8 immagini. Le foto mancanti le scrive IT o MC? | 6–7, 15, 16, 3–6, 28–29 | rispettive pagine |
 | B3 | Alt "Articolo" in home, News e Archivio: riguardano le **immagini di copertina** degli articoli, che spesso compaiono anche nei caroselli (3331, 3332, 3327, 3360, 3426). La foto 3838 è la copertina sia di Codice etico sia di Modello 231. Quale testo prevale? | 2, 27, 35 / 1787 | /, /news-e-video/, /archivio-articoli/ |
 | B4 | Meta "da mantenere" di due articoli. Il testo che MC indica come attuale era l'estratto automatico di Avada, non la meta salvata. IT ha applicato il testo di MC; la versione precedente è nel backup. Va bene così o si torna alla precedente? Precedente 1: «Scopri la nuova linea galvanica 4.0 di Zincoplating Srl: innovazione, automazione e sostenibilità nei trattamenti superficiali». Precedente 2: «Scopri come Zincoplating Srl garantisce qualità e affidabilità grazie alla metodologia e documentazione PPAP». | 37 / 1895; 38 / 1919 | articoli "Zincoplating investe nel futuro" e "Qualità – PPAP" |
@@ -55,6 +57,8 @@ Gli elementi Avada (carosello, immagine, scheda) **non hanno un proprio campo al
 | stainless-steel-protection-01 (3426) | come sopra, versione EN; articolo inox: "viti e perni Magni 504" |
 
 ### Tabella A5: foto con due descrizioni corrette (controllo a occhio del 22/12)
+
+**Applicato il 22/12 (M-09).** "Scelta" è l'alt salvato nella Libreria. Le schede di home e /trattamenti/ (IT ed EN) hanno invece un alt proprio, col testo che MC ha scritto per quella pagina. L'articolo Certificazioni ha nel testo l'alt della riga 1049.
 
 "Scelta" indica la riga del .md con il testo proposto. Per le copie inglesi si usa il testo inglese corrispondente.
 
