@@ -97,7 +97,7 @@ Alt della Libreria proposto (vale per copertine, elenchi articoli e come riserva
 |---|---|---|
 | Home: titolo e paragrafo uniti in un solo "Da". Applicato ai due elementi separati. | 1 / 19 | / |
 | Supporto tecnico: MC scrive «dello sviluppo del prodotto», sul sito c'era «di sviluppo». Applicato il testo di MC. | 39 / 1985 | articolo Supporto tecnico |
-| Title con più di 60 caratteri: certificazioni (69), Chi siamo (65), Ambiente (65). Meta con più di 160 caratteri: Company (176), Zincatura (177), Zinc-Nickel EN (177), Antifriction (176). Il suffisso del marchio varia: Zincoplating, Zincoplating S.r.l., Zincoplating Srl. Applicati come scritti; Google potrebbe tagliarli. | vari | vari |
+| Title con più di 60 caratteri: certificazioni (69), Chi siamo (65), Ambiente (65). Meta con più di 160 caratteri: Company (176), Zincatura (177), Zinc-Nickel EN (177), Antifriction (176). Il suffisso del marchio varia: Zincoplating, Zincoplating S.r.l., Zincoplating Srl. Applicati come scritti; Google potrebbe tagliarli. **Conteggio completo (scansione del 23/12, escluse pagine demo, cookie e privacy):** 9 title oltre 60 caratteri e 22 meta oltre 160; qui sono citati solo i più lunghi. | vari | vari |
 
 ## Dove guardare in WordPress (solo lettura)
 
