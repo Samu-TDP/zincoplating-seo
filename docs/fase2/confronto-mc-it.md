@@ -1,7 +1,7 @@
 # Documento SEO di MC – cosa è già fatto, cosa ho fatto il 21/12, cosa resta
 
 Fonte: documento Word di MC (dicembre 2026), ora in versione Markdown in [SEO_Zincoplating.md](SEO_Zincoplating.md); il Word originale resta nella cronologia git (commit 66583f9), convertito in `mc_seo_strutturato.json`: 59 pagine con URL.
-Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-10). Aggiornato il 23/12.
+Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-12). Aggiornato il 23/12.
 
 ## Cosa contiene il documento di MC
 
@@ -27,8 +27,8 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 | Meta description proposte / da mantenere (52 pagine) | **Fatto** (M-04) | IT, 21/12 |
 | "Impostare X come parola chiave principale nel plugin SEO" (9 pagine EN) | **Fatto** (M-04) | IT, 21/12 |
 | Meta description duplicata di Avada (52 pagine) | **Attenuato** (M-04): il duplicato ora ha lo stesso testo di Yoast. Per toglierlo del tutto: disattivare le meta di Avada nelle opzioni del tema | IT 21/12; eliminazione: Amministratore |
-| Modifiche al testo "Da → A" e correzioni a parole (refusi, punteggiatura, traduzioni EN) | **Fatto** su 36 pagine, 75 correzioni (M-05) | IT, 21/12 |
-| H1 proposti | **Fatto** (M-06): un H1 per dispositivo col testo di MC, tolti gli H1 annidati su 39 pagine | IT, 21/12 |
+| Modifiche al testo "Da → A" e correzioni a parole (refusi, punteggiatura, traduzioni EN) | **Fatto** su 36 pagine, 75 correzioni (M-05). Il 23/12 (M-11) allineate le due copie, computer e telefono, dove una correzione era presente in una sola; corretto anche il titolo "Cataforesis" → "Cataphoresis" di /en/services/ (riga 465) | IT, 21/12 e 23/12 |
+| H1 proposti | **Fatto** (M-06): un H1 per dispositivo col testo di MC, tolti gli H1 annidati su 39 pagine. Il 23/12 (M-11) riordinati anche H2 e H3 | IT, 21/12 e 23/12 |
 | Pulsanti `/get-quote/` e `/work/` in Where We Are | **Fatto** (M-07): puntano a `/en/contact-us/` | IT, 21/12 |
 | Testi alternativi delle immagini (≈250) | **Fatto** (M-09 il 22/12, M-10 il 23/12): ogni foto abbinata al testo di MC guardandola; 81 alt nella Libreria, alt proprio per pagina dove MC scrive testi diversi per la stessa foto (22 pagine), alt nel testo di tutti i 12 articoli, 18 titoli dei video. Sul sito restano 10 immagini senza alt, solo nelle due pagine in attesa del cliente. **Non applicabile:** "Testata" e "Banner" sono sfondi CSS, non immagini (MC stesso indica alt vuoto per gli sfondi decorativi) | IT, 22–23/12 |
 | "99%" → "99,9%" (zincatura elettrolitica IT/EN); valori tecnici e codice "P06G" di Top Coats EN | **In attesa**: MC stesso chiede conferma del dato tecnico | Cliente → IT |

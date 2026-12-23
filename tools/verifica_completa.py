@@ -102,6 +102,9 @@ for s in mc:
         ok("M-06 H1", s["url"], any(norm(x).casefold() == norm(s["h1"]).casefold() for x in h1s)
            and not any("<h1" in x for x in h1s), f"H1 sul sito: {[norm(x) for x in h1s]} | MC: {s['h1']!r}")
 
+def norm_t(t): return re.sub(r"\s", "", re.sub(r"<[^>]+>", "", H.unescape(t)))
+
+
 # M-05: correzioni di testo (lista FIX letta da apply_text_fixes.py senza eseguirlo)
 ns = {}
 exec(open("tools/apply_text_fixes.py", encoding="utf-8").read().split("\nout_dir, dry")[0], ns)
@@ -111,7 +114,8 @@ for f in ns["FIX"]:
     if len(f) > 3:
         cond = re.search(old, r) is None
     else:
-        cond = new in r and (old in new or old not in r)
+        # senza tag: dal 23/12 (M-11) dentro alcune frasi ci sono link interni
+        cond = (new in r or norm_t(new) in norm_t(r)) and (old in new or old not in r)
     ok("M-05 testo", f"{items[pid][1]['link']} | {norm(new)[:70]}", cond, f"da {old[:80]!r}")
 for pid, (a, b) in ns["TITLES"].items():
     t = items[pid][1]["title"]["raw"]

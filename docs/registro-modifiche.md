@@ -168,6 +168,51 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 **Come annullare:** alt della Libreria da `media_prima.json` e `media_prima_011345.json` (logo); contenuto delle pagine da `contenuto_prima_<id>.json`; articoli da `articolo_prima_<id>.json`; opzione slider da `opzioni_prima_<id>.json`; B5: rimettere la categoria 1 ai 4 articoli (`articoli_prima.json`), il filtro da `elenco_prima_<id>.json`, poi eliminare le categorie 74 e 75.
 
+## M-11 – 23/12/2026 – Fase 2: titoli, link interni, dati strutturati (Editore)
+
+**Cosa:** struttura dei contenuti su **53 pagine e articoli**. Script: `tools/apply_fase2.py` (`plan`, `apply`, `check`). Backup: `scans/2026-12-23_fase2-struttura/contenuto_prima_*.json`, con il contenuto prima e dopo di ogni pagina.
+
+| Cosa | Dettaglio | Dove |
+|---|---|---|
+| Copie computer/telefono allineate | Molte pagine contengono ogni testo due volte, una per il computer e una per il telefono, e le due copie non erano uguali. Google legge quella per il telefono. Ora coincidono. | 1493, 1514, 1525, 1527, 1566, 1571, 1591, 2378, 2382, 2384, 2554, 2602, 7, 9, 15 |
+| Refusi rimasti | "Post-Tattamenti" nell'H1 di Sigillatura; "Cataforesis" nel titolo di /en/services/ (riga 465 di MC, prima corretta solo nell'elenco); "ISO 9001e e"; "coefficente"; "protezione aziendale" → "ambientale" e "corporate protection" → "environmental protection" nelle pagine Ambiente IT/EN; frase troncata nella copia per telefono di Protezione acciaio inox | 1527, 1571, 7, 2554, 2602, 2384 |
+| Titoli H2/H3 | I paragrafi introduttivi non sono più H2 e "APPROFONDISCI"/"LEARN MORE" non sono più titoli. I sottotitoli scritti solo in grassetto sono diventati H2. Tolti gli H2 vuoti e i titoli uno dentro l'altro. Le schede di /trattamenti/ sono passate da H3 a H2. L'aspetto è rimasto uguale. | pagine servizi, trattamenti, contatti; 6 articoli |
+| Link interni | 166 link (contando le due copie) in 44 pagine, su parole già presenti nel testo: nessuna frase aggiunta. IT → IT ed EN → EN. Le destinazioni rispondono 200 senza redirect. Colore del testo, sottolineati. | tabella `LINKS` nello script |
+| Link sbagliati corretti | Riquadro COMPANY di /en/services/ (puntava a sé stesso) → /en/company/; 3 schede con link `#` che non portavano da nessuna parte: "TOP COAT" in home e in /trattamenti/, "ZINC-NICKEL" in /en/ | 1571, 1470, 9, 1556 |
+| Nome dei riquadri cliccabili | Riquadri e schede interamente cliccabili hanno ora un nome (`aria-label`): prima Google e i lettori di schermo trovavano un link senza testo | home, trattamenti, servizi IT/EN |
+| Dati strutturati | `Service` su 22 pagine trattamento e 2 pagine servizi; elenco dei servizi (`OfferCatalog`) su /trattamenti/ e /en/treatments/; indirizzo, telefono, fax, email e partita IVA su /contatti/ e /en/contact-us/. Tutti agganciati all'azienda già descritta da Yoast (`#organization`). **Nessuna ISO nel markup:** mancano i certificati del cliente. | 28 pagine |
+| Sfondo cancellato | Tolto lo sfondo `45A5111_sfondo-chiaro_Stabilimento` (404) | home IT/EN |
+
+**Verifica (sito pubblicato):**
+- `python tools/apply_fase2.py check`: **832 controlli su 832**. `plan` dopo il salvataggio: 0 pagine da cambiare.
+- Schermate prima/dopo di 10 pagine su computer e telefono: da qui sono emersi due difetti di aspetto (un titolo diventato grigio, "LEARN MORE" spostato di pochi pixel), corretti subito.
+- `python tools/valida_schema.py scans/2026-12-23_fase2-struttura`: **60 pagine su 60** senza problemi, 28 con i dati aggiunti oggi (tipi e proprietà confrontati con il vocabolario ufficiale di schema.org). Sul validatore online le 28 pagine danno 0 avvisi e 1 solo errore, dovuto all'etichetta `hentry` che il tema mette su ogni pagina del sito.
+
+**Come annullare:** contenuto "prima" dai file `contenuto_prima_*.json`; se una pagina compare in più file, vale il più vecchio.
+
+## M-12 – 23/12/2026 – Fase 2: peso delle immagini, sfondo inglese, immagini per i social (Editore)
+
+**Cosa:** script `tools/apply_immagini.py`. Backup e corrispondenze vecchia → nuova foto: `scans/2026-12-23_fase2-immagini/`. Gli originali restano nella Libreria Media.
+
+| Cosa | Dettaglio | Dove |
+|---|---|---|
+| 17 foto alleggerite | 12 foto a 768×576 (sul telefono sono mostrate a circa 350 px), la foto della sabbiatura da JPG a WebP, 4 loghi dei partner da JPG a WebP. Stesso alt e stesso titolo. Il nome è quello vecchio + `-web`. | 17 pagine; Media → Libreria, dicembre 2026 |
+| Sfondo del piè di pagina inglese (telefono) | Il file `2024/09/Striscia-banner_piede_bluette.jpg` era stato cancellato: 404 su 22 pagine inglesi e riquadro grigio. Il blocco è nel Layout (Amministratore), ma il file è stato **ricaricato allo stesso indirizzo** con la stessa foto del piè di pagina italiano (26 KB). **Non va eliminato**: è scritto nel titolo del file. | media 4125 |
+| Immagine per i social | Archivio articoli, Politica aziendale e Company policy dichiaravano un logo demo di Avada inesistente: ora usano il logo aziendale, dal campo "immagine social" di Avada e Yoast. /en/specifications/ ha la stessa copertina di /capitolati/. | 13, 3800, 3804, 1566 |
+| Copertina di /trattamenti/ | Era la copia inglese della foto, con descrizione inglese: ora è quella italiana | 9 |
+
+**Risultato, a parità di pagina e per le sole foto sostituite:** telefono da 2253 a 1499 KB (**−33%**), computer da 1362 a 1030 KB (**−24%**). Dettaglio pagina per pagina: `peso_foto_prima_dopo.csv`.
+
+**Provato e annullato:**
+- `Trattamento-superficiale-4.0`: a 600 px, la misura usata, la versione nuova pesava di più (54 KB contro 41). Rimessa quella di prima.
+- Logo come copertina di Archivio e Politica aziendale: queste due pagine mostrano la copertina in grande. Tolta dopo pochi minuti e sostituita con il campo social, che nella pagina non si vede.
+
+**Non toccati:** gli sfondi di testata 1920×500 sono già ottimizzati (ricomprimerli farebbe risparmiare il 3–5%). Logo dell'intestazione e striscia blu italiana sono nel Layout (Amministratore).
+
+**Verifica:** `python tools/apply_immagini.py check`: **292 controlli su 292**. Tutti i 748 file citati nelle pagine pubblicate rispondono 200, tranne gli elementi demo di Avada nelle pagine demo e nelle due cookie policy.
+
+**Come annullare:** `prima` e `copertina` dai file `contenuto_prima_*.json`.
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
@@ -179,3 +224,7 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 | Rinomina "Senza categoria" e "trattamenti" | MC chiede il cambio di categoria solo per 4 articoli: fatto (M-10, B5). Per gli altri 3 articoli in "Senza categoria" MC non dà indicazioni. Rinominare una categoria cambia anche l'archivio /category/…/, che WordPress non reindirizza da solo: servirebbe il plugin Redirection (Amministratore). |
 | B6: URL /en/company/ | Il redirect automatico di WordPress manderebbe il vecchio URL a /en/company-policy/ (pagina sbagliata); il redirect giusto richiede Redirection (Amministratore). |
 | B7: pagina vecchia /cookie-policy/ | Toglierla richiede il consenso del cliente. I link all'informativa puntano già tutti a /cookie-policy-ue/ (scansione del 23/12: 67 pagine su 67, 0 link alla vecchia). |
+| `hasCertification` (ISO 9001, ISO 14001, AIA) nei dati strutturati | Mancano i certificati: servono norma, numero, ente e scadenza (cliente). |
+| Orari di apertura nei dati strutturati | Il sito riporta orari diversi (/contatti/ 8.00–18.00 da computer e 9.00–18.00 da telefono; EN 9.00–18.00): deve confermarli il cliente. |
+| `NewsArticle` doppio e etichetta `hentry` | Li scrive Avada: opzioni del tema e Layout rispondono 403 all'Editore (provato il 23/12). Amministratore. |
+| Logo dell'intestazione e striscia blu italiana più leggeri | Sono nel Layout Avada: Amministratore. |

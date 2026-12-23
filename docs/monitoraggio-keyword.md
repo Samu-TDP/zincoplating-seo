@@ -38,6 +38,9 @@ senza rinnovo il monitoraggio si ferma e non ci sarà il confronto finale. Aggio
 Da metà dicembre Ubersuggest vede solo le prime 30 posizioni di Google: oltre la 30ª serve Search Console.
 Dettaglio completo: `scans/2026-12-18_ubersuggest/ubersuggest-zincoplating-2026-12-18.md`.
 
+**Aggiornamento del 23/12:** l'account è sul piano gratuito. MC ha confermato che l'abbonamento verrà rinnovato: da quel momento riparte
+il monitoraggio settimanale delle 10 keyword. I valori di partenza del 18/12 restano validi per il confronto.
+
 ## Da fare
 - Concordare con MC eventuali keyword aggiuntive (pagine EN? dispositivo mobile oltre a desktop).
 - Collegare Search Console e Google Analytics a Ubersuggest quando saranno configurati.

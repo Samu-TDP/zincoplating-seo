@@ -1,0 +1,736 @@
+{
+ "mobile https://www.zincoplating.eu/": {
+  "lcp_element": "<p style=\"text-align: center;\">",
+  "problemi": [
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 2350,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 1500,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 1265,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "document-latency-insight",
+    "titolo": "Latenza di richiesta di download del documento",
+    "risparmio_ms": 850,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "server-response-time",
+    "titolo": "Riduci il tempo di risposta iniziale del server",
+    "risparmio_ms": 828,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 750,
+    "risparmio_KB": 146
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 600,
+    "risparmio_KB": 100
+   },
+   {
+    "audit": "offscreen-images",
+    "titolo": "Rimanda immagini fuori schermo",
+    "risparmio_ms": 300,
+    "risparmio_KB": 35
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 300,
+    "risparmio_KB": 53
+   },
+   {
+    "audit": "uses-responsive-images",
+    "titolo": "Usa immagini di dimensioni adeguate",
+    "risparmio_ms": 300,
+    "risparmio_KB": 52
+   },
+   {
+    "audit": "image-delivery-insight",
+    "titolo": "Migliora il caricamento delle immagini",
+    "risparmio_ms": 300,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 150,
+    "risparmio_KB": 16
+   }
+  ]
+ },
+ "desktop https://www.zincoplating.eu/": {
+  "lcp_element": "<div class=\"background background-image\" style=\"background-image: url(&quot;https://www.zincoplating.eu/wp-content/uploads/2025/…&quot;);\" data-imgwidth=\"1920\">",
+  "problemi": [
+   {
+    "audit": "server-response-time",
+    "titolo": "Riduci il tempo di risposta iniziale del server",
+    "risparmio_ms": 6313,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "document-latency-insight",
+    "titolo": "Latenza di richiesta di download del documento",
+    "risparmio_ms": 6300,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 250,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 120,
+    "risparmio_KB": 116
+   },
+   {
+    "audit": "uses-rel-preconnect",
+    "titolo": "Precollegati alle origini necessarie",
+    "risparmio_ms": 104,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "modern-http-insight",
+    "titolo": "HTTP moderno",
+    "risparmio_ms": 100,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 100,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 69,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "image-delivery-insight",
+    "titolo": "Migliora il caricamento delle immagini",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 40,
+    "risparmio_KB": 91
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 40,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "uses-http2",
+    "titolo": "Usa HTTP/2",
+    "risparmio_ms": 30,
+    "risparmio_KB": 0
+   }
+  ]
+ },
+ "mobile https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/": {
+  "lcp_element": "<p class=\"fusion-title-heading title-heading-left title-heading-tag fusion-responsiv…\" style=\"font-family: Raleway; font-style: normal; font-weight: 400; margin: 0px;\">",
+  "problemi": [
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 1600,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 400,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 300,
+    "risparmio_KB": 92
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 300,
+    "risparmio_KB": 78
+   },
+   {
+    "audit": "image-delivery-insight",
+    "titolo": "Migliora il caricamento delle immagini",
+    "risparmio_ms": 300,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 248,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "offscreen-images",
+    "titolo": "Rimanda immagini fuori schermo",
+    "risparmio_ms": 150,
+    "risparmio_KB": 35
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 150,
+    "risparmio_KB": 107
+   },
+   {
+    "audit": "uses-responsive-images",
+    "titolo": "Usa immagini di dimensioni adeguate",
+    "risparmio_ms": 150,
+    "risparmio_KB": 70
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 0,
+    "risparmio_KB": 16
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 0,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "legacy-javascript",
+    "titolo": "Evita di pubblicare codice JavaScript precedente in browser moderni",
+    "risparmio_ms": 0,
+    "risparmio_KB": 0
+   }
+  ]
+ },
+ "desktop https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/": {
+  "lcp_element": "<div class=\"background background-image\" style=\"background-image: url(&quot;https://www.zincoplating.eu/wp-content/uploads/2025/…&quot;);\" data-imgwidth=\"1920\">",
+  "problemi": [
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 200,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-rel-preconnect",
+    "titolo": "Precollegati alle origini necessarie",
+    "risparmio_ms": 110,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 100,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 80,
+    "risparmio_KB": 99
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 65,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 60,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "cache-insight",
+    "titolo": "Utilizza durate della memorizzazione nella cache efficienti",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "offscreen-images",
+    "titolo": "Rimanda immagini fuori schermo",
+    "risparmio_ms": 40,
+    "risparmio_KB": 33
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 40,
+    "risparmio_KB": 74
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 40,
+    "risparmio_KB": 24
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 40,
+    "risparmio_KB": 14
+   },
+   {
+    "audit": "uses-responsive-images",
+    "titolo": "Usa immagini di dimensioni adeguate",
+    "risparmio_ms": 40,
+    "risparmio_KB": 44
+   }
+  ]
+ },
+ "mobile https://www.zincoplating.eu/qualita/": {
+  "lcp_element": "<p>",
+  "problemi": [
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 1550,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 600,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 510,
+    "risparmio_KB": 99
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 450,
+    "risparmio_KB": 91
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 386,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "offscreen-images",
+    "titolo": "Rimanda immagini fuori schermo",
+    "risparmio_ms": 300,
+    "risparmio_KB": 35
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 300,
+    "risparmio_KB": 53
+   },
+   {
+    "audit": "uses-responsive-images",
+    "titolo": "Usa immagini di dimensioni adeguate",
+    "risparmio_ms": 300,
+    "risparmio_KB": 52
+   },
+   {
+    "audit": "image-delivery-insight",
+    "titolo": "Migliora il caricamento delle immagini",
+    "risparmio_ms": 300,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 150,
+    "risparmio_KB": 16
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 0,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "legacy-javascript",
+    "titolo": "Evita di pubblicare codice JavaScript precedente in browser moderni",
+    "risparmio_ms": 0,
+    "risparmio_KB": 1
+   }
+  ]
+ },
+ "desktop https://www.zincoplating.eu/qualita/": {
+  "lcp_element": "<div class=\"background background-image\" style=\"background-image: url(&quot;https://www.zincoplating.eu/wp-content/uploads/2025/…&quot;);\" data-imgwidth=\"1920\">",
+  "problemi": [
+   {
+    "audit": "uses-rel-preconnect",
+    "titolo": "Precollegati alle origini necessarie",
+    "risparmio_ms": 108,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 80,
+    "risparmio_KB": 103
+   },
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 50,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "uses-http2",
+    "titolo": "Usa HTTP/2",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "cache-insight",
+    "titolo": "Utilizza durate della memorizzazione nella cache efficienti",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 40,
+    "risparmio_KB": 79
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 28,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "offscreen-images",
+    "titolo": "Rimanda immagini fuori schermo",
+    "risparmio_ms": 0,
+    "risparmio_KB": 33
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 0,
+    "risparmio_KB": 24
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 0,
+    "risparmio_KB": 14
+   }
+  ]
+ },
+ "mobile https://www.zincoplating.eu/contatti/": {
+  "lcp_element": "<div class=\"cmplz-message\" id=\"cmplz-message-1-optin\">",
+  "problemi": [
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 2100,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 1650,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 1164,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "server-response-time",
+    "titolo": "Riduci il tempo di risposta iniziale del server",
+    "risparmio_ms": 1006,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "document-latency-insight",
+    "titolo": "Latenza di richiesta di download del documento",
+    "risparmio_ms": 1000,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 450,
+    "risparmio_KB": 94
+   },
+   {
+    "audit": "uses-rel-preconnect",
+    "titolo": "Precollegati alle origini necessarie",
+    "risparmio_ms": 331,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 300,
+    "risparmio_KB": 55
+   },
+   {
+    "audit": "image-delivery-insight",
+    "titolo": "Migliora il caricamento delle immagini",
+    "risparmio_ms": 300,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 170,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 150,
+    "risparmio_KB": 24
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 150,
+    "risparmio_KB": 14
+   }
+  ]
+ },
+ "desktop https://www.zincoplating.eu/contatti/": {
+  "lcp_element": "<div class=\"background background-image\" style=\"background-image: url(&quot;https://www.zincoplating.eu/wp-content/uploads/2025/…&quot;);\" data-imgwidth=\"1920\">",
+  "problemi": [
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 400,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 364,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-rel-preconnect",
+    "titolo": "Precollegati alle origini necessarie",
+    "risparmio_ms": 105,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 80,
+    "risparmio_KB": 81
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 80,
+    "risparmio_KB": 96
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 50,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "cache-insight",
+    "titolo": "Utilizza durate della memorizzazione nella cache efficienti",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "font-display-insight",
+    "titolo": "Carattere visualizzato",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "legacy-javascript",
+    "titolo": "Evita di pubblicare codice JavaScript precedente in browser moderni",
+    "risparmio_ms": 0,
+    "risparmio_KB": 0
+   }
+  ]
+ },
+ "mobile https://www.zincoplating.eu/ambiente-e-sostenibilita/certificazioni-di-sistema-ambiente/": {
+  "lcp_element": "<h2 data-fontsize=\"32\" data-lineheight=\"41.6px\" class=\"fusion-responsive-typography-calculated\" style=\"--fontSize: 32; line-height: 1.3;\">",
+  "problemi": [
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 1000,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 600,
+    "risparmio_KB": 115
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 600,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 450,
+    "risparmio_KB": 76
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 384,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "modern-image-formats",
+    "titolo": "Pubblica immagini in formati più recenti",
+    "risparmio_ms": 200,
+    "risparmio_KB": 35
+   },
+   {
+    "audit": "image-delivery-insight",
+    "titolo": "Migliora il caricamento delle immagini",
+    "risparmio_ms": 200,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "offscreen-images",
+    "titolo": "Rimanda immagini fuori schermo",
+    "risparmio_ms": 150,
+    "risparmio_KB": 35
+   },
+   {
+    "audit": "uses-optimized-images",
+    "titolo": "Codifica in modo efficace le immagini",
+    "risparmio_ms": 150,
+    "risparmio_KB": 14
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 0,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "legacy-javascript",
+    "titolo": "Evita di pubblicare codice JavaScript precedente in browser moderni",
+    "risparmio_ms": 0,
+    "risparmio_KB": 1
+   }
+  ]
+ },
+ "desktop https://www.zincoplating.eu/ambiente-e-sostenibilita/certificazioni-di-sistema-ambiente/": {
+  "lcp_element": "<div class=\"background background-image\" style=\"background-image: url(&quot;https://www.zincoplating.eu/wp-content/uploads/2025/…&quot;);\" data-imgwidth=\"1920\">",
+  "problemi": [
+   {
+    "audit": "uses-rel-preconnect",
+    "titolo": "Precollegati alle origini necessarie",
+    "risparmio_ms": 111,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "largest-contentful-paint-element",
+    "titolo": "Elemento Largest Contentful Paint",
+    "risparmio_ms": 100,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "render-blocking-insight",
+    "titolo": "Richieste di blocco del rendering",
+    "risparmio_ms": 100,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "unused-css-rules",
+    "titolo": "Riduci i contenuti CSS inutilizzati",
+    "risparmio_ms": 80,
+    "risparmio_KB": 94
+   },
+   {
+    "audit": "unused-javascript",
+    "titolo": "Riduci il codice JavaScript inutilizzato",
+    "risparmio_ms": 80,
+    "risparmio_KB": 86
+   },
+   {
+    "audit": "render-blocking-resources",
+    "titolo": "Elimina le risorse di blocco della visualizzazione",
+    "risparmio_ms": 68,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-text-compression",
+    "titolo": "Attiva la compressione del testo",
+    "risparmio_ms": 60,
+    "risparmio_KB": 20
+   },
+   {
+    "audit": "legacy-javascript",
+    "titolo": "Evita di pubblicare codice JavaScript precedente in browser moderni",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "cache-insight",
+    "titolo": "Utilizza durate della memorizzazione nella cache efficienti",
+    "risparmio_ms": 50,
+    "risparmio_KB": 0
+   },
+   {
+    "audit": "uses-responsive-images",
+    "titolo": "Usa immagini di dimensioni adeguate",
+    "risparmio_ms": 0,
+    "risparmio_KB": 13
+   }
+  ]
+ }
+}

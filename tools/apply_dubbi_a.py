@@ -44,8 +44,15 @@ SEO = {15: {"yoast_wpseo_focuskw": "contatti zincoplating"},
        1585: {"yoast_wpseo_title": mc_title(1609)}}
 
 
+def ids(img):
+    """Id della foto, piu' quello della versione leggera che l'ha sostituita il 23/12 (apply_immagini.py)."""
+    f = "scans/2026-12-23_fase2-immagini/mappa.json"
+    m = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+    return f"(?:{img}|{m[str(img)]['id']})" if str(img) in m else str(img)
+
+
 def set_alt(raw, tag, img, text):
-    pat = r"\[" + tag + r'\b[^\]]*image_id="' + str(img) + r'(?:\|[^"]*)?"[^\]]*\]'
+    pat = r"\[" + tag + r'\b[^\]]*image_id="' + ids(img) + r'(?:\|[^"]*)?"[^\]]*\]'
 
     def f(m):
         t = re.sub(r'\salt="[^"]*"', "", m.group(0))

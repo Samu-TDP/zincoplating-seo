@@ -20,7 +20,7 @@ PAGES = [  # pagine rappresentative, una per tipo di template
     "https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/",        # pagina servizio
     "https://www.zincoplating.eu/qualita/",                                    # qualità / certificazioni
     "https://www.zincoplating.eu/contatti/",                                   # contatti (form + mappa)
-    "https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/",  # articolo
+    "https://www.zincoplating.eu/ambiente-e-sostenibilita/certificazioni-di-sistema-ambiente/",  # articolo (URL nuovo dal 23/12, M-10)
 ]
 API = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?"
 FIELD = {"LCP_ms": "LARGEST_CONTENTFUL_PAINT_MS", "INP_ms": "INTERACTION_TO_NEXT_PAINT",

@@ -1,0 +1,11 @@
+﻿url;dispositivo;test;data;lab_score;lab_LCP_ms;lab_CLS;lab_TBT_ms;lab_FCP_ms;lab_SI_ms;lab_TTFB_ms;lab_peso_KB;campo_LCP_ms;campo_INP_ms;campo_CLS;campo_FCP_ms;campo_TTFB_ms;campo_esito;origine_campo_LCP_ms;origine_campo_INP_ms;origine_campo_CLS;origine_campo_FCP_ms;origine_campo_TTFB_ms;origine_campo_esito
+https://www.zincoplating.eu/;mobile;3;2026-12-23 11:47;63;4839;0.001;528;2461;3568;22;1899;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/;desktop;3;2026-12-23 11:48;85;1464;0;118;700;2729;17;2167;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/;mobile;3;2026-12-23 11:50;78;4046;0;238;2808;3482;32;1849;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/;desktop;3;2026-12-23 11:51;94;1390;0;86;715;1429;31;1929;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/qualita/;mobile;3;2026-12-23 11:52;83;4055;0;179;1794;2860;31;1801;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/qualita/;desktop;3;2026-12-23 11:53;96;1269;0;26;536;1212;30;1755;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/contatti/;mobile;3;2026-12-23 11:54;76;4385;0;219;2965;3038;29;1725;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/contatti/;desktop;3;2026-12-23 11:55;97;1124;0;36;686;1151;30;1718;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/ambiente-e-sostenibilita/certificazioni-di-sistema-ambiente/;mobile;3;2026-12-23 11:56;89;3307;0;69;1703;3181;558;1636;;;;;;nessun dato;;;;;;nessun dato
+https://www.zincoplating.eu/ambiente-e-sostenibilita/certificazioni-di-sistema-ambiente/;desktop;3;2026-12-23 11:57;95;1149;0;6;469;1359;29;1701;;;;;;nessun dato;;;;;;nessun dato

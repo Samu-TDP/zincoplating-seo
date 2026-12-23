@@ -13,7 +13,7 @@ Abbinamento foto-testo fatto guardando le foto (tabella B1 di dubbi-mc.md), non 
 import html as H
 import json, os, re, sys, time, urllib.error, urllib.request
 import wp
-from apply_dubbi_a import mc, set_alt, alts, MEDIA as MEDIA_A
+from apply_dubbi_a import mc, set_alt, alts, ids, MEDIA as MEDIA_A
 
 OUT = "scans/2026-12-23_fase2-dubbiB"
 SITE = wp.SITE
@@ -126,7 +126,7 @@ def lib(img):
 
 def tags(raw, img):
     """Tag Avada (immagine fissa o voce di carosello) che mostrano la foto `img`."""
-    return re.findall(r'\[(?:fusion_imageframe|fusion_image)\b[^\]]*image_id="' + str(img) + r'(?:\|[^"]*)?"[^\]]*\]', raw)
+    return re.findall(r'\[(?:fusion_imageframe|fusion_image)\b[^\]]*image_id="' + ids(img) + r'(?:\|[^"]*)?"[^\]]*\]', raw)
 
 
 def page_changes(pid, raw):
@@ -208,7 +208,7 @@ def do_intext(dry):
         _, _, p = wp.rest("GET", f"/wp/v2/posts/{pid}?context=edit&_fields=content")
         raw = new = p["content"]["raw"]
         for img, line in m.items():
-            new, n = re.subn(r'(<img\b[^>]*\bwp-image-' + str(img) + r'\b[^>]*\salt=")[^"]*(")',
+            new, n = re.subn(r'(<img\b[^>]*\bwp-image-' + ids(img) + r'\b[^>]*\salt=")[^"]*(")',
                              lambda x: x.group(1) + mc(line) + x.group(2), new)
             assert n == 1, (pid, img, n)
         if new == raw:
@@ -255,7 +255,7 @@ def cat_ids(dry):
 
 
 def do_cats(dry):
-    ids = cat_ids(dry)
+    cat = cat_ids(dry)
     # 1) filtri degli elenchi: prima si aggiungono le nuove categorie, cosi' gli articoli non spariscono mai
     for pid in LISTINGS:
         _, _, p = wp.rest("GET", f"/wp/v2/pages/{pid}?context=edit&_fields=content")
