@@ -115,8 +115,10 @@ DEAD_FILES = ("mappa1-600x395.jpg", "Montaggio-Capitolati_quadrotta.jpg")
 FALLBACK = (9, 1564)  # _fusion[fallback][url] = "Array" -> <img src="http://Array">
 
 # B5
-CATS = {"amb": ("Ambiente e sostenibilità", "ambiente-e-sostenibilita"), "az": ("Azienda", "azienda")}
-MOVE = {3849: "amb", 3842: "amb", 3819: "az", 3855: "az"}
+CATS = {"amb": ("Ambiente e sostenibilità", "ambiente-e-sostenibilita"), "az": ("Azienda", "azienda"),
+        "qual": ("Qualità", "qualita"), "tratt": ("trattamenti", "trattamenti")}
+# gli ultimi 3 non erano citati da MC: categoria decisa da IT il 23/12 (M-13)
+MOVE = {3849: "amb", 3842: "amb", 3819: "az", 3855: "az", 3858: "qual", 3830: "qual", 3841: "tratt"}
 LISTINGS = (1470, 1499, 13)  # elenchi articoli filtrati per categoria (include_category="1,56")
 
 
@@ -163,6 +165,8 @@ def page_changes(pid, raw):
 
 def save_json(name, data):
     path = f"{OUT}/{name}"
+    if os.path.exists(path):  # script ripetuto: il primo backup resta intatto
+        path = path.replace(".json", f"_{time.strftime('%H%M%S')}.json")
     assert not os.path.exists(path), f"backup gia' presente, non lo sovrascrivo: {path}"
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -254,15 +258,22 @@ def cat_ids(dry):
     return ids
 
 
+def risalva(pid):
+    """Yoast aggiorna canonical e og:url solo al salvataggio successivo al cambio di categoria: si risalva il testo identico."""
+    raw = wp.rest("GET", f"/wp/v2/posts/{pid}?context=edit&_fields=content")[2]["content"]["raw"]
+    st, _, r = wp.rest("POST", f"/wp/v2/posts/{pid}?context=edit", {"content": raw})
+    assert st == 200 and r["content"]["raw"] == raw, pid
+
+
 def do_cats(dry):
-    cat = cat_ids(dry)
+    ids = cat_ids(dry)
     # 1) filtri degli elenchi: prima si aggiungono le nuove categorie, cosi' gli articoli non spariscono mai
     for pid in LISTINGS:
         _, _, p = wp.rest("GET", f"/wp/v2/pages/{pid}?context=edit&_fields=content")
         raw = p["content"]["raw"]
         cur = re.findall(r'\[fusion_post_cards\b[^\]]*?include_category="([^"]*)"', raw)
         assert len(cur) == 1 and {"1", "56"} <= set(cur[0].split(",")), (pid, cur)
-        want = ",".join(["1", "56"] + [str(ids[k]) for k in ("amb", "az") if k in ids])
+        want = ",".join(["1", "56"] + [str(ids[k]) for k in ("amb", "az", "qual") if k in ids])
         new = re.sub(r'(\[fusion_post_cards\b[^\]]*?include_category=")[^"]*(")', lambda m: m.group(1) + want + m.group(2), raw)
         if new == raw:
             continue
@@ -278,13 +289,28 @@ def do_cats(dry):
     todo = {pid: k for pid, k in MOVE.items() if not (k in ids and prima[pid]["categories"] == [ids[k]])}
     for pid, k in MOVE.items():
         print(pid, prima[pid]["link"], prima[pid]["categories"], "->", CATS[k][0], "" if pid in todo else "(gia' fatto)")
-    if dry or not todo:
-        return
-    save_json("articoli_prima.json", prima)
-    for pid, k in todo.items():
-        st, _, q = wp.rest("POST", f"/wp/v2/posts/{pid}", {"categories": [ids[k]]})
-        assert st == 200 and q["categories"] == [ids[k]], (pid, st)
-        print("   ", pid, "->", q["link"])
+    if todo and not dry:
+        save_json("articoli_prima.json", prima)
+        for pid, k in todo.items():
+            st, _, q = wp.rest("POST", f"/wp/v2/posts/{pid}", {"categories": [ids[k]]})
+            assert st == 200 and q["categories"] == [ids[k]], (pid, st)
+            print("   ", pid, "->", q["link"])
+            risalva(pid)
+    # 3) link interni ai vecchi indirizzi: puntano subito al nuovo, senza passare dal redirect
+    nuovi = {f"/senza-categoria/{prima[pid]['link'].rstrip('/').rsplit('/', 1)[1]}/": f"/{CATS[k][1]}/{prima[pid]['link'].rstrip('/').rsplit('/', 1)[1]}/" for pid, k in MOVE.items()}
+    for tipo in ("pages", "posts"):
+        for p in wp.get_all(f"/wp/v2/{tipo}?context=edit&status=publish&_fields=id,link,content"):
+            raw = new = p["content"]["raw"]
+            for a, b in nuovi.items():
+                new = new.replace(a, b)
+            if new == raw:
+                continue
+            print(p["id"], p["link"], "link aggiornati:", sum(raw.count(a) for a in nuovi))
+            if dry:
+                continue
+            save_json(f"link_prima_{p['id']}.json", {"id": p["id"], "content_raw": raw})
+            st, _, r = wp.rest("POST", f"/wp/v2/{tipo}/{p['id']}?context=edit", {"content": new})
+            assert st == 200 and r["content"]["raw"] == new, p["id"]
 
 
 def http(url):
@@ -371,9 +397,14 @@ def do_check():
         report(slug in byslug and p["categories"] == [byslug[slug]["id"]], pid, "categoria", p["categories"])
         new = f"{SITE}/{slug}/{p['slug']}/"
         report(p["link"] == new and http(new)[0] == 200, pid, "nuovo URL", p["link"], http(new))
+        h = live(p["link"])
+        dich = re.findall(r'rel="canonical" href="([^"]*)"', h) + re.findall(r'property="og:url" content="([^"]*)"', h)
+        report(set(dich) == {new}, pid, "canonical / og:url", dich)
         old = http(f"{SITE}/senza-categoria/{p['slug']}/")
         report(old[0] == 301 and old[1] == new, pid, "vecchio URL", old)
         print("   ", f"/senza-categoria/{p['slug']}/", "->", old[0], old[1], "redirect di:", old[2])
+    vecchi = [p["link"] for t in ("pages", "posts") for p in wp.get_all(f"/wp/v2/{t}?context=edit&status=publish&_fields=link,content") if "/senza-categoria/" in p["content"]["raw"]]
+    report(not vecchi, "link a /senza-categoria/ ancora nel contenuto:", vecchi)
     posts = [p["link"] for p in wp.get_all("/wp/v2/posts?_fields=link&orderby=date&order=desc")]
     for pid, want in ((1470, posts[:3]), (1499, posts[:3]), (13, posts)):
         link, h = page(pid)

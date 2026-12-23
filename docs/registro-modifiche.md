@@ -213,6 +213,28 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 
 **Come annullare:** `prima` e `copertina` dai file `contenuto_prima_*.json`.
 
+## M-13 – 23/12/2026 – Gli ultimi 3 articoli fuori da "Senza categoria" (Editore)
+
+**Cosa:** MC aveva indicato la categoria per 4 articoli su 7 (M-10, B5). Per gli altri 3 l'ha decisa IT, su incarico del referente IT del 23/12, leggendo il contenuto. Script: `tools/apply_dubbi_b.py cats`.
+
+| Articolo (ID) | Perché questa categoria | Vecchio indirizzo → nuovo |
+|---|---|---|
+| Supporto tecnico (3858) | Parla di affiancamento al cliente in progettazione e di controllo del risultato → **Qualità** (nuova, id 76) | `/senza-categoria/supporto-tecnico-importanza-in-fase-progettuale/` → `/qualita/supporto-tecnico-importanza-in-fase-progettuale/` |
+| Documentazione PPAP (3830) | Il PPAP è una procedura di qualità; il titolo inizia con "QUALITÀ" → **Qualità** | `/senza-categoria/qualita-documentazione-ppap-approccio-alla-metodologia/` → `/qualita/qualita-documentazione-ppap-approccio-alla-metodologia/` |
+| Rivestimento acciaio inox (3841) | Descrive un trattamento, il Magni 504 → **trattamenti** (già esistente, id 56) | `/senza-categoria/rivestimento-acciaio-inox/` → `/trattamenti/rivestimento-acciaio-inox/` |
+
+**Che cosa è stato aggiornato insieme agli articoli:**
+- **Redirect:** i 3 vecchi indirizzi rispondono 301 verso i nuovi (automatico di WordPress).
+- **Link interni:** 6 link su 3 pagine (2384, 1497, 1495) puntano ora direttamente ai nuovi indirizzi.
+- **Elenchi articoli** di home, News e Archivio (1470, 1499, 13): filtro esteso alla categoria Qualità ("1,56,74,75,76"), altrimenti 2 articoli sarebbero spariti.
+- **Indirizzo dichiarato a Google** (`canonical` e `og:url`): dopo il cambio di categoria Yoast continuava a dichiarare quello vecchio. Gli articoli sono stati salvati una seconda volta senza cambiare il testo e ora è giusto. Lo script lo fa da solo e lo controlla.
+
+"Senza categoria" ora è vuota e non compare più nella sitemap. Non va eliminata: è la categoria predefinita di WordPress.
+
+**Verifica (sito pubblicato, dopo lo spostamento):** `apply_dubbi_b.py check` **323 su 323**; `apply_fase2.py check` 832 su 832; `apply_immagini.py check` 292 su 292; `verifica_completa.py` 215 su 215; `apply_dubbi_a.py check` OK; `valida_schema.py` 60 pagine su 60. Scansione rifatta (69 pagine, 6189 link): 0 link a `/senza-categoria/`, nessun nuovo link rotto o redirect. Schermate dei 3 articoli e dell'Archivio: aspetto invariato, l'elenco mostra "Categories: Qualità".
+
+**Come annullare:** rimettere le categorie da `articoli_prima_123657.json`, i filtri da `elenco_prima_<id>_<ora>.json` e i link da `link_prima_<id>.json` (`scans/2026-12-23_fase2-dubbiB/`), poi salvare di nuovo i 3 articoli ed eliminare la categoria 76.
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
@@ -221,7 +243,7 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 | Alt delle "Testate" e del "Banner" del piè di pagina | Non applicabile: sono sfondi CSS dello slider e del contenitore, non immagini; MC stesso indica alt vuoto per gli sfondi decorativi. |
 | Togliere dalla pubblicazione `/contatti/dove-siamo/`, `/en/contact-us/where-we-are/`, `/cookie-policy/` | Contenuti del cliente: serve il suo consenso (l'Editore potrebbe farlo tecnicamente) |
 | Footer IT/EN, opzioni Avada, impostazioni Yoast, redirect 301 | Servono permessi da Amministratore |
-| Rinomina "Senza categoria" e "trattamenti" | MC chiede il cambio di categoria solo per 4 articoli: fatto (M-10, B5). Per gli altri 3 articoli in "Senza categoria" MC non dà indicazioni. Rinominare una categoria cambia anche l'archivio /category/…/, che WordPress non reindirizza da solo: servirebbe il plugin Redirection (Amministratore). |
+| Rinomina della categoria "trattamenti" | I 7 articoli di "Senza categoria" sono stati spostati (M-10 e M-13), quindi lì non serve più rinominare nulla. Per "trattamenti" MC non chiede cambi. Rinominare una categoria cambia anche l'archivio /category/…/, che WordPress non reindirizza da solo: servirebbe il plugin Redirection (Amministratore). |
 | B6: URL /en/company/ | Il redirect automatico di WordPress manderebbe il vecchio URL a /en/company-policy/ (pagina sbagliata); il redirect giusto richiede Redirection (Amministratore). |
 | B7: pagina vecchia /cookie-policy/ | Toglierla richiede il consenso del cliente. I link all'informativa puntano già tutti a /cookie-policy-ue/ (scansione del 23/12: 67 pagine su 67, 0 link alla vecchia). |
 | `hasCertification` (ISO 9001, ISO 14001, AIA) nei dati strutturati | Mancano i certificati: servono norma, numero, ente e scadenza (cliente). |

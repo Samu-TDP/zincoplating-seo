@@ -1,7 +1,7 @@
 # Documento SEO di MC – cosa è già fatto, cosa ho fatto il 21/12, cosa resta
 
 Fonte: documento Word di MC (dicembre 2026), ora in versione Markdown in [SEO_Zincoplating.md](SEO_Zincoplating.md); il Word originale resta nella cronologia git (commit 66583f9), convertito in `mc_seo_strutturato.json`: 59 pagine con URL.
-Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-12). Aggiornato il 23/12.
+Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-13). Aggiornato il 23/12.
 
 ## Cosa contiene il documento di MC
 
@@ -21,7 +21,7 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 |---|---|---|
 | Link interni verso `/trattamenti/trattamenti-galvanici/`, `/trattamenti/zinco-nichel-nero/`, `/trattamenti/zinco-lamellare-magni/`, `/chi-siamo/` | **Già fatto prima del documento**: corretti il 13/12 (M-01), sul sito non compaiono più | IT, 13/12 |
 | Testo demo di Avada nella meta description di home IT/EN | **Già fatto** il 18/12 (M-03) | IT, 18/12 |
-| Categorie/tag demo | **Già fatto** il 15/12 (M-02); resta "Senza categoria" (vedi sotto) | IT, 15/12 |
+| Categorie/tag demo | **Già fatto** il 15/12 (M-02); "Senza categoria" svuotata il 23/12 (vedi sotto) | IT, 15/12 |
 | Certificato SSL segnalato da Ubersuggest | **Già verificato** il 18/12: valido fino al 19/02/2027, falso positivo | IT, 18/12 |
 | Tag title proposti (36 pagine) | **Fatto** (M-04) | IT, 21/12 |
 | Meta description proposte / da mantenere (52 pagine) | **Fatto** (M-04) | IT, 21/12 |
@@ -39,7 +39,7 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 | "MENÙ" → "MENU", copyright EN | **Serve Amministratore** (Layout Avada di intestazione e piè di pagina, 403 per l'Editore; ricontrollato il 23/12) | Amministratore |
 | Privacy Policy (title, meta, correzioni al testo) | **Serve Amministratore**: WordPress permette di modificare la pagina privacy solo all'Amministratore | Amministratore |
 | Cookie Policy UE: email "amnistrazione@", testi in inglese, cookie da completare | **Serve Amministratore**: il testo è generato dal plugin Complianz | Amministratore |
-| Categoria predefinita "Senza categoria" (4 articoli) | **Fatto** (M-10, dubbio B5): Certificazioni e Fotovoltaico → "Ambiente e sostenibilità", Codice etico e Modello 231 → "Azienda". I vecchi URL vanno con un 301 ai nuovi (redirect automatico di WordPress: l'Amministratore non è servito). Nessun link interno puntava ai vecchi URL. Per gli altri 3 articoli MC non dà indicazioni | IT, 23/12 |
+| Categoria predefinita "Senza categoria" (4 articoli) | **Fatto** (M-10, dubbio B5): Certificazioni e Fotovoltaico → "Ambiente e sostenibilità", Codice etico e Modello 231 → "Azienda". I vecchi URL vanno con un 301 ai nuovi (redirect automatico di WordPress: l'Amministratore non è servito). Nessun link interno puntava ai vecchi URL. Gli altri 3 articoli, non citati da MC, sono stati spostati da IT (M-13): Supporto tecnico e PPAP → "Qualità", Rivestimento acciaio inox → "trattamenti" | IT, 23/12 |
 | "By / Published On" → "Di Zincoplating / Pubblicato il", date in italiano nelle anteprime | **Serve Amministratore**: diciture generate dal tema | Amministratore |
 | Testi "CONTACT ZINCOPLATING" e "Mon–Fri" nella pagina Contact Us | **Fatto** (M-08) | IT, 21/12 |
 | Etichette del modulo contatti EN ("PROVINCE", "SUBJECT") | **Serve Amministratore**: modulo Avada separato, accesso negato all'Editore | Amministratore |

@@ -22,7 +22,7 @@ Nessuna password in questo file. Le credenziali stanno nel password manager JETo
 | Hosting | Aruba (`server: aruba-proxy`), HTTPS attivo |
 | Contenuti | 47 pagine pubblicate + 5 bozze; 12 articoli pubblicati + 4 bozze; 10 categorie; 5 tag; 169 media |
 | Lingue | IT + EN come pagine separate (`/en/...`), **nessun plugin multilingua** |
-| Permalink | `/%category%/%postname%/` per gli articoli (es. `/senza-categoria/modello-organizzativo-231/`) |
+| Permalink | `/%category%/%postname%/` per gli articoli (es. `/azienda/modello-organizzativo-231/`) |
 
 ## Richieste da inviare (operazioni precise)
 

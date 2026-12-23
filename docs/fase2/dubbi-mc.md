@@ -30,6 +30,7 @@ Gli elementi Immagine (schede) e Carosello di Avada **possono avere un alt propr
 **Stato al 23/12** (M-10 in [registro-modifiche.md](../registro-modifiche.md), racconto in [recap-2026-12-23.md](../recap-2026-12-23.md)):
 
 - **B1, B2, B3, B5: applicati** come proposto qui sotto. Verifica sul sito pubblicato: 306 controlli su 306 OK.
+- **B5, seguito:** gli altri 3 articoli in "Senza categoria", non citati da MC, sono stati spostati da IT il 23/12: Supporto tecnico e PPAP in "Qualità", Rivestimento acciaio inox in "trattamenti" (M-13).
 - **B4: lasciato com'è** (restano i testi di MC applicati il 21/12; la versione precedente è nel backup `scans/2026-12-21_fase2-mc/prima_3814.json` e `prima_3830.json`).
 - **B6: non fatto, serve l'Amministratore.** Ricontrollato il 23/12: se si rinomina /en/company/, WordPress cerca da solo una pagina il cui indirizzo *inizia* con "company" e trova /en/company-policy/, cioè la pagina **sbagliata**. Il redirect giusto va creato a mano con il plugin Redirection, che all'Editore dà "accesso negato" (403). Inoltre /en/company/ è collegata 69 volte da 22 pagine, quasi tutte nel menu e nel piè di pagina (Layout Avada, Amministratore).
 - **B7: non fatto, serve il consenso del cliente** per togliere una pagina. Verificato il 23/12 che la richiesta di MC alla riga 963 («verificare che i link all'informativa rimandino alla versione UE») è già soddisfatta: tutte le 67 pagine del sito (scansione del 23/12) collegano /cookie-policy-ue/ e nessuna collega /cookie-policy/.
@@ -91,7 +92,9 @@ Alt della Libreria proposto (vale per copertine, elenchi articoli e come riserva
 | aluminum-protection-03 (3394) | due flange circolari, una nera e una argentata | carosello 1 IT/EN | "Aluminium component with anti-corrosion…" | 1549 / 1573 |
 | aluminum-protection-02 (3393) | mucchio di piccoli perni su una linea di lavorazione | carosello 2 IT/EN | "Mechanical aluminium parts…" | 1551 / 1575 |
 
-## C. Già applicato interpretando il testo (MC conferma e basta)
+## C. Già applicato interpretando il testo
+
+**Stato al 23/12: chiuso.** Le 3 interpretazioni sono state approvate dal referente IT; sul sito non c'è nulla da cambiare.
 
 | Cosa | Pag. Word / riga .md | Pagina del sito |
 |---|---|---|
