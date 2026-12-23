@@ -1,7 +1,7 @@
 # Documento SEO di MC – cosa è già fatto, cosa ho fatto il 21/12, cosa resta
 
 Fonte: documento Word di MC (dicembre 2026), ora in versione Markdown in [SEO_Zincoplating.md](SEO_Zincoplating.md); il Word originale resta nella cronologia git (commit 66583f9), convertito in `mc_seo_strutturato.json`: 59 pagine con URL.
-Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-07).
+Dettaglio tecnico di ogni intervento: `docs/registro-modifiche.md` (M-01…M-10). Aggiornato il 23/12.
 
 ## Cosa contiene il documento di MC
 
@@ -30,15 +30,16 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 | Modifiche al testo "Da → A" e correzioni a parole (refusi, punteggiatura, traduzioni EN) | **Fatto** su 36 pagine, 75 correzioni (M-05) | IT, 21/12 |
 | H1 proposti | **Fatto** (M-06): un H1 per dispositivo col testo di MC, tolti gli H1 annidati su 39 pagine | IT, 21/12 |
 | Pulsanti `/get-quote/` e `/work/` in Where We Are | **Fatto** (M-07): puntano a `/en/contact-us/` | IT, 21/12 |
-| Testi alternativi delle immagini (≈250) | **In parte fatto** (M-09, 22/12: 15 foto dei dubbi A5/A6). Il resto è **da abbinare con MC**: in 42 pagine su 53 il numero di proposte non corrisponde alle immagini presenti, nell'ordine diverso da quello del sito, e la grande immagine in alto ("Testata") è uno sfondo dello slider Avada, che non ha alt. Solo 11 immagini (soprattutto loghi dei partner) sono usate sia in pagine IT sia EN. Tabella pronta: `alt-abbinamento.md`; dubbi aperti (foto in conflitto, decisioni) in [dubbi-mc.md](dubbi-mc.md) | MC conferma → IT |
+| Testi alternativi delle immagini (≈250) | **Fatto** (M-09 il 22/12, M-10 il 23/12): ogni foto abbinata al testo di MC guardandola; 81 alt nella Libreria, alt proprio per pagina dove MC scrive testi diversi per la stessa foto (22 pagine), alt nel testo di tutti i 12 articoli, 18 titoli dei video. Sul sito restano 10 immagini senza alt, solo nelle due pagine in attesa del cliente. **Non applicabile:** "Testata" e "Banner" sono sfondi CSS, non immagini (MC stesso indica alt vuoto per gli sfondi decorativi) | IT, 22–23/12 |
 | "99%" → "99,9%" (zincatura elettrolitica IT/EN); valori tecnici e codice "P06G" di Top Coats EN | **In attesa**: MC stesso chiede conferma del dato tecnico | Cliente → IT |
 | Pagine Dove siamo / Where We Are da rifare | **In attesa**: decisione del cliente (pagine demo, problema A3) | Cliente |
 | Banner "AZIENDA" → `/zincoplating-chi-siamo/` (34 pagine), doppio spazio "TRATTAMENTI  E", H1 del banner | **Serve Amministratore**: il banner è nel Layout Avada "IT Footer" | Amministratore |
-| Redirect 301 (`/azienda/`, `/chi-siamo/`, `/about/`, `/trattamenti-galvanici/`, `/get-quote/`, `/work/`, `/trattamenti/zinco-lamellare-magni/`, `/trattamenti/zinco-nichel-nero/`) | **Serve Amministratore** (plugin Redirection) | Amministratore |
-| "MENÙ" → "MENU", copyright EN, alt del logo | **Serve Amministratore** (header/footer del tema) | Amministratore |
+| Redirect 301 (`/azienda/`, `/chi-siamo/`, `/about/`, `/trattamenti-galvanici/`, `/get-quote/`, `/work/`, `/trattamenti/zinco-lamellare-magni/`, `/trattamenti/zinco-nichel-nero/`) | **Serve Amministratore** (plugin Redirection, 403 per l'Editore; ricontrollato il 23/12: il redirect automatico di WordPress non copre questi indirizzi). Gli altri 7 rispondono 404 ma nessuna pagina del sito li collega. `/azienda/` dal 23/12 risponde 200: mostra l'archivio della nuova categoria Azienda (effetto di B5), quindi il pulsante "AZIENDA" del piè di pagina non è più un link rotto | Amministratore |
+| Alt del logo | **Fatto** per l'italiano (M-10): il logo prende l'alt dalla Libreria, ora «Logo ufficiale di Zincoplating S.r.l., trattamenti galvanici», su tutte le 68 pagine. Il testo inglese nelle pagine EN richiede il Layout Avada (Amministratore) | IT 23/12; EN: Amministratore |
+| "MENÙ" → "MENU", copyright EN | **Serve Amministratore** (Layout Avada di intestazione e piè di pagina, 403 per l'Editore; ricontrollato il 23/12) | Amministratore |
 | Privacy Policy (title, meta, correzioni al testo) | **Serve Amministratore**: WordPress permette di modificare la pagina privacy solo all'Amministratore | Amministratore |
 | Cookie Policy UE: email "amnistrazione@", testi in inglese, cookie da completare | **Serve Amministratore**: il testo è generato dal plugin Complianz | Amministratore |
-| Categoria predefinita "Senza categoria" | **Serve Amministratore** (rinomina con redirect degli URL `/senza-categoria/...`) | Amministratore |
+| Categoria predefinita "Senza categoria" (4 articoli) | **Fatto** (M-10, dubbio B5): Certificazioni e Fotovoltaico → "Ambiente e sostenibilità", Codice etico e Modello 231 → "Azienda". I vecchi URL vanno con un 301 ai nuovi (redirect automatico di WordPress: l'Amministratore non è servito). Nessun link interno puntava ai vecchi URL. Per gli altri 3 articoli MC non dà indicazioni | IT, 23/12 |
 | "By / Published On" → "Di Zincoplating / Pubblicato il", date in italiano nelle anteprime | **Serve Amministratore**: diciture generate dal tema | Amministratore |
 | Testi "CONTACT ZINCOPLATING" e "Mon–Fri" nella pagina Contact Us | **Fatto** (M-08) | IT, 21/12 |
 | Etichette del modulo contatti EN ("PROVINCE", "SUBJECT") | **Serve Amministratore**: modulo Avada separato, accesso negato all'Editore | Amministratore |
@@ -48,4 +49,5 @@ Per ogni pagina (home, azienda, qualità, ambiente, servizi, politica aziendale,
 | Tag title "facoltativi" (News e Video, Zamak Protection) | **Fatto** (M-09) | IT, 22/12 |
 | Parola chiave principale di Contatti (MC indica due alternative) | **Fatto** (M-09): "contatti zincoplating" | IT, 22/12 |
 | Alt delle foto del team (Chi siamo / Company) | **Non applicabile**: l'elemento Persona di Avada usa come alt il nome della persona, che è già un alt corretto (dubbio A4) | — |
-| Proposta di cambiare l'URL `/en/company/` | **Non fatto**: cambiare URL richiede redirect (Amministratore) e non è necessario | MC / Amministratore |
+| Proposta di cambiare l'URL `/en/company/` (dubbio B6) | **Non fatto, serve l'Amministratore** (ricontrollato il 23/12): il redirect automatico di WordPress manderebbe il vecchio URL a /en/company-policy/, la pagina sbagliata; il redirect giusto richiede Redirection. In più /en/company/ è collegata 69 volte da 22 pagine, quasi tutte nel menu e nel piè di pagina (Layout) | Amministratore |
+| Pagina "Cookie Policy" separata (dubbio B7) | **Verificato** (23/12): tutte le 67 pagine del sito (scansione del 23/12) collegano /cookie-policy-ue/, nessuna /cookie-policy/. Togliere la vecchia /cookie-policy/ richiede il consenso del cliente | Cliente |

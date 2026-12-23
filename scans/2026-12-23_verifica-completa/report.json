@@ -1,0 +1,1292 @@
+[
+ {
+  "modifica": "M-01 link interni",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/ (13 link)",
+  "ok": true,
+  "dettaglio": "non 200: [] | EN->IT: [] | puntuali: []"
+ },
+ {
+  "modifica": "M-01 link interni",
+  "oggetto": "https://www.zincoplating.eu/ (12 link)",
+  "ok": true,
+  "dettaglio": "non 200: [] | EN->IT: [] | puntuali: []"
+ },
+ {
+  "modifica": "M-01 link interni",
+  "oggetto": "https://www.zincoplating.eu/servizi-aggiuntivi/ (2 link)",
+  "ok": true,
+  "dettaglio": "non 200: [] | EN->IT: [] | puntuali: []"
+ },
+ {
+  "modifica": "M-01 link interni",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/ (3 link)",
+  "ok": true,
+  "dettaglio": "non 200: [] | EN->IT: [] | puntuali: []"
+ },
+ {
+  "modifica": "M-01 link interni",
+  "oggetto": "https://www.zincoplating.eu/en/ (12 link)",
+  "ok": true,
+  "dettaglio": "non 200: [] | EN->IT: [] | puntuali: []"
+ },
+ {
+  "modifica": "M-01 link interni",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/ (13 link)",
+  "ok": true,
+  "dettaglio": "non 200: [] | EN->IT: [] | puntuali: []"
+ },
+ {
+  "modifica": "M-02 tassonomie demo",
+  "oggetto": "categorie e tag",
+  "ok": true,
+  "dettaglio": "set()"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Trattamenti Galvanici e Zincatura Metalli | Zincoplating' | sito: 'Trattamenti Galvanici e Zincatura Metalli | Zincoplating' | MC: 'Trattamenti Galvanici e Zincatura Metalli | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri Zincoplating: eccellenza nei trattamenti galvanici, zincatura elettrolitica, zinco-nichel e rivestimenti protettivi per metalli a Moncalieri (TO).' | Avada: 'Scopri Zincoplating: eccellenza nei trattamenti galvanici, zincatura elettrolitica, zinco-nichel e rivestimenti protettivi per metalli a Moncalieri (TO).' | sito (2 tag): ['Scopri Zincoplating: eccellenza nei trattamenti galvanici, zincatura elettrolitica, zinco-nichel e rivestimenti protettivi per metalli a Moncalieri (TO).', 'Scopri Zincoplating: eccellenza nei trattamenti galvanici, zincatura elettrolitica, zinco-nichel e rivestimenti protettivi per metalli a Moncalieri (TO).']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zincoplating: qualità e innovazione nei trattamenti galvanici', 'Zincoplating: qualità e innovazione nei trattamenti galvanici', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Zincoplating: qualità e innovazione nei trattamenti galvanici'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Galvanising Treatments & Zinc Electroplating | Zincoplating' | sito: 'Galvanising Treatments & Zinc Electroplating | Zincoplating' | MC: 'Galvanising Treatments & Zinc Electroplating | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Discover Zincoplating: excellence in galvanising treatments, zinc electroplating, zinc-nickel, and protective metal coatings in Moncalieri, Turin (Italy).' | Avada: 'Discover Zincoplating: excellence in galvanising treatments, zinc electroplating, zinc-nickel, and protective metal coatings in Moncalieri, Turin (Italy).' | sito (2 tag): ['Discover Zincoplating: excellence in galvanising treatments, zinc electroplating, zinc-nickel, and protective metal coatings in Moncalieri, Turin (Italy).', 'Discover Zincoplating: excellence in galvanising treatments, zinc electroplating, zinc-nickel, and protective metal coatings in Moncalieri, Turin (Italy).']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zincoplating: quality and innovation in galvanising treatments', 'Zincoplating: quality and innovation in galvanising treatments', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Zincoplating: quality and innovation in galvanising treatments'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/zincoplating-chi-siamo/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Chi Siamo | Azienda Trattamenti Galvanici dal 1964 | Zincoplating' | sito: 'Chi Siamo | Azienda Trattamenti Galvanici dal 1964 | Zincoplating' | MC: 'Chi Siamo | Azienda Trattamenti Galvanici dal 1964 | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/zincoplating-chi-siamo/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri la storia di Zincoplating S.r.l., azienda leader nei trattamenti galvanici e rivestimenti anticorrosione a Moncalieri (TO) dal 1964. Certificata ISO 9001 e 14001.' | Avada: 'Scopri la storia di Zincoplating S.r.l., azienda leader nei trattamenti galvanici e rivestimenti anticorrosione a Moncalieri (TO) dal 1964. Certificata ISO 9001 e 14001.' | sito (2 tag): ['Scopri la storia di Zincoplating S.r.l., azienda leader nei trattamenti galvanici e rivestimenti anticorrosione a Moncalieri (TO) dal 1964. Certificata ISO 9001 e 14001.', 'Scopri la storia di Zincoplating S.r.l., azienda leader nei trattamenti galvanici e rivestimenti anticorrosione a Moncalieri (TO) dal 1964. Certificata ISO 9001 e 14001.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/zincoplating-chi-siamo/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zincoplating srl: una storia dal 1964', 'Zincoplating srl: una storia dal 1964', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Zincoplating srl: una storia dal 1964'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/company/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Company | Galvanising Treatments Since 1964 | Zincoplating' | sito: 'Company | Galvanising Treatments Since 1964 | Zincoplating' | MC: 'Company | Galvanising Treatments Since 1964 | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/company/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Discover Zincoplating S.r.l., a leading company in galvanising treatments and anti-corrosion metal coatings in Moncalieri, Turin (Italy) since 1964. ISO 9001 & 14001 certified.' | Avada: 'Discover Zincoplating S.r.l., a leading company in galvanising treatments and anti-corrosion metal coatings in Moncalieri, Turin (Italy) since 1964. ISO 9001 & 14001 certified.' | sito (2 tag): ['Discover Zincoplating S.r.l., a leading company in galvanising treatments and anti-corrosion metal coatings in Moncalieri, Turin (Italy) since 1964. ISO 9001 & 14001 certified.', 'Discover Zincoplating S.r.l., a leading company in galvanising treatments and anti-corrosion metal coatings in Moncalieri, Turin (Italy) since 1964. ISO 9001 & 14001 certified.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/company/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zincoplating Srl: a history in galvanising treatments since 1964', 'Zincoplating Srl: a history in galvanising treatments since 1964', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Zincoplating Srl: a history in galvanising treatments since 1964'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/qualita/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Qualità e Controllo Processi Galvanici ISO 9001 | Zincoplating' | sito: 'Qualità e Controllo Processi Galvanici ISO 9001 | Zincoplating' | MC: 'Qualità e Controllo Processi Galvanici ISO 9001 | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/qualita/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri il sistema qualità di Zincoplating S.r.l., certificato UNI EN ISO 9001 dal 1998. Laboratorio interno con analisi X-Ray, nebbia salina e controllo processi galvanici.' | Avada: 'Scopri il sistema qualità di Zincoplating S.r.l., certificato UNI EN ISO 9001 dal 1998. Laboratorio interno con analisi X-Ray, nebbia salina e controllo processi galvanici.' | sito (2 tag): ['Scopri il sistema qualità di Zincoplating S.r.l., certificato UNI EN ISO 9001 dal 1998. Laboratorio interno con analisi X-Ray, nebbia salina e controllo processi galvanici.', 'Scopri il sistema qualità di Zincoplating S.r.l., certificato UNI EN ISO 9001 dal 1998. Laboratorio interno con analisi X-Ray, nebbia salina e controllo processi galvanici.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/qualita/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Qualità e controllo dei processi galvanici', 'Qualità e controllo dei processi galvanici', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Qualità e controllo dei processi galvanici'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/quality/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Quality & Galvanising Process Control ISO 9001 | Zincoplating' | sito: 'Quality & Galvanising Process Control ISO 9001 | Zincoplating' | MC: 'Quality & Galvanising Process Control ISO 9001 | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/quality/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s quality system, UNI EN ISO 9001 certified since 1998. In-house laboratory with X-Ray analysis, salt spray testing, and process control.\" | Avada: \"Discover Zincoplating S.r.l.'s quality system, UNI EN ISO 9001 certified since 1998. In-house laboratory with X-Ray analysis, salt spray testing, and process control.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s quality system, UNI EN ISO 9001 certified since 1998. In-house laboratory with X-Ray analysis, salt spray testing, and process control.\", \"Discover Zincoplating S.r.l.'s quality system, UNI EN ISO 9001 certified since 1998. In-house laboratory with X-Ray analysis, salt spray testing, and process control.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/quality/",
+  "ok": true,
+  "dettaglio": "'galvanising quality control' attesa 'galvanising quality control'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/quality/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Quality and galvanising process control', 'Quality and galvanising process control', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Quality and galvanising process control'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/ambiente-e-sostenibilita/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Ambiente, Sostenibilità e Certificazione ISO 14001 | Zincoplating' | sito: 'Ambiente, Sostenibilità e Certificazione ISO 14001 | Zincoplating' | MC: 'Ambiente, Sostenibilità e Certificazione ISO 14001 | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/ambiente-e-sostenibilita/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Scopri l'impegno ambientale di Zincoplating S.r.l.: processi galvanici sostenibili, pannelli fotovoltaici, certificazione UNI EN ISO 14001 dal 2005 e A.I.A. dal 2006.\" | Avada: \"Scopri l'impegno ambientale di Zincoplating S.r.l.: processi galvanici sostenibili, pannelli fotovoltaici, certificazione UNI EN ISO 14001 dal 2005 e A.I.A. dal 2006.\" | sito (2 tag): [\"Scopri l'impegno ambientale di Zincoplating S.r.l.: processi galvanici sostenibili, pannelli fotovoltaici, certificazione UNI EN ISO 14001 dal 2005 e A.I.A. dal 2006.\", \"Scopri l'impegno ambientale di Zincoplating S.r.l.: processi galvanici sostenibili, pannelli fotovoltaici, certificazione UNI EN ISO 14001 dal 2005 e A.I.A. dal 2006.\"]"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/ambiente-e-sostenibilita/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Ambiente e sostenibilità nei trattamenti galvanici', 'Ambiente e sostenibilità nei trattamenti galvanici', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Ambiente e sostenibilità nei trattamenti galvanici'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/environment-and-sustainability/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Environment, Sustainability & ISO 14001 | Zincoplating' | sito: 'Environment, Sustainability & ISO 14001 | Zincoplating' | MC: 'Environment, Sustainability & ISO 14001 | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/environment-and-sustainability/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s environmental commitment: sustainable galvanising processes, solar panels, UNI EN ISO 14001 certified since 2005 and A.I.A. since 2006.\" | Avada: \"Discover Zincoplating S.r.l.'s environmental commitment: sustainable galvanising processes, solar panels, UNI EN ISO 14001 certified since 2005 and A.I.A. since 2006.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s environmental commitment: sustainable galvanising processes, solar panels, UNI EN ISO 14001 certified since 2005 and A.I.A. since 2006.\", \"Discover Zincoplating S.r.l.'s environmental commitment: sustainable galvanising processes, solar panels, UNI EN ISO 14001 certified since 2005 and A.I.A. since 2006.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/environment-and-sustainability/",
+  "ok": true,
+  "dettaglio": "'environment and sustainability' attesa 'environment and sustainability'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/environment-and-sustainability/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Environment and sustainability in galvanising treatments', 'Environment and sustainability in galvanising treatments', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Environment and sustainability in galvanising treatments'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/servizi-aggiuntivi/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Servizi Aggiuntivi per Trattamenti Galvanici | Zincoplating' | sito: 'Servizi Aggiuntivi per Trattamenti Galvanici | Zincoplating' | MC: 'Servizi Aggiuntivi per Trattamenti Galvanici | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/servizi-aggiuntivi/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i servizi aggiuntivi di Zincoplating S.r.l.: trattamenti termici, cataforesi, imballaggi specifici, trasporti e selezione al 100% di particolari torniti o stampati.' | Avada: 'Scopri i servizi aggiuntivi di Zincoplating S.r.l.: trattamenti termici, cataforesi, imballaggi specifici, trasporti e selezione al 100% di particolari torniti o stampati.' | sito (2 tag): ['Scopri i servizi aggiuntivi di Zincoplating S.r.l.: trattamenti termici, cataforesi, imballaggi specifici, trasporti e selezione al 100% di particolari torniti o stampati.', 'Scopri i servizi aggiuntivi di Zincoplating S.r.l.: trattamenti termici, cataforesi, imballaggi specifici, trasporti e selezione al 100% di particolari torniti o stampati.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/servizi-aggiuntivi/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['I servizi aggiuntivi di Zincoplating srl', 'I servizi aggiuntivi di Zincoplating srl', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'I servizi aggiuntivi di Zincoplating srl'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/services/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Additional Services for Galvanising Treatments | Zincoplating' | sito: 'Additional Services for Galvanising Treatments | Zincoplating' | MC: 'Additional Services for Galvanising Treatments | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/services/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s additional services: heat treatments, cataphoresis, specialized packaging, transport, and 100% inspection of turned or stamped parts.\" | Avada: \"Discover Zincoplating S.r.l.'s additional services: heat treatments, cataphoresis, specialized packaging, transport, and 100% inspection of turned or stamped parts.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s additional services: heat treatments, cataphoresis, specialized packaging, transport, and 100% inspection of turned or stamped parts.\", \"Discover Zincoplating S.r.l.'s additional services: heat treatments, cataphoresis, specialized packaging, transport, and 100% inspection of turned or stamped parts.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/services/",
+  "ok": true,
+  "dettaglio": "'additional services galvanising' attesa 'additional services galvanising'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/services/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Additional Services Provided by Zincoplating Srl', 'Additional Services Provided by Zincoplating Srl', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Additional Services Provided by Zincoplating Srl'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/politica-aziendale/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Politica Aziendale Qualità e Ambiente | Zincoplating' | sito: 'Politica Aziendale Qualità e Ambiente | Zincoplating' | MC: 'Politica Aziendale Qualità e Ambiente | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/politica-aziendale/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Consulta la Politica Aziendale di Zincoplating S.r.l. (M INT 03.00.01 rev.7): impegno per qualità, ambiente, sicurezza sul lavoro e conformità UNI EN ISO 9001 e 14001.' | Avada: 'Consulta la Politica Aziendale di Zincoplating S.r.l. (M INT 03.00.01 rev.7): impegno per qualità, ambiente, sicurezza sul lavoro e conformità UNI EN ISO 9001 e 14001.' | sito (2 tag): ['Consulta la Politica Aziendale di Zincoplating S.r.l. (M INT 03.00.01 rev.7): impegno per qualità, ambiente, sicurezza sul lavoro e conformità UNI EN ISO 9001 e 14001.', 'Consulta la Politica Aziendale di Zincoplating S.r.l. (M INT 03.00.01 rev.7): impegno per qualità, ambiente, sicurezza sul lavoro e conformità UNI EN ISO 9001 e 14001.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/politica-aziendale/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Politica Aziendale', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Politica Aziendale'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Company Policy: Quality & Environment | Zincoplating' | sito: 'Company Policy: Quality & Environment | Zincoplating' | MC: 'Company Policy: Quality & Environment | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Read Zincoplating S.r.l.'s Company Policy (M INT 03.00.01 rev.7): commitment to quality, environment, occupational health and safety, and UNI EN ISO 9001 and 14001 compliance.\" | Avada: \"Read Zincoplating S.r.l.'s Company Policy (M INT 03.00.01 rev.7): commitment to quality, environment, occupational health and safety, and UNI EN ISO 9001 and 14001 compliance.\" | sito (2 tag): [\"Read Zincoplating S.r.l.'s Company Policy (M INT 03.00.01 rev.7): commitment to quality, environment, occupational health and safety, and UNI EN ISO 9001 and 14001 compliance.\", \"Read Zincoplating S.r.l.'s Company Policy (M INT 03.00.01 rev.7): commitment to quality, environment, occupational health and safety, and UNI EN ISO 9001 and 14001 compliance.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/",
+  "ok": true,
+  "dettaglio": "'company policy' attesa 'company policy'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Company Policy', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Company Policy'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Trattamenti Superficiali per Metalli | Zincoplating' | sito: 'Trattamenti Superficiali per Metalli | Zincoplating' | MC: 'Trattamenti Superficiali per Metalli | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti superficiali di Zincoplating S.r.l. a Moncalieri (TO): zincatura elettrolitica, zinco-nichel, zinco lamellare, top coats, sabbiatura e deidrogenazione.' | Avada: 'Scopri i trattamenti superficiali di Zincoplating S.r.l. a Moncalieri (TO): zincatura elettrolitica, zinco-nichel, zinco lamellare, top coats, sabbiatura e deidrogenazione.' | sito (2 tag): ['Scopri i trattamenti superficiali di Zincoplating S.r.l. a Moncalieri (TO): zincatura elettrolitica, zinco-nichel, zinco lamellare, top coats, sabbiatura e deidrogenazione.', 'Scopri i trattamenti superficiali di Zincoplating S.r.l. a Moncalieri (TO): zincatura elettrolitica, zinco-nichel, zinco lamellare, top coats, sabbiatura e deidrogenazione.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: [\"Trattamenti superficiali all'avanguardia\", \"Trattamenti superficiali all'avanguardia\", 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Trattamenti superficiali all’avanguardia'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/galvanising-treatments/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Galvanising & Surface Treatments for Metals | Zincoplating' | sito: 'Galvanising & Surface Treatments for Metals | Zincoplating' | MC: 'Galvanising & Surface Treatments for Metals | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/galvanising-treatments/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s galvanic treatments in Moncalieri (Turin): electrolytic zinc plating, zinc-nickel, zinc flake, top coats, sandblasting, and de-embrittlement.\" | Avada: \"Discover Zincoplating S.r.l.'s galvanic treatments in Moncalieri (Turin): electrolytic zinc plating, zinc-nickel, zinc flake, top coats, sandblasting, and de-embrittlement.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s galvanic treatments in Moncalieri (Turin): electrolytic zinc plating, zinc-nickel, zinc flake, top coats, sandblasting, and de-embrittlement.\", \"Discover Zincoplating S.r.l.'s galvanic treatments in Moncalieri (Turin): electrolytic zinc plating, zinc-nickel, zinc flake, top coats, sandblasting, and de-embrittlement.\"]"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/galvanising-treatments/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Cutting-Edge Galvanic Treatments', 'Cutting-Edge Galvanic Treatments', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Cutting-Edge Galvanic Treatments'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Zincatura Elettrolitica per Metalli | Zincoplating' | sito: 'Zincatura Elettrolitica per Metalli | Zincoplating' | MC: 'Zincatura Elettrolitica per Metalli | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti di zincatura elettrolitica di Zincoplating S.r.l. a Moncalieri (TO): zinco puro al 99,9% senza cianuro, passivazioni trivalenti bianche, iridescenti e nere.' | Avada: 'Scopri i trattamenti di zincatura elettrolitica di Zincoplating S.r.l. a Moncalieri (TO): zinco puro al 99,9% senza cianuro, passivazioni trivalenti bianche, iridescenti e nere.' | sito (2 tag): ['Scopri i trattamenti di zincatura elettrolitica di Zincoplating S.r.l. a Moncalieri (TO): zinco puro al 99,9% senza cianuro, passivazioni trivalenti bianche, iridescenti e nere.', 'Scopri i trattamenti di zincatura elettrolitica di Zincoplating S.r.l. a Moncalieri (TO): zinco puro al 99,9% senza cianuro, passivazioni trivalenti bianche, iridescenti e nere.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Trattamenti di Zincatura elettrolitica', 'Trattamenti di Zincatura elettrolitica', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Trattamenti di Zincatura elettrolitica'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-electroplating/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s zinc electroplating treatments in Moncalieri (Turin): cyanide-free 99.9% pure zinc with white, iridescent, and black trivalent passivations.\" | Avada: \"Discover Zincoplating S.r.l.'s zinc electroplating treatments in Moncalieri (Turin): cyanide-free 99.9% pure zinc with white, iridescent, and black trivalent passivations.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s zinc electroplating treatments in Moncalieri (Turin): cyanide-free 99.9% pure zinc with white, iridescent, and black trivalent passivations.\", \"Discover Zincoplating S.r.l.'s zinc electroplating treatments in Moncalieri (Turin): cyanide-free 99.9% pure zinc with white, iridescent, and black trivalent passivations.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-electroplating/",
+  "ok": true,
+  "dettaglio": "'zinc electroplating' attesa 'zinc electroplating'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-electroplating/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zinc Electroplating', 'Zinc Electroplating', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Zinc Electroplating'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Trattamento Zinco-Nichel per Metalli | Zincoplating' | sito: 'Trattamento Zinco-Nichel per Metalli | Zincoplating' | MC: 'Trattamento Zinco-Nichel per Metalli | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri il trattamento a base di zinco-nichel alcalino di Zincoplating S.r.l. a Moncalieri (TO): lega 12-15%, variante duttile e passivazioni trivalenti trasparenti o nere.' | Avada: 'Scopri il trattamento a base di zinco-nichel alcalino di Zincoplating S.r.l. a Moncalieri (TO): lega 12-15%, variante duttile e passivazioni trivalenti trasparenti o nere.' | sito (2 tag): ['Scopri il trattamento a base di zinco-nichel alcalino di Zincoplating S.r.l. a Moncalieri (TO): lega 12-15%, variante duttile e passivazioni trivalenti trasparenti o nere.', 'Scopri il trattamento a base di zinco-nichel alcalino di Zincoplating S.r.l. a Moncalieri (TO): lega 12-15%, variante duttile e passivazioni trivalenti trasparenti o nere.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Trattamenti a base di Zinco-Nichel', 'Trattamenti a base di Zinco-Nichel', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Trattamenti a base di Zinco-Nichel'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-nickel/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Zinc-Nickel Treatment for Metals | Zincoplating' | sito: 'Zinc-Nickel Treatment for Metals | Zincoplating' | MC: 'Zinc-Nickel Treatment for Metals | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-nickel/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s alkaline zinc-nickel treatment in Moncalieri (Turin): cyanide-free 12-15% alloy, ductile variant, and transparent or black trivalent passivations.\" | Avada: \"Discover Zincoplating S.r.l.'s alkaline zinc-nickel treatment in Moncalieri (Turin): cyanide-free 12-15% alloy, ductile variant, and transparent or black trivalent passivations.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s alkaline zinc-nickel treatment in Moncalieri (Turin): cyanide-free 12-15% alloy, ductile variant, and transparent or black trivalent passivations.\", \"Discover Zincoplating S.r.l.'s alkaline zinc-nickel treatment in Moncalieri (Turin): cyanide-free 12-15% alloy, ductile variant, and transparent or black trivalent passivations.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-nickel/",
+  "ok": true,
+  "dettaglio": "'zinc nickel treatment' attesa 'zinc nickel treatment'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-nickel/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zinc-Nickel-Based Treatments', 'Zinc-Nickel-Based Treatments', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Zinc-Nickel-Based Treatments'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Trattamenti in Zinco Lamellare | Zincoplating' | sito: 'Trattamenti in Zinco Lamellare | Zincoplating' | MC: 'Trattamenti in Zinco Lamellare | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i rivestimenti in zinco lamellare di Zincoplating S.r.l. a Moncalieri (TO): sistemi Magni, applicazione a centrifuga planetaria e spray elettrostatico senza cromo.' | Avada: 'Scopri i rivestimenti in zinco lamellare di Zincoplating S.r.l. a Moncalieri (TO): sistemi Magni, applicazione a centrifuga planetaria e spray elettrostatico senza cromo.' | sito (2 tag): ['Scopri i rivestimenti in zinco lamellare di Zincoplating S.r.l. a Moncalieri (TO): sistemi Magni, applicazione a centrifuga planetaria e spray elettrostatico senza cromo.', 'Scopri i rivestimenti in zinco lamellare di Zincoplating S.r.l. a Moncalieri (TO): sistemi Magni, applicazione a centrifuga planetaria e spray elettrostatico senza cromo.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Rivestimenti in Zinco Lamellare', 'Rivestimenti in Zinco Lamellare', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Rivestimenti in Zinco Lamellare'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Zinc Flake Coatings & Treatments | Zincoplating' | sito: 'Zinc Flake Coatings & Treatments | Zincoplating' | MC: 'Zinc Flake Coatings & Treatments | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s zinc flake coatings in Moncalieri (Turin): Magni systems, planetary centrifuge and electrostatic spray application, chromium-free and low-VOC.\" | Avada: \"Discover Zincoplating S.r.l.'s zinc flake coatings in Moncalieri (Turin): Magni systems, planetary centrifuge and electrostatic spray application, chromium-free and low-VOC.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s zinc flake coatings in Moncalieri (Turin): Magni systems, planetary centrifuge and electrostatic spray application, chromium-free and low-VOC.\", \"Discover Zincoplating S.r.l.'s zinc flake coatings in Moncalieri (Turin): Magni systems, planetary centrifuge and electrostatic spray application, chromium-free and low-VOC.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/",
+  "ok": true,
+  "dettaglio": "'zinc flake coating' attesa 'zinc flake coating'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zinc Flake Coatings', 'Zinc Flake Coatings', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Zinc Flake Coatings'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/antifriction-coatings/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Rivestimenti Antifriction Coating | Zincoplating' | sito: 'Rivestimenti Antifriction Coating | Zincoplating' | MC: 'Rivestimenti Antifriction Coating | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/antifriction-coatings/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i rivestimenti antiattrito e antiusura a lubrificazione secca di Zincoplating S.r.l. a Moncalieri (TO): MoS2, grafite e PTFE con prodotti Magni 504, Molykote e Berucoat.' | Avada: 'Scopri i rivestimenti antiattrito e antiusura a lubrificazione secca di Zincoplating S.r.l. a Moncalieri (TO): MoS2, grafite e PTFE con prodotti Magni 504, Molykote e Berucoat.' | sito (2 tag): ['Scopri i rivestimenti antiattrito e antiusura a lubrificazione secca di Zincoplating S.r.l. a Moncalieri (TO): MoS2, grafite e PTFE con prodotti Magni 504, Molykote e Berucoat.', 'Scopri i rivestimenti antiattrito e antiusura a lubrificazione secca di Zincoplating S.r.l. a Moncalieri (TO): MoS2, grafite e PTFE con prodotti Magni 504, Molykote e Berucoat.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/antifriction-coatings/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Trattamento Antifriction Coating', 'Trattamento Antifriction Coating', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Trattamento Antifriction Coating'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/anti-friction-coatings/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Antifriction Coatings for Metals | Zincoplating' | sito: 'Antifriction Coatings for Metals | Zincoplating' | MC: 'Antifriction Coatings for Metals | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/anti-friction-coatings/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating S.r.l.'s dry-lubricated antifriction and wear-resistant coatings in Moncalieri (Turin): MoS2, graphite, and PTFE using Magni 504, Molykote, and Berucoat.\" | Avada: \"Discover Zincoplating S.r.l.'s dry-lubricated antifriction and wear-resistant coatings in Moncalieri (Turin): MoS2, graphite, and PTFE using Magni 504, Molykote, and Berucoat.\" | sito (2 tag): [\"Discover Zincoplating S.r.l.'s dry-lubricated antifriction and wear-resistant coatings in Moncalieri (Turin): MoS2, graphite, and PTFE using Magni 504, Molykote, and Berucoat.\", \"Discover Zincoplating S.r.l.'s dry-lubricated antifriction and wear-resistant coatings in Moncalieri (Turin): MoS2, graphite, and PTFE using Magni 504, Molykote, and Berucoat.\"]"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/anti-friction-coatings/",
+  "ok": true,
+  "dettaglio": "'anti-friction coatings' attesa 'anti-friction coatings'"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/anti-friction-coatings/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Antifriction Coating', 'Antifriction Coating', 'DISCOVER ALL OUR TREATMENTS AND SERVICES OR REQUEST OUR BROCHURE'] | MC: 'Antifriction Coating'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/cookie-policy-ue/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Cookie Policy (UE) | Zincoplating S.r.l.' | sito: 'Cookie Policy (UE) | Zincoplating S.r.l.' | MC: 'Cookie Policy (UE) | Zincoplating S.r.l.'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/cookie-policy-ue/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Consulta la Cookie Policy (UE) di Zincoplating S.r.l.: informazioni sull'uso dei cookie tecnici, statistici e di terze parti e gestione delle preferenze di consenso.\" | Avada: \"Consulta la Cookie Policy (UE) di Zincoplating S.r.l.: informazioni sull'uso dei cookie tecnici, statistici e di terze parti e gestione delle preferenze di consenso.\" | sito (2 tag): [\"Consulta la Cookie Policy (UE) di Zincoplating S.r.l.: informazioni sull'uso dei cookie tecnici, statistici e di terze parti e gestione delle preferenze di consenso.\", \"Consulta la Cookie Policy (UE) di Zincoplating S.r.l.: informazioni sull'uso dei cookie tecnici, statistici e di terze parti e gestione delle preferenze di consenso.\"]"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/cookie-policy-ue/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Cookie Policy (UE)', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Cookie Policy (UE)'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-e-innovazione-come-la-pulizia-dei-metalli-sta-cambiando-il-gioco/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Sabbiatura e Innovazione: Pulizia dei Metalli | Zincoplating' | sito: 'Sabbiatura e Innovazione: Pulizia dei Metalli | Zincoplating' | MC: 'Sabbiatura e Innovazione: Pulizia dei Metalli | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-e-innovazione-come-la-pulizia-dei-metalli-sta-cambiando-il-gioco/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri il nuovo impianto di sabbiatura a grana fine di Zincoplating S.r.l. per minuteria metallica e fastener M6+: preparazione ottimale per zinco lamellare e top coat.' | Avada: 'Scopri il nuovo impianto di sabbiatura a grana fine di Zincoplating S.r.l. per minuteria metallica e fastener M6+: preparazione ottimale per zinco lamellare e top coat.' | sito (2 tag): ['Scopri il nuovo impianto di sabbiatura a grana fine di Zincoplating S.r.l. per minuteria metallica e fastener M6+: preparazione ottimale per zinco lamellare e top coat.', 'Scopri il nuovo impianto di sabbiatura a grana fine di Zincoplating S.r.l. per minuteria metallica e fastener M6+: preparazione ottimale per zinco lamellare e top coat.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-e-innovazione-come-la-pulizia-dei-metalli-sta-cambiando-il-gioco/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Sabbiatura e innovazione: come la pulizia dei metalli sta cambiando il gioco', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Sabbiatura e innovazione: come la pulizia dei metalli sta cambiando il gioco'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Certificazioni di Sistema e Ambiente (ISO 14001 e AIA) | Zincoplating' | sito: 'Certificazioni di Sistema e Ambiente (ISO 14001 e AIA) | Zincoplating' | MC: 'Certificazioni di Sistema e Ambiente (ISO 14001 e AIA) | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Scopri l'impegno ambientale di Zincoplating S.r.l.: certificazione ISO 14001 e Autorizzazione Integrata Ambientale (AIA) per trattamenti galvanici sostenibili.\" | Avada: \"Scopri l'impegno ambientale di Zincoplating S.r.l.: certificazione ISO 14001 e Autorizzazione Integrata Ambientale (AIA) per trattamenti galvanici sostenibili.\" | sito (2 tag): [\"Scopri l'impegno ambientale di Zincoplating S.r.l.: certificazione ISO 14001 e Autorizzazione Integrata Ambientale (AIA) per trattamenti galvanici sostenibili.\", \"Scopri l'impegno ambientale di Zincoplating S.r.l.: certificazione ISO 14001 e Autorizzazione Integrata Ambientale (AIA) per trattamenti galvanici sostenibili.\"]"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/certificazioni-di-sistema-ambiente/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Certificazioni di sistema – Ambiente', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Certificazioni di sistema – Ambiente'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/il-codice-etico-di-zincoplating/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Codice Etico Zincoplating: Responsabilità e Trasparenza' | sito: 'Codice Etico Zincoplating: Responsabilità e Trasparenza' | MC: 'Codice Etico Zincoplating: Responsabilità e Trasparenza'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/il-codice-etico-di-zincoplating/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri il Codice Etico di Zincoplating S.r.l.: un impegno concreto verso legalità, integrità, Modello Organizzativo 231 e criteri ESG nel settore galvanico.' | Avada: 'Scopri il Codice Etico di Zincoplating S.r.l.: un impegno concreto verso legalità, integrità, Modello Organizzativo 231 e criteri ESG nel settore galvanico.' | sito (2 tag): ['Scopri il Codice Etico di Zincoplating S.r.l.: un impegno concreto verso legalità, integrità, Modello Organizzativo 231 e criteri ESG nel settore galvanico.', 'Scopri il Codice Etico di Zincoplating S.r.l.: un impegno concreto verso legalità, integrità, Modello Organizzativo 231 e criteri ESG nel settore galvanico.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/il-codice-etico-di-zincoplating/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: [\"Il Codice Etico di Zincoplating: responsabilità, integrità e trasparenza al centro dell'impresa\", 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Il Codice Etico di Zincoplating: responsabilità, integrità e trasparenza al centro dell’impresa'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/modello-organizzativo-231/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Modello Organizzativo 231: Etica e Prevenzione | Zincoplating' | sito: 'Modello Organizzativo 231: Etica e Prevenzione | Zincoplating' | MC: 'Modello Organizzativo 231: Etica e Prevenzione | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/modello-organizzativo-231/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Zincoplating S.r.l. adotta il Modello Organizzativo conforme al D.Lgs. 231/2001: scopri il nostro impegno per trasparenza, legalità e governance aziendale.' | Avada: 'Zincoplating S.r.l. adotta il Modello Organizzativo conforme al D.Lgs. 231/2001: scopri il nostro impegno per trasparenza, legalità e governance aziendale.' | sito (2 tag): ['Zincoplating S.r.l. adotta il Modello Organizzativo conforme al D.Lgs. 231/2001: scopri il nostro impegno per trasparenza, legalità e governance aziendale.', 'Zincoplating S.r.l. adotta il Modello Organizzativo conforme al D.Lgs. 231/2001: scopri il nostro impegno per trasparenza, legalità e governance aziendale.']"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/modello-organizzativo-231/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['MODELLO ORGANIZZATIVO 231', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'MODELLO ORGANIZZATIVO 231'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/zincoplating-attiva-il-suo-primo-impianto-fotovoltaico/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Primo Impianto Fotovoltaico Zincoplating: Energia Pulita' | sito: 'Primo Impianto Fotovoltaico Zincoplating: Energia Pulita' | MC: 'Primo Impianto Fotovoltaico Zincoplating: Energia Pulita'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/zincoplating-attiva-il-suo-primo-impianto-fotovoltaico/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Zincoplating S.r.l. attiva il suo primo impianto fotovoltaico da 160 MWh/anno per ridurre l'impatto ambientale e ottimizzare i consumi energetici dello stabilimento.\" | Avada: \"Zincoplating S.r.l. attiva il suo primo impianto fotovoltaico da 160 MWh/anno per ridurre l'impatto ambientale e ottimizzare i consumi energetici dello stabilimento.\" | sito (2 tag): [\"Zincoplating S.r.l. attiva il suo primo impianto fotovoltaico da 160 MWh/anno per ridurre l'impatto ambientale e ottimizzare i consumi energetici dello stabilimento.\", \"Zincoplating S.r.l. attiva il suo primo impianto fotovoltaico da 160 MWh/anno per ridurre l'impatto ambientale e ottimizzare i consumi energetici dello stabilimento.\"]"
+ },
+ {
+  "modifica": "M-06 H1",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/zincoplating-attiva-il-suo-primo-impianto-fotovoltaico/",
+  "ok": true,
+  "dettaglio": "H1 sul sito: ['Zincoplating attiva il suo primo impianto fotovoltaico', 'SCOPRI TUTTI I NOSTRI TRATTAMENTI E SERVIZI OPPURE RICHIEDI LA NOSTRA BROCHURE'] | MC: 'Zincoplating attiva il suo primo impianto fotovoltaico'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Trattamenti Superficiali e Galvanici Metalli | Zincoplating' | sito: 'Trattamenti Superficiali e Galvanici Metalli | Zincoplating' | MC: 'Trattamenti Superficiali e Galvanici Metalli | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti superficiali e galvanici per metalli di Zincoplating: rivestimenti protettivi ad alte prestazioni nel rispetto delle normative.' | Avada: 'Scopri i trattamenti superficiali e galvanici per metalli di Zincoplating: rivestimenti protettivi ad alte prestazioni nel rispetto delle normative.' | sito (2 tag): ['Scopri i trattamenti superficiali e galvanici per metalli di Zincoplating: rivestimenti protettivi ad alte prestazioni nel rispetto delle normative.', 'Scopri i trattamenti superficiali e galvanici per metalli di Zincoplating: rivestimenti protettivi ad alte prestazioni nel rispetto delle normative.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"Discover Zincoplating's surface and galvanic treatments for metals: high-performance protective coatings engineered to meet strict quality standards.\" | Avada: \"Discover Zincoplating's surface and galvanic treatments for metals: high-performance protective coatings engineered to meet strict quality standards.\" | sito (2 tag): [\"Discover Zincoplating's surface and galvanic treatments for metals: high-performance protective coatings engineered to meet strict quality standards.\", \"Discover Zincoplating's surface and galvanic treatments for metals: high-performance protective coatings engineered to meet strict quality standards.\"]"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/contatti/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Contatti e Sede a Moncalieri (TO) | Zincoplating S.r.l.' | sito: 'Contatti e Sede a Moncalieri (TO) | Zincoplating S.r.l.' | MC: 'Contatti e Sede a Moncalieri (TO) | Zincoplating S.r.l.'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/contatti/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Contatta Zincoplating S.r.l. a Moncalieri (TO) per preventivi e consulenze tecniche su trattamenti superficiali e galvanici dei metalli. Scrivici ora.' | Avada: 'Contatta Zincoplating S.r.l. a Moncalieri (TO) per preventivi e consulenze tecniche su trattamenti superficiali e galvanici dei metalli. Scrivici ora.' | sito (2 tag): ['Contatta Zincoplating S.r.l. a Moncalieri (TO) per preventivi e consulenze tecniche su trattamenti superficiali e galvanici dei metalli. Scrivici ora.', 'Contatta Zincoplating S.r.l. a Moncalieri (TO) per preventivi e consulenze tecniche su trattamenti superficiali e galvanici dei metalli. Scrivici ora.']"
+ },
+ {
+  "modifica": "M-04 frase chiave",
+  "oggetto": "https://www.zincoplating.eu/contatti/",
+  "ok": true,
+  "dettaglio": "'contatti zincoplating' attesa 'contatti zincoplating'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/contact-us/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Contact Us for Surface Treatments | Zincoplating S.r.l.' | sito: 'Contact Us for Surface Treatments | Zincoplating S.r.l.' | MC: 'Contact Us for Surface Treatments | Zincoplating S.r.l.'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/contact-us/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Contact Zincoplating S.r.l. in Moncalieri (Turin) for quotes and technical advice on surface and galvanic metal treatments. Get in touch today.' | Avada: 'Contact Zincoplating S.r.l. in Moncalieri (Turin) for quotes and technical advice on surface and galvanic metal treatments. Get in touch today.' | sito (2 tag): ['Contact Zincoplating S.r.l. in Moncalieri (Turin) for quotes and technical advice on surface and galvanic metal treatments. Get in touch today.', 'Contact Zincoplating S.r.l. in Moncalieri (Turin) for quotes and technical advice on surface and galvanic metal treatments. Get in touch today.']"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/contatti/dove-siamo/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Dove Siamo e Sede a Moncalieri (TO) | Zincoplating S.r.l.' | sito: 'Dove Siamo e Sede a Moncalieri (TO) | Zincoplating S.r.l.' | MC: 'Dove Siamo e Sede a Moncalieri (TO) | Zincoplating S.r.l.'"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/news-e-video/",
+  "ok": true,
+  "dettaglio": "WordPress: 'News, Video e Approfondimenti Galvanici | Zincoplating' | sito: 'News, Video e Approfondimenti Galvanici | Zincoplating' | MC: 'News, Video e Approfondimenti Galvanici | Zincoplating'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/news-e-video/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri le ultime news, gli approfondimenti tecnici e i video di Zincoplating S.r.l. sui trattamenti superficiali dei metalli, qualità e sostenibilità.' | Avada: 'Scopri le ultime news, gli approfondimenti tecnici e i video di Zincoplating S.r.l. sui trattamenti superficiali dei metalli, qualità e sostenibilità.' | sito (2 tag): ['Scopri le ultime news, gli approfondimenti tecnici e i video di Zincoplating S.r.l. sui trattamenti superficiali dei metalli, qualità e sostenibilità.', 'Scopri le ultime news, gli approfondimenti tecnici e i video di Zincoplating S.r.l. sui trattamenti superficiali dei metalli, qualità e sostenibilità.']"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/news-and-video/",
+  "ok": true,
+  "dettaglio": "WordPress: 'News, Videos & Galvanic Insights | Zincoplating S.r.l.' | sito: 'News, Videos & Galvanic Insights | Zincoplating S.r.l.' | MC: 'News, Videos & Galvanic Insights | Zincoplating S.r.l.'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/news-and-video/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Explore the latest news, technical insights, and process videos from Zincoplating S.r.l. on metal surface treatments, quality, and sustainability.' | Avada: 'Explore the latest news, technical insights, and process videos from Zincoplating S.r.l. on metal surface treatments, quality, and sustainability.' | sito (2 tag): ['Explore the latest news, technical insights, and process videos from Zincoplating S.r.l. on metal surface treatments, quality, and sustainability.', 'Explore the latest news, technical insights, and process videos from Zincoplating S.r.l. on metal surface treatments, quality, and sustainability.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/capitolati/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i capitolati tecnici e i marchi trattati da Zincoplating S.r.l. per zincatura e trattamenti galvanici sui metalli.' | Avada: 'Scopri i capitolati tecnici e i marchi trattati da Zincoplating S.r.l. per zincatura e trattamenti galvanici sui metalli.' | sito (2 tag): ['Scopri i capitolati tecnici e i marchi trattati da Zincoplating S.r.l. per zincatura e trattamenti galvanici sui metalli.', 'Scopri i capitolati tecnici e i marchi trattati da Zincoplating S.r.l. per zincatura e trattamenti galvanici sui metalli.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/specifications/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Discover the technical specifications and brands processed by Zincoplating S.r.l. for zinc plating and galvanic metal treatments.' | Avada: 'Discover the technical specifications and brands processed by Zincoplating S.r.l. for zinc plating and galvanic metal treatments.' | sito (2 tag): ['Discover the technical specifications and brands processed by Zincoplating S.r.l. for zinc plating and galvanic metal treatments.', 'Discover the technical specifications and brands processed by Zincoplating S.r.l. for zinc plating and galvanic metal treatments.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/protezione-acciaio-inox/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti di protezione per acciaio inox di Zincoplating S.r.l.: top coat privi di cromo per viteria e minuteria.' | Avada: 'Scopri i trattamenti di protezione per acciaio inox di Zincoplating S.r.l.: top coat privi di cromo per viteria e minuteria.' | sito (2 tag): ['Scopri i trattamenti di protezione per acciaio inox di Zincoplating S.r.l.: top coat privi di cromo per viteria e minuteria.', 'Scopri i trattamenti di protezione per acciaio inox di Zincoplating S.r.l.: top coat privi di cromo per viteria e minuteria.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/stainless-steel-protection/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Discover stainless steel protection treatments by Zincoplating S.r.l.: chromium-free top coats for screws, bolts, and fasteners.' | Avada: 'Discover stainless steel protection treatments by Zincoplating S.r.l.: chromium-free top coats for screws, bolts, and fasteners.' | sito (2 tag): ['Discover stainless steel protection treatments by Zincoplating S.r.l.: chromium-free top coats for screws, bolts, and fasteners.', 'Discover stainless steel protection treatments by Zincoplating S.r.l.: chromium-free top coats for screws, bolts, and fasteners.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/protezione-alluminio/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti di protezione per alluminio di Zincoplating S.r.l.: top coat organici contro corrosione e agenti chimici.' | Avada: 'Scopri i trattamenti di protezione per alluminio di Zincoplating S.r.l.: top coat organici contro corrosione e agenti chimici.' | sito (2 tag): ['Scopri i trattamenti di protezione per alluminio di Zincoplating S.r.l.: top coat organici contro corrosione e agenti chimici.', 'Scopri i trattamenti di protezione per alluminio di Zincoplating S.r.l.: top coat organici contro corrosione e agenti chimici.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/aluminum-protection/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Discover aluminum protection treatments by Zincoplating S.r.l.: organic top coats against corrosion and chemical agents.' | Avada: 'Discover aluminum protection treatments by Zincoplating S.r.l.: organic top coats against corrosion and chemical agents.' | sito (2 tag): ['Discover aluminum protection treatments by Zincoplating S.r.l.: organic top coats against corrosion and chemical agents.', 'Discover aluminum protection treatments by Zincoplating S.r.l.: organic top coats against corrosion and chemical agents.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/protezione-zama/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti di protezione per la zama di Zincoplating S.r.l.: zincatura passivata e top coat contro la corrosione.' | Avada: 'Scopri i trattamenti di protezione per la zama di Zincoplating S.r.l.: zincatura passivata e top coat contro la corrosione.' | sito (2 tag): ['Scopri i trattamenti di protezione per la zama di Zincoplating S.r.l.: zincatura passivata e top coat contro la corrosione.', 'Scopri i trattamenti di protezione per la zama di Zincoplating S.r.l.: zincatura passivata e top coat contro la corrosione.']"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zamak-protection/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Protection Treatments for Zamak | Zincoplating Srl' | sito: 'Protection Treatments for Zamak | Zincoplating Srl' | MC: 'Protection Treatments for Zamak | Zincoplating Srl'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zamak-protection/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Discover zamak protection treatments by Zincoplating S.r.l.: passivated zinc plating and top coats against corrosion.' | Avada: 'Discover zamak protection treatments by Zincoplating S.r.l.: passivated zinc plating and top coats against corrosion.' | sito (2 tag): ['Discover zamak protection treatments by Zincoplating S.r.l.: passivated zinc plating and top coats against corrosion.', 'Discover zamak protection treatments by Zincoplating S.r.l.: passivated zinc plating and top coats against corrosion.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-deidrogenazione/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Sabbiatura per la preparazione delle superfici e deidrogenazione post-zincatura per prevenire la fragilità da idrogeno nei metalli trattati.' | Avada: 'Sabbiatura per la preparazione delle superfici e deidrogenazione post-zincatura per prevenire la fragilità da idrogeno nei metalli trattati.' | sito (2 tag): ['Sabbiatura per la preparazione delle superfici e deidrogenazione post-zincatura per prevenire la fragilità da idrogeno nei metalli trattati.', 'Sabbiatura per la preparazione delle superfici e deidrogenazione post-zincatura per prevenire la fragilità da idrogeno nei metalli trattati.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/dehydrogenation-sandblasting/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Sandblasting for surface preparation and dehydrogenation after plating to eliminate hydrogen embrittlement in treated metal parts.' | Avada: 'Sandblasting for surface preparation and dehydrogenation after plating to eliminate hydrogen embrittlement in treated metal parts.' | sito (2 tag): ['Sandblasting for surface preparation and dehydrogenation after plating to eliminate hydrogen embrittlement in treated metal parts.', 'Sandblasting for surface preparation and dehydrogenation after plating to eliminate hydrogen embrittlement in treated metal parts.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sigillatura/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Zincoplating esegue sigillature post-trattamento per aumentare resistenza alla corrosione, durata e prestazioni in ambienti aggressivi.' | Avada: 'Zincoplating esegue sigillature post-trattamento per aumentare resistenza alla corrosione, durata e prestazioni in ambienti aggressivi.' | sito (2 tag): ['Zincoplating esegue sigillature post-trattamento per aumentare resistenza alla corrosione, durata e prestazioni in ambienti aggressivi.', 'Zincoplating esegue sigillature post-trattamento per aumentare resistenza alla corrosione, durata e prestazioni in ambienti aggressivi.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/sealing/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Zincoplating performs post-treatment seals to increase corrosion resistance, durability and performance in aggressive environments.' | Avada: 'Zincoplating performs post-treatment seals to increase corrosion resistance, durability and performance in aggressive environments.' | sito (2 tag): ['Zincoplating performs post-treatment seals to increase corrosion resistance, durability and performance in aggressive environments.', 'Zincoplating performs post-treatment seals to increase corrosion resistance, durability and performance in aggressive environments.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/top-coat/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Zincoplating applica top coat protettivi su trattamenti zincati e zinco-nichel. Migliora resistenza chimica, meccanica e performance.' | Avada: 'Zincoplating applica top coat protettivi su trattamenti zincati e zinco-nichel. Migliora resistenza chimica, meccanica e performance.' | sito (2 tag): ['Zincoplating applica top coat protettivi su trattamenti zincati e zinco-nichel. Migliora resistenza chimica, meccanica e performance.', 'Zincoplating applica top coat protettivi su trattamenti zincati e zinco-nichel. Migliora resistenza chimica, meccanica e performance.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/top-coats/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Zincoplating offers top coat applications over zinc and zinc-nickel layers to increase corrosion resistance, durability, and performance.' | Avada: 'Zincoplating offers top coat applications over zinc and zinc-nickel layers to increase corrosion resistance, durability, and performance.' | sito (2 tag): ['Zincoplating offers top coat applications over zinc and zinc-nickel layers to increase corrosion resistance, durability, and performance.', 'Zincoplating offers top coat applications over zinc and zinc-nickel layers to increase corrosion resistance, durability, and performance.']"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali-4-0-il-futuro-della-finitura-dei-metalli/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Trattamenti superficiali 4.0 | Zincoplating Srl' | sito: 'Trattamenti superficiali 4.0 | Zincoplating Srl' | MC: 'Trattamenti superficiali 4.0 | Zincoplating Srl'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali-4-0-il-futuro-della-finitura-dei-metalli/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri i trattamenti superficiali 4.0 di Zincoplating: automazione, robotica e sensori avanzati per la finitura dei metalli.' | Avada: 'Scopri i trattamenti superficiali 4.0 di Zincoplating: automazione, robotica e sensori avanzati per la finitura dei metalli.' | sito (2 tag): ['Scopri i trattamenti superficiali 4.0 di Zincoplating: automazione, robotica e sensori avanzati per la finitura dei metalli.', 'Scopri i trattamenti superficiali 4.0 di Zincoplating: automazione, robotica e sensori avanzati per la finitura dei metalli.']"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare-levoluzione-dei-trattamenti-superficiali-nel-settore-automotive/",
+  "ok": true,
+  "dettaglio": "WordPress: \"Zinco lamellare nell'automotive | Zincoplating Srl\" | sito: \"Zinco lamellare nell'automotive | Zincoplating Srl\" | MC: \"Zinco lamellare nell'automotive | Zincoplating Srl\""
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare-levoluzione-dei-trattamenti-superficiali-nel-settore-automotive/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri il rivestimento zinco lamellare per il settore automotive: protezione anticorrosione e sostenibilità con Zincoplating.' | Avada: 'Scopri il rivestimento zinco lamellare per il settore automotive: protezione anticorrosione e sostenibilità con Zincoplating.' | sito (2 tag): ['Scopri il rivestimento zinco lamellare per il settore automotive: protezione anticorrosione e sostenibilità con Zincoplating.', 'Scopri il rivestimento zinco lamellare per il settore automotive: protezione anticorrosione e sostenibilità con Zincoplating.']"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel-protezione-infallibile-per-i-metalli-nel-futuro-dellindustria/",
+  "ok": true,
+  "dettaglio": "WordPress: 'Zinco-nichel: protezione metalli | Zincoplating Srl' | sito: 'Zinco-nichel: protezione metalli | Zincoplating Srl' | MC: 'Zinco-nichel: protezione metalli | Zincoplating Srl'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel-protezione-infallibile-per-i-metalli-nel-futuro-dellindustria/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri perché il trattamento zinco-nichel è la scelta ideale per proteggere i metalli da corrosione e usura.' | Avada: 'Scopri perché il trattamento zinco-nichel è la scelta ideale per proteggere i metalli da corrosione e usura.' | sito (2 tag): ['Scopri perché il trattamento zinco-nichel è la scelta ideale per proteggere i metalli da corrosione e usura.', 'Scopri perché il trattamento zinco-nichel è la scelta ideale per proteggere i metalli da corrosione e usura.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zincoplating-investe-nel-futuro-la-nuova-linea-galvanica-tra-innovazione-4-0-sostenibilita-e-sicurezza/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: \"La nuova linea è pienamente integrata nei principi dell'industria 4.0, con un sistema intelligente di controllo e supervisione in tempo reale.\" | Avada: \"La nuova linea è pienamente integrata nei principi dell'industria 4.0, con un sistema intelligente di controllo e supervisione in tempo reale.\" | sito (2 tag): [\"La nuova linea è pienamente integrata nei principi dell'industria 4.0, con un sistema intelligente di controllo e supervisione in tempo reale.\", \"La nuova linea è pienamente integrata nei principi dell'industria 4.0, con un sistema intelligente di controllo e supervisione in tempo reale.\"]"
+ },
+ {
+  "modifica": "M-04 title",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/qualita-documentazione-ppap-approccio-alla-metodologia/",
+  "ok": true,
+  "dettaglio": "WordPress: 'QUALITÀ | Documentazione PPAP | Zincoplating Srl' | sito: 'QUALITÀ | Documentazione PPAP | Zincoplating Srl' | MC: 'QUALITÀ | Documentazione PPAP | Zincoplating Srl'"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/qualita-documentazione-ppap-approccio-alla-metodologia/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'QUALITÀ – Documentazione PPAP – Approccio alla metodologia. Competenza, controllo, conformità: il metodo Zincoplating per la Qualità Totale.' | Avada: 'QUALITÀ – Documentazione PPAP – Approccio alla metodologia. Competenza, controllo, conformità: il metodo Zincoplating per la Qualità Totale.' | sito (2 tag): ['QUALITÀ – Documentazione PPAP – Approccio alla metodologia. Competenza, controllo, conformità: il metodo Zincoplating per la Qualità Totale.', 'QUALITÀ – Documentazione PPAP – Approccio alla metodologia. Competenza, controllo, conformità: il metodo Zincoplating per la Qualità Totale.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/rivestimento-acciaio-inox/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Rivestimento in acciaio inox: protezione anticorrosione, elevata resistenza e finiture di qualità per applicazioni industriali.' | Avada: 'Rivestimento in acciaio inox: protezione anticorrosione, elevata resistenza e finiture di qualità per applicazioni industriali.' | sito (2 tag): ['Rivestimento in acciaio inox: protezione anticorrosione, elevata resistenza e finiture di qualità per applicazioni industriali.', 'Rivestimento in acciaio inox: protezione anticorrosione, elevata resistenza e finiture di qualità per applicazioni industriali.']"
+ },
+ {
+  "modifica": "M-04 meta description",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/supporto-tecnico-importanza-in-fase-progettuale/",
+  "ok": true,
+  "dettaglio": "WordPress Yoast: 'Scopri il supporto tecnico Zincoplating in fase progettuale: scelta del trattamento, spessori e compatibilità tra materiali.' | Avada: 'Scopri il supporto tecnico Zincoplating in fase progettuale: scelta del trattamento, spessori e compatibilità tra materiali.' | sito (2 tag): ['Scopri il supporto tecnico Zincoplating in fase progettuale: scelta del trattamento, spessori e compatibilità tra materiali.', 'Scopri il supporto tecnico Zincoplating in fase progettuale: scelta del trattamento, spessori e compatibilità tra materiali.']"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/ | Trattamenti superficiali sui metalli:",
+  "ok": true,
+  "dettaglio": "da 'Trattamenti superficiali sui metalli,<br />'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/ | Garantiamo trattamenti galvanici ad alte prestazioni e tempi di lavora",
+  "ok": true,
+  "dettaglio": "da 'Garantisce prestazioni superiori e tempi di lavorazione contenuti.'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/ | garantisce una protezione ottimale delle superfici metalliche. Le elev",
+  "ok": true,
+  "dettaglio": "da 'garantisce una più che soddisfacente protezione delle superfici. Le ottime perfo'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/ | ZINC-NICKEL",
+  "ok": true,
+  "dettaglio": "da '<p>ZINC-NICHEL</p>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/ | We guarantee high-performance galvanising treatments and short process",
+  "ok": true,
+  "dettaglio": "da 'It guarantees superior performance and short processing times.'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/ | Surface treatments on metals:",
+  "ok": true,
+  "dettaglio": "da 'Surface treatments on metals,<br />'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/zincoplating-chi-siamo/ | maturata dal 1964 dal suo fondatore Nicola Dicosta è un grande",
+  "ok": true,
+  "dettaglio": "da 'maturata dal 1964, dal suo fondatore Nicola Dicosta, è un grande'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/zincoplating-chi-siamo/ | tuttora ne proseguono",
+  "ok": true,
+  "dettaglio": "da \"tutt'ora ne proseguono\""
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/zincoplating-chi-siamo/ | ISO 9001 e soprattutto le omologazioni di aziende primarie del settore",
+  "ok": true,
+  "dettaglio": "da 'ISO 9001 e e soprattutto le omologazioni di aziende primarie del settore Auto, e'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/company/ | Galvanising treatments and specific coatings for metals",
+  "ok": true,
+  "dettaglio": "da 'Galvanic treatments and specific coatings for metals'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/company/ | Nicola Dicosta",
+  "ok": true,
+  "dettaglio": "da 'Nicola Di Costa'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/qualita/ | n°1 assorbimento atomico per controllo processi galvanici.",
+  "ok": true,
+  "dettaglio": "da 'n°1 assorbimento atomico per controllo processi galvanici</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/ambiente-e-sostenibilita/ | Il suo approccio mira a ridurre al minimo le emissioni e gli sprechi.",
+  "ok": true,
+  "dettaglio": "da 'Il suo approccio è integrato a sostenibilità e riduzione al minimo di emissione '"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/ambiente-e-sostenibilita/ | Il suo approccio mira a ridurre al minimo le emissioni e gli sprechi.",
+  "ok": true,
+  "dettaglio": "da 'Il suo approccio è integrato a sostenibilità e riduzione al minimo di emissione '"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/servizi-aggiuntivi/ | di particolari torniti",
+  "ok": true,
+  "dettaglio": "da 'di particolare torniti'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/services/ | CATAPHORESIS",
+  "ok": true,
+  "dettaglio": "da 'CATAFORESIS'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/services/ | cataphoresis treatments",
+  "ok": true,
+  "dettaglio": "da 'cataforesis treatments'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/services/ | Other custom checks as required.",
+  "ok": true,
+  "dettaglio": "da 'Other custom checks as required</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/politica-aziendale/ | favorire la relazione con le parti interessate;",
+  "ok": true,
+  "dettaglio": "da 'favorire la relazione con le parti interessate.</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/politica-aziendale/ | modelli organizzativi ex D.Lgs. 231/2001;",
+  "ok": true,
+  "dettaglio": "da 'modelli organizzativi ex D.Lgs. 231/2001.</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/politica-aziendale/ | gestione \\1delle risorse idriche",
+  "ok": true,
+  "dettaglio": "da 'gestione (<strong>)?risorse idriche'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/ | Quality and Environmental Management System",
+  "ok": true,
+  "dettaglio": "da 'Sistema di gestione Qualità e Ambiente'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/ | >Management",
+  "ok": true,
+  "dettaglio": "da '>La direzione\\r\\n'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/company-policy/ | and promote continuous improvement",
+  "ok": true,
+  "dettaglio": "da 'and promoting continuous improvement'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/ | Trattamenti superficiali",
+  "ok": true,
+  "dettaglio": "da 'Trattamenti superficali'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/ | Molykote;",
+  "ok": true,
+  "dettaglio": "da '<li>molykote;</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/ | Berucoat;",
+  "ok": true,
+  "dettaglio": "da '<li>berucoat;</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/ | Fischerscope X-Ray;",
+  "ok": true,
+  "dettaglio": "da '<li>fischerscope x-ray;</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/trattamenti-superficiali/ | Fischer Dualscope Magne-Gage;",
+  "ok": true,
+  "dettaglio": "da '<li>fischer dualscope magne gage;</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/galvanising-treatments/ | Ductile zinc-nickel plating Zinc flake coating",
+  "ok": true,
+  "dettaglio": "da '<li>Ductile zinc-nickel platingZinc flake coating</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zincatura-elettrolitica/ | uniforme, con massima aderenza e un basso spessore",
+  "ok": true,
+  "dettaglio": "da 'uniforme e con aderenza massima e con un basso spessore'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel/ | Questa tipologia di rivestimento viene applicata",
+  "ok": true,
+  "dettaglio": "da 'Questa tipologia di rivestimento viene applicato'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-nichel/ | Zinco-Nichel nero",
+  "ok": true,
+  "dettaglio": "da 'Zinco.Nichel nero'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-nickel/ | and on a rack for larger",
+  "ok": true,
+  "dettaglio": "da 'and in a frame for larger'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-nickel/ | increasingly demanding market requirements",
+  "ok": true,
+  "dettaglio": "da 'increasingly demanding market demands'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/ | Prodotti / Sistemi in uso",
+  "ok": true,
+  "dettaglio": "da 'Prodotti /Sistemi in uso'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/ | \\1:",
+  "ok": true,
+  "dettaglio": "da '(MAGNI SYSTEM \\\\d+) :'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare/ | (ZINCATURA + TOP COAT POLIURETANICO)",
+  "ok": true,
+  "dettaglio": "da '(ZINCATURA+TOP COAT POLIURETANICO)'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/ | \\1:",
+  "ok": true,
+  "dettaglio": "da '(MAGNI SYSTEM \\\\d+) :'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/ | ZINC OR ZINC-NICKEL + TOP COAT",
+  "ok": true,
+  "dettaglio": "da 'ZINC OR ZINC-NICHEL + TOP COAT'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/ | DUPLEX (ZINC PLATING + TOP COAT POLYURETHANE)",
+  "ok": true,
+  "dettaglio": "da 'DUPLEX (ZINCPLATING +TOP COAT POLYURETHANE</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/zinc-flake/ | DUPLEX (ZINC-NICKEL + TOP COAT POLYURETHANE)",
+  "ok": true,
+  "dettaglio": "da 'DUPLEX (ZINCO-NICHEL + TOP COAT POLYURETHANE)'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/antifriction-coatings/ | riduzione dell'attrito e dell'usura;",
+  "ok": true,
+  "dettaglio": "da \"<li>Riduzione dell'attrito e dell'usura;\""
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/anti-friction-coatings/ | Option to create coatings resistant to mineral oils and chemicals",
+  "ok": true,
+  "dettaglio": "da '<li>**Option to create coatings resistant to mineral oils and chemical</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-e-innovazione-come-la-pulizia-dei-metalli-sta-cambiando-il-gioco/ | in molti casi",
+  "ok": true,
+  "dettaglio": "da 'in molto casi'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-e-innovazione-come-la-pulizia-dei-metalli-sta-cambiando-il-gioco/ | automazione di precisione.",
+  "ok": true,
+  "dettaglio": "da 'automazione di precisione..</p>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/ | ]ZINC-NICKEL[",
+  "ok": true,
+  "dettaglio": "da ']ZINC-NICHEL['"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/ | LEARN MORE",
+  "ok": true,
+  "dettaglio": "da 'LRARN MORE'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/news-e-video/ | metalmeccanica",
+  "ok": true,
+  "dettaglio": "da 'matalmeccanica'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/capitolati/ | BREMBO BDS 11.22",
+  "ok": true,
+  "dettaglio": "da 'BREMBO BDS 11.22\\r\\nBREMBO BDS 11.22\\r\\n'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/capitolati/ | TRIUMPH S 5041",
+  "ok": true,
+  "dettaglio": "da 'TRIUNPH S 5041'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/specifications/ | BREMBO BDS 11.22",
+  "ok": true,
+  "dettaglio": "da 'BREMBO BDS 11.22\\r\\nBREMBO BDS 11.22\\r\\n'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/specifications/ | TRIUMPH S 5041",
+  "ok": true,
+  "dettaglio": "da 'TRIUNPH S 5041'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/specifications/ | TOP COAT W102E (FOR STAINLESS STEEL)",
+  "ok": true,
+  "dettaglio": "da 'TOP COAT W102E (PER INOX)'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/protezione-acciaio-inox/ | carichi di serraggio elevati",
+  "ok": true,
+  "dettaglio": "da 'carichi di serraggi elevati'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/protezione-alluminio/ | sia a spruzzo che in dip-spin.",
+  "ok": true,
+  "dettaglio": "da 'sia a spruzzo che in dip spin.'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/protezione-alluminio/ | I prodotti TOP COAT utilizzati",
+  "ok": true,
+  "dettaglio": "da 'I prodotti TOP COATS utilizzati'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-deidrogenazione/ | laddove è necessario ottenere una determinata",
+  "ok": true,
+  "dettaglio": "da 'laddove necessita avere una determinata'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sabbiatura-deidrogenazione/ | laddove il rivestimento viene applicato",
+  "ok": true,
+  "dettaglio": "da 'laddove il rivestimento viene eseguito'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sigillatura/ | laddove è necessario un apporto",
+  "ok": true,
+  "dettaglio": "da 'laddove necessita un apporto'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sigillatura/ | Zinc Protector strato Max Black FC 8.14;",
+  "ok": true,
+  "dettaglio": "da 'Zinc Protector strato Max Black FC 8.14:</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/sigillatura/ | Coventya/MacDermid",
+  "ok": true,
+  "dettaglio": "da 'Coventya/Mac Dermid'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/sealing/ | Zinc Protector Max Black FC 8.14",
+  "ok": true,
+  "dettaglio": "da 'Zinc Protector strato Max Black FC 8.14'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/en/treatments/sealing/ | Coventya/MacDermid",
+  "ok": true,
+  "dettaglio": "da 'Coventya/Mac Dermid'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/top-coat/ | trattamenti anticorrosione",
+  "ok": true,
+  "dettaglio": "da 'trattamenti anti corrosione'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/top-coat/ | ampia gamma di colori;",
+  "ok": true,
+  "dettaglio": "da 'ampia gamma di colori ;'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare-levoluzione-dei-trattamenti-superficiali-nel-settore-automotive/ | più piccole e ad alta resistenza",
+  "ok": true,
+  "dettaglio": "da 'più piccole ed ad alta resistenza'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zinco-lamellare-levoluzione-dei-trattamenti-superficiali-nel-settore-automotive/ | all'utilizzo",
+  "ok": true,
+  "dettaglio": "da \"all' utilizzo\""
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/trattamenti/zincoplating-investe-nel-futuro-la-nuova-linea-galvanica-tra-innovazione-4-0-sostenibilita-e-sicurezza/ | “dialoga” con",
+  "ok": true,
+  "dettaglio": "da '“dialoga”con'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/qualita-documentazione-ppap-approccio-alla-metodologia/ | Competenza, controllo, conformità",
+  "ok": true,
+  "dettaglio": "da 'Competenza, controllo, Conformità'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/rivestimento-acciaio-inox/ | su elementi di fissaggio filettati;",
+  "ok": true,
+  "dettaglio": "da 'su elementi di fissaggio filettati</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/rivestimento-acciaio-inox/ | Automotive fluid testing;",
+  "ok": true,
+  "dettaglio": "da 'Automotive fluid testing</li>'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/supporto-tecnico-importanza-in-fase-progettuale/ | prime fasi dello sviluppo del prodotto, Zincoplating affianca",
+  "ok": true,
+  "dettaglio": "da 'prime fasi di sviluppo del prodotto, la Zincoplating affianca'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/supporto-tecnico-importanza-in-fase-progettuale/ | non solo fornitore: supportare i clienti",
+  "ok": true,
+  "dettaglio": "da 'non solo fornitore: Supportare i clienti'"
+ },
+ {
+  "modifica": "M-05 testo",
+  "oggetto": "https://www.zincoplating.eu/ambiente-e-sostenibilita/certificazioni-di-sistema-ambiente/ | Zincoplating si distingue per la qualità e il rispetto ambientale.",
+  "ok": true,
+  "dettaglio": "da 'Zincoplating si caratterizza dalla qualità al rispetto ambientale.'"
+ },
+ {
+  "modifica": "M-05 titolo articolo",
+  "oggetto": "https://www.zincoplating.eu/senza-categoria/qualita-documentazione-ppap-approccio-alla-metodologia/",
+  "ok": true,
+  "dettaglio": "QUALITÀ – Documentazione PPAP – Approccio alla metodologia"
+ },
+ {
+  "modifica": "M-07 pulsanti Where We Are",
+  "oggetto": "https://www.zincoplating.eu/en/contact-us/where-we-are/",
+  "ok": true,
+  "dettaglio": ""
+ },
+ {
+  "modifica": "M-08 Contact Us",
+  "oggetto": "https://www.zincoplating.eu/en/contact-us/",
+  "ok": true,
+  "dettaglio": ""
+ }
+]

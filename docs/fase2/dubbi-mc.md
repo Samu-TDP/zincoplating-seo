@@ -27,6 +27,13 @@ Gli elementi Immagine (schede) e Carosello di Avada **possono avere un alt propr
 
 ## B. Domande per MC
 
+**Stato al 23/12** (M-10 in [registro-modifiche.md](../registro-modifiche.md), racconto in [recap-2026-12-23.md](../recap-2026-12-23.md)):
+
+- **B1, B2, B3, B5: applicati** come proposto qui sotto. Verifica sul sito pubblicato: 306 controlli su 306 OK.
+- **B4: lasciato com'è** (restano i testi di MC applicati il 21/12; la versione precedente è nel backup `scans/2026-12-21_fase2-mc/prima_3814.json` e `prima_3830.json`).
+- **B6: non fatto, serve l'Amministratore.** Ricontrollato il 23/12: se si rinomina /en/company/, WordPress cerca da solo una pagina il cui indirizzo *inizia* con "company" e trova /en/company-policy/, cioè la pagina **sbagliata**. Il redirect giusto va creato a mano con il plugin Redirection, che all'Editore dà "accesso negato" (403). Inoltre /en/company/ è collegata 69 volte da 22 pagine, quasi tutte nel menu e nel piè di pagina (Layout Avada, Amministratore).
+- **B7: non fatto, serve il consenso del cliente** per togliere una pagina. Verificato il 23/12 che la richiesta di MC alla riga 963 («verificare che i link all'informativa rimandino alla versione UE») è già soddisfatta: tutte le 67 pagine del sito (scansione del 23/12) collegano /cookie-policy-ue/ e nessuna collega /cookie-policy/.
+
 | # | Dubbio | Pag. Word / riga .md | Pagina del sito |
 |---|---|---|---|
 | B1 | Stessa foto, descrizioni MC **contraddittorie** (14 foto, tabella sotto). Ora sappiamo che schede e caroselli accettano un alt proprio per pagina. Resta però da capire quale foto descrive davvero ciascun testo. Probabilmente MC ha numerato le foto dei caroselli in un ordine diverso da quello del sito. Su /qualita/ è stato verificato a occhio: l'ordine di MC non coincide con quello del sito. | vedi tabella | vedi tabella |
@@ -77,8 +84,8 @@ Alt della Libreria proposto (vale per copertine, elenchi articoli e come riserva
 | zinc-nickel-01 (3432) | scatola metallica stampata scura e lucida | /en/ scheda 3 (129); /en/treatments/ scheda 3 (1249) | "Steel fasteners…" (**sbagliato**: nella foto non ci sono viti) | 1249 |
 | ambiente-sostenibilita-02 (3331) | torri di abbattimento fumi | home articolo 3 (67); /ambiente-e-sostenibilita/ carosello 2 (373); articolo certificazioni (1049) | vuoto | 373 |
 | ambiente-sostenibilita-03 (3332) | vista aerea dei pannelli fotovoltaici sul tetto | /ambiente-e-sostenibilita/ carosello 3 (375); articolo fotovoltaico (1133) | "Zincoplating - Impegno per l'ambiente - Pannelli Solari" | 375 |
-| servizi-aggiuntivi-01 (3351) | testa di una macchina utensile sopra una piastra | /servizi-aggiuntivi/ carosello 1 (439); /trattamenti/ scheda 12 (1215) | vuoto | 1215 |
-| services-01 (3423) | stessa foto, versione EN | /en/services/ carosello 1 (479); /en/treatments/ scheda 12 (1267) | vuoto | 1267 |
+| servizi-aggiuntivi-01 (3351) | testa di una macchina utensile sopra una piastra | /servizi-aggiuntivi/ carosello 1 (439); /trattamenti/ scheda 12 (1215) | vuoto | 439 (la scheda 12 ha l'alt proprio 1215) |
+| services-01 (3423) | stessa foto, versione EN | /en/services/ carosello 1 (479); /en/treatments/ scheda 12 (1267) | vuoto | 479 (la scheda 12 ha l'alt proprio 1267) |
 | antifriction-coating-01 (3347) | mucchio di viti scure | /trattamenti/antifriction-coatings/ (871); /trattamenti/ scheda 10 (1211) | "Viti trattate con rivestimento antifrizione…" | 871 |
 | aluminum-protection-01 (3392) | assortimento: raccordo filettato nero, pezzo centrale argentato, perni | carosello 3 IT/EN; /trattamenti/ e /en/treatments/ scheda 8 (1207, 1259) | "Treated aluminium surface…" | 1547 / 1571 (= 1207 / 1259) |
 | aluminum-protection-03 (3394) | due flange circolari, una nera e una argentata | carosello 1 IT/EN | "Aluminium component with anti-corrosion…" | 1549 / 1573 |

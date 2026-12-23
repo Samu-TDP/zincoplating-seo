@@ -138,11 +138,44 @@ home, `/en/`, `/en/news-and-video/`, archivi reali e `category-sitemap.xml` → 
 - Gli elementi Immagine e Carosello di Avada 7.15.5 accettano un alt proprio, che vale al posto di quello della Libreria. Lo stesso file può quindi avere alt diversi su pagine diverse.
 - Le foto inserite nel testo di un articolo con l'editor classico hanno l'alt copiato al momento dell'inserimento e non seguono la Libreria. È il caso dell'articolo Certificazioni, ed è l'unica foto di questo tipo tra quelle toccate.
 
+## M-10 – 23/12/2026 – Dubbi B1, B2, B3, B5, tutti gli alt di MC, titoli dei video, logo, 3 correzioni tecniche (Editore)
+
+**Cosa:** le decisioni del 23/12 sui dubbi del gruppo B ([fase2/dubbi-mc.md](fase2/dubbi-mc.md)) e tutti gli alt di MC che mancavano. Script: `tools/apply_dubbi_b.py`. Backup: `scans/2026-12-23_fase2-dubbiB/` (41 file). Ogni foto è stata abbinata al testo di MC **guardandola**, non per posizione.
+
+| Cosa | Dettaglio | Dove |
+|---|---|---|
+| Alt della Libreria Media | 81 foto: 79 col testo di MC della foto (12 erano vuote) + il logo (2199, 1605 = riga 39). La Libreria vale per copertine, elenchi articoli e ogni immagine senza alt proprio. | Media → Libreria |
+| Alt proprio nelle pagine | Dove MC scrive per la stessa foto un testo diverso da quello della Libreria, l'elemento Avada (Immagine o voce del Carosello) ha ora l'alt proprio con il testo di quella pagina (B1, copie IT/EN). | 22 pagine (sotto) |
+| B1 | 14 foto con descrizioni contraddittorie: abbinate per contenuto (tabella B1). Due righe di MC erano sbagliate (1203, 1255: descrivono staffe appese che la foto non mostra): usati i testi 61 e 135 della stessa foto. | trattamenti IT/EN, home IT/EN |
+| B2 | 6 foto inglesi senza testo di MC: alt tradotto dal testo italiano di MC della stessa foto. 3348/3415 (Qualità, foto 2) tengono l'alt che avevano, già corretto. | /en/treatments/zinc-nickel/, /en/treatments/zinc-flake/ |
+| B3 | Copertine degli articoli = testo "Articolo" di MC; nel testo di 11 articoli l'alt della foto inserita = testo di MC (il 12°, Certificazioni, era già fatto in M-09). | home, News, Archivio, 11 articoli |
+| B5 | Nuove categorie "Ambiente e sostenibilità" (id 74) e "Azienda" (id 75). Certificazioni e Fotovoltaico → Ambiente e sostenibilità; Codice etico e Modello 231 → Azienda. Filtro degli elenchi articoli di home, News e Archivio da "1,56" a "1,56,74,75", altrimenti i 4 articoli sparivano dagli elenchi. I vecchi URL /senza-categoria/… rispondono 301 verso i nuovi (redirect automatico di WordPress, nessun plugin). | 4 articoli; pagine 1470, 1499, 13 |
+| Video | 18 titoli dei video YouTube (attributo `title`, l'equivalente dell'alt per un video) = testi "Video" di MC. | /, /en/, /zincoplating-chi-siamo/, /en/company/, /news-e-video/, /en/news-and-video/ |
+| Logo | Logo dell'intestazione e del piè di pagina: alt vuoto → «Logo ufficiale di Zincoplating S.r.l., trattamenti galvanici» (riga 39) dalla Libreria, perché l'elemento del Layout non ha un alt proprio. Vale anche per le pagine inglesi: il testo inglese (riga 113) richiede di modificare il Layout (Amministratore). | tutte le 68 pagine |
+| Correzione 1 | Slider di testata con `src="http://Array"` (immagine rotta richiesta a ogni visita): opzione "immagine di riserva" svuotata. Contenuto invariato. | /trattamenti/ (9), /en/treatments/ (1564) |
+| Correzione 2 | Mappa con file cancellato (media 2246, 404) tolta. | /contatti/ (×2), /en/contact-us/ (×1) |
+| Correzione 3 | Carosello "Montaggio Capitolati" con una sola foto, cancellata (media 2044, 404), tolto. | /capitolati/ (1493), /en/specifications/ (1566) |
+
+**Pagine col contenuto modificato (22):** 7, 15, 1470, 1493, 1495, 1499, 1512, 1514, 1519, 1525, 1530, 1556, 1562, 1564, 1566, 1573, 1575, 1579, 1581, 1587, 1591, 1595.
+
+**Verifica (sito pubblicato, 23/12):**
+- `python tools/apply_dubbi_b.py check`: **306 controlli su 306 OK** (alt di ogni foto di ogni pagina, copertine, video, logo, Libreria, categorie, nuovi URL 200, vecchi URL 301, elenchi articoli con gli stessi articoli di prima).
+- `python tools/apply_dubbi_a.py check`: OK (M-09 intatto). `python tools/verifica_completa.py`: **215 su 215** (M-01…M-08 intatti).
+- Scansione completa del sito (`scans/2026-12-23_crawl/`): immagini senza alt da 194 a **10**, tutte su due pagine in attesa del cliente (/cookie-policy/ vecchia e /en/contact-us/where-we-are/ con le immagini demo di Avada).
+- Logo con l'alt di MC su 68 pagine su 68.
+
+**Effetto collaterale di B5 (positivo):** il pulsante "AZIENDA" del banner nel piè di pagina (45 pagine nella scansione del 23/12) punta a /azienda/, che prima rispondeva 404 ed era il gruppo più grande di link rotti. Ora /azienda/ mostra l'archivio della categoria Azienda (Codice etico, Modello 231), risponde 200 e ha il canonical su /category/azienda/. Per questo i link rotti scendono da 123 (22/12) a 79. La destinazione voluta da MC (/zincoplating-chi-siamo/) resta da impostare nel Layout del piè di pagina (Amministratore).
+
+**Come annullare:** alt della Libreria da `media_prima.json` e `media_prima_011345.json` (logo); contenuto delle pagine da `contenuto_prima_<id>.json`; articoli da `articolo_prima_<id>.json`; opzione slider da `opzioni_prima_<id>.json`; B5: rimettere la categoria 1 ai 4 articoli (`articoli_prima.json`), il filtro da `elenco_prima_<id>.json`, poi eliminare le categorie 74 e 75.
+
 ## Modifiche NON fatte (in attesa)
 
 | Proposta | Perché non è stata fatta |
 |---|---|
-| Testi alternativi delle immagini proposti da MC (tranne quelli di M-09) | In 42 pagine su 53 il numero di proposte non corrisponde alle immagini; spesso in ordine diverso dal sito; 11 immagini sono usate sia in pagine IT sia EN (un solo alt nella libreria media). Abbinamento da confermare con MC: `docs/fase2/alt-abbinamento.md` |
+| Alt inglese del logo nelle pagine EN (riga 113) | Il logo è nel Layout Avada dell'intestazione e del piè di pagina: serve l'Amministratore. Oggi le pagine EN mostrano l'alt italiano della Libreria (M-10). |
+| Alt delle "Testate" e del "Banner" del piè di pagina | Non applicabile: sono sfondi CSS dello slider e del contenitore, non immagini; MC stesso indica alt vuoto per gli sfondi decorativi. |
 | Togliere dalla pubblicazione `/contatti/dove-siamo/`, `/en/contact-us/where-we-are/`, `/cookie-policy/` | Contenuti del cliente: serve il suo consenso (l'Editore potrebbe farlo tecnicamente) |
 | Footer IT/EN, opzioni Avada, impostazioni Yoast, redirect 301 | Servono permessi da Amministratore |
-| Rinomina "Senza categoria" e "trattamenti" | Servono i redirect 301 degli archivi (plugin Redirection, Amministratore) |
+| Rinomina "Senza categoria" e "trattamenti" | MC chiede il cambio di categoria solo per 4 articoli: fatto (M-10, B5). Per gli altri 3 articoli in "Senza categoria" MC non dà indicazioni. Rinominare una categoria cambia anche l'archivio /category/…/, che WordPress non reindirizza da solo: servirebbe il plugin Redirection (Amministratore). |
+| B6: URL /en/company/ | Il redirect automatico di WordPress manderebbe il vecchio URL a /en/company-policy/ (pagina sbagliata); il redirect giusto richiede Redirection (Amministratore). |
+| B7: pagina vecchia /cookie-policy/ | Toglierla richiede il consenso del cliente. I link all'informativa puntano già tutti a /cookie-policy-ue/ (scansione del 23/12: 67 pagine su 67, 0 link alla vecchia). |

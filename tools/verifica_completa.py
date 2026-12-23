@@ -7,7 +7,7 @@ import wp
 import fix_links as FL
 from apply_dubbi_a import SEO as SEO_A
 
-OUT = "scans/2026-12-22_verifica-completa"
+OUT = f"scans/{__import__('datetime').date.today()}_verifica-completa"  # una cartella per giorno
 res = []
 
 
@@ -54,7 +54,9 @@ def code(url):
 for pid in sorted(set(FL.CARD_PAGES) | set(FL.EXACT)):
     links = set(re.findall(r'(?:link|link_url|href)="(https://www\.zincoplating\.eu/[^"#]*)"', raw(pid)))
     broken = sorted(f"{u} -> {code(u)}" for u in links if code(u) != 200)
-    en_to_it = sorted(u for u in links if "/en/" in items[pid][1]["link"] and "/wp-content/" not in u and "/en/" not in u)
+    shown = live(items[pid][1]["link"])  # sezioni con render_logics "solo amministratore" non arrivano ai visitatori
+    en_to_it = sorted(u for u in links if "/en/" in items[pid][1]["link"] and "/wp-content/" not in u and "/en/" not in u
+                      and f'"{u}"' in shown)
     bad = [o for o, n, _ in FL.EXACT.get(pid, []) if o in raw(pid) or n not in raw(pid)]
     ok("M-01 link interni", f"{items[pid][1]['link']} ({len(links)} link)", not broken and not en_to_it and not bad,
        f"non 200: {broken} | EN->IT: {en_to_it} | puntuali: {bad}")
@@ -68,17 +70,21 @@ ok("M-02 tassonomie demo", "categorie e tag", not left, str(left))
 # M-03/M-04 (+A1/A2): title, meta, frase chiave Yoast; M-06: H1. Valori salvati + sito pubblicato
 mc = [s for s in json.load(open("docs/fase2/mc_seo_strutturato.json", encoding="utf-8")) if s.get("url")]
 for s in mc:
-    pid = by_link.get(s["url"].rstrip("/"))
-    if pid is None:
-        ok("M-04 title/meta", s["url"], False, "pagina non trovata via REST"); continue
     if "privacy-policy" in s["url"]:
         continue  # serve l'Amministratore (manage_privacy_options), escluso dal lavoro dell'Editore
+    url = s["url"]
+    pid = by_link.get(url.rstrip("/"))
+    if pid is None:  # B5 (23/12): articoli spostati di categoria, il vecchio indirizzo risponde 301 al nuovo
+        url = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).geturl()
+        pid = by_link.get(url.rstrip("/"))
+    if pid is None:
+        ok("M-04 title/meta", s["url"], False, "pagina non trovata via REST"); continue
     d = dict(wp.read_form(pid)[0])
     title = SEO_A.get(pid, {}).get("yoast_wpseo_title") or s.get("title")
     meta = s.get("meta") or s.get("meta_keep")
     kw = SEO_A.get(pid, {}).get("yoast_wpseo_focuskw") or next(
         (m.group(1) for t in s.get("tech", []) for m in [re.search(r"Impostare “([^”]+)” come parola chiave principale", t)] if m), None)
-    h = live(s["url"])
+    h = live(url)
     if title:
         lt = H.unescape(re.search(r"<title>(.*?)</title>", h, re.S).group(1)).strip()
         ok("M-04 title", s["url"], H.unescape(d.get("yoast_wpseo_title", "")) == title and lt == title,
